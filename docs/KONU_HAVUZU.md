@@ -1,0 +1,44 @@
+# Konu havuzu
+
+Kaynaklar `kaynak/` altında. Bir konu kullanıldığında aşağıdaki "Kullanılanlar" listesine taşı.
+
+## Tur / program
+- Reyhan Tur: hafta sonu için 1 gece 2 gün (en çok tercih edilen)
+- Turabdin Tur: Süryani ve Ezidi köyleri, Savur (Kıllıt, Aynvert, Kafro, Ezidi Mağara Köyü)
+- Dicle Tur: Diyarbakır + Mardin + Midyat
+- Şahmeran Tur: Şanlıurfa + Mardin
+- Nemrut gün doğumu turu
+- Tematik: akşam turu (yaz sıcağında), gün batımı turu, gurme turu, inanç turizmi, köken ve soy gezisi, bağ bozumu ve şarap tadımı (mevsiminde), sanat-bienal turu
+- Kurumsal ve grup turları, havalimanı transferi, araç kiralama
+
+## Bilgi / rehber
+- Mardin'e ilk kez gelecekler için tavsiyeler (en az 2 gece, Artuklu'da taş konak, 1. gün Mardin, 2. gün Midyat)
+- Mardin kaç günde gezilir?
+- Mardin'de ne alınır: bıttım sabunu, telkari, Süryani çöreği, badem şekeri, kahve
+- Diyarbakır Havalimanı alternatifi (95 km, ~1 saat)
+- Mardin'deki manastırlar: Deyrulzafaran, Mor Gabriel, Mor Evgin, Mor Abraham
+- Mardin'deki medreseler: Kasımiye, Zinciriye (Sultan İsa)
+- Kiliseler: Kırklar Kilisesi
+- Ulu Cami ve Artuklu dönemi yapıları
+- Dara Antik Kenti
+- Mistik Mardin: bilinmeyen köyler (Kıllıt, Bacine, Kafro, Anıtlı/Hah)
+- Midyat: Konuk Evi, Gelüşke Han, mağaralar, Estel mağaraları
+- Mardin güvenli mi?
+- GAP turu ile sadece Mardin turu arasındaki farklar
+- Deyrulzafaran Gen Müzesi
+- Mardin Bienali
+- Yerel acente/rehberle gezmenin farkı (rakip adı vermeden)
+- Mevsim rehberi: ilkbahar (Mart sonu-Haziran), sonbahar (Eylül-Kasım), Temmuz-Ağustos'ta akşam turu
+
+## Duygu / ilham
+- "Gündüzleri seyranlık, geceleri gerdanlık": Mardin'in gece ışıkları
+- Abbaralar (kemerli geçitler)
+- Mezopotamya ovasında gün batımı
+- Misafir yorumlarından alıntı (site yorumlarından, isimle değil "bir misafirimiz" diye)
+- Taş ustalığı, pencere ve kemer süslemeleri
+- Süryani şarabı ve bağ kültürü
+
+## Kullanılanlar
+- 2026-12-02: Kışın Mardin turu (mevsim)
+- 2026-12-04: Telkari Tur, günübirlik Mardin-Midyat (tur)
+- 2026-12-07: Mardin taşı, günde üç renk (ilham)

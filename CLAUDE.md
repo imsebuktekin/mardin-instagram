@@ -1,0 +1,30 @@
+# Mardin Gezi Rehberim · Instagram otomasyonu
+
+Bu depo, yerel tur acentesi **Mardin Gezi Rehberim (Nocturnal Travel Agency)** için **@mardinturu** Instagram hesabının içerik üretim ve otomatik paylaşım hattıdır. Tüm metinler ve iletişim Türkçedir.
+
+- Haftalık içerik görevi: **docs/HAFTALIK_GOREV.md** dosyasını oku ve adım adım uygula.
+- Acente bilgileri: `kaynak/acente.md`. Tur programları: `kaynak/turlar/`. Blog yazıları: `kaynak/blog-yazilari.txt`.
+- Konu havuzu ve kullanılan konular: `docs/KONU_HAVUZU.md`.
+- Görsel üretimi: `node tools/render.js posts/<tarih>` (şablonlar `tools/render.js` içinde; kapak, durak, liste, soz, cta).
+- Paylaşım: `.github/workflows/publish.yml` (Pzt/Çrş/Cum 12:00 TR) ve `tools/publish.py`.
+- Kimlik bilgileri (IG_ACCESS_TOKEN, IG_USER_ID) depoya ASLA yazılmaz; GitHub Actions gizli değerlerindedir.
+
+## Değişmez içerik kuralları (acente sahibinin talimatı)
+
+1. **Haftada 3 gönderi:** Pazartesi, Çarşamba, Cuma saat **12:00** (`publish_at`: `YYYY-MM-DDT12:00:00+03:00`).
+2. **Hashtag en fazla 3 tane**, açıklamanın en sonunda. Her zaman `#mardinturu` olsun; diğer ikisi konuya göre şunlardan: `#mardinturları`, `#mardingezisi`, `#midyatturu`, `#butikmardinturu`, `#mardingezilecekyerler`, `#güneydoğuturu`.
+3. **Anahtar kelimeler hem açıklamaya hem hashtag'e gömülür.** İlk satırda (ilk 125 karakter) en az bir ana anahtar kelime geçsin. Ana kelimeler: *Mardin turu, Mardin turları, Mardin turu fiyatları, Midyat turu, butik Mardin turu, Mardin gezisi, günübirlik Mardin turu, Mardin Midyat turu, Mardin'de gezilecek yerler*. Doğal cümle içinde kullan, art arda doldurma.
+4. **Fiyat yazılmaz.** Her açıklamada fiyat için WhatsApp'a yönlendir: `💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47`.
+5. **Emoji kullan**: paragraf ve madde başlarında, abartmadan.
+6. **Rakip marka/acente/tur firması adı ASLA yazılmaz** (ne açıklamada ne görselde).
+7. **Hedef kitle:** 25-65 yaş, kültür turu meraklıları. Hitap **"siz"**, sıcak, bilgili, yerel rehber ağzından. Argo ve abartılı satış dili yok.
+8. Bilgiler `kaynak/` altındaki site içeriğine dayanır. **Tarihî bilgi uydurma**; emin olmadığın tarih/sayıyı yazma.
+9. **Fotoğraflar:** önce `foto/` altındaki gerçek tur fotoğrafları. Bir fotoğrafı yalnızca gerçekten gösterdiği yer için kullan (yanlış yer etiketi yok). Uygun fotoğraf yoksa fotoğrafsız şablon (`liste`, `cta`) kullan. Yapay zekâ ile üretilmiş görsel gerçek tur fotoğrafı gibi sunulmaz.
+10. Görseller 1080×1350 JPEG, karuselde en fazla 10 slayt; son slayt her zaman `cta` (WhatsApp).
+11. Açıklama 2.200 karakteri geçmez; ideal 600-1.000 karakter.
+
+## Gönderi dosya biçimi
+
+`posts/<YYYY-MM-DD>/post.json` (örnek: `posts/2026-12-04/post.json`):
+`date`, `publish_at`, `status` (`taslak` → `hazir` → `yayinlandi` / `atlandi`), `type`, `caption`, `images` (render.js yazar), `slides`.
+Yalnız `status: "hazir"` olan gönderiler paylaşılır.

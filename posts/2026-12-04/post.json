@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-04",
+  "publish_at": "2026-12-04T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "caption": "🚐 Günübirlik Mardin Midyat turu: bir günde 5 durak!\n\nZamanınız kısa ama Mardin turu ve Midyat turunu bir arada yaşamak istiyorsanız Telkari Tur programımız tam size göre 👇\n\n1️⃣ 09:00 Deyrulzafaran Manastırı ⛪ Yüzyıllardır Aramice duaların yankılandığı kadim manastır\n2️⃣ 10:30 Dara Antik Kenti 🏛️ Roma ile Sasani'nin sınırında kaya mezarları, sarnıçlar ve surlar\n3️⃣ 12:15 Beyaz Su 💧 Doğada mola, ardından Midyat'ta öğle yemeği\n4️⃣ 14:45 Mor Gabriel Manastırı 🕯️ 1600 yıllık, Turabdin'in kalbi\n5️⃣ 16:00 Midyat Konuk Evi, Gelüşke Han ve çarşı 🛍️ Telkari, badem şekeri, baharat\n\n✅ Havalimanı, otogar veya otelinizden alış\n✅ Özel araç ve yerel rehber eşliği\n✅ Kendi temponuza göre esnek saatler\n\nKaydedin, Mardin gezisi planlarken lazım olacak 📌\n💬 Fiyat için WhatsApp: 0532 479 70 47\n🌐 mardingezirehberim.com\n\n#mardinturu #midyatturu #mardinturları",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "slides": [
+    {
+      "template": "kapak",
+      "photo": "foto/site/2025-08-mardin-turu.png",
+      "kicker": "Günübirlik · Özel araç",
+      "title": "Bir günde\nMardin & Midyat",
+      "subtitle": "Deyrulzafaran'dan Midyat çarşısına, 1 günde 5 durak: **Telkari Tur** programımız 👇"
+    },
+    {
+      "template": "durak",
+      "photo": "foto/site/2021-07-deyrulzafaran-manastiri.jpg",
+      "num": "1",
+      "kicker": "09:00",
+      "title": "Deyrulzafaran Manastırı",
+      "text": "Süryani Ortodoks Mardin Metropolitliği'nin merkezi. Yüzyıllardır **Hz. İsa'nın dili Aramice** ile duaların yankılandığı kadim manastır."
+    },
+    {
+      "template": "durak",
+      "photo": "foto/site/2021-07-dara-harabeleri-dara-antik-kenti.jpg",
+      "num": "2",
+      "kicker": "10:30",
+      "title": "Dara Antik Kenti",
+      "text": "Roma ile Sasani'nin sınır kalesi. **Kaya mezarları (nekropol), sarnıçlar, agora ve surlar**; tarihin sessiz tanığı."
+    },
+    {
+      "template": "liste",
+      "kicker": "12:15 · Mola",
+      "title": "3  Beyaz Su & öğle yemeği",
+      "items": [
+        {
+          "icon": "💧",
+          "text": "Dara'dan sonra doğanın içinde **Beyaz Su**'da dinlenme ve serinleme molası."
+        },
+        {
+          "icon": "🍽️",
+          "text": "Ardından **Midyat'ta öğle yemeği**: Süryani mutfağından yöresel lezzetler."
+        },
+        {
+          "icon": "🚐",
+          "text": "Tüm yol boyunca **özel araç** ve yerel rehber eşliğinde, kendi temponuzda."
+        }
+      ]
+    },
+    {
+      "template": "durak",
+      "photo": "foto/site/2021-07-morgabriel-manastiri-mardin.jpg",
+      "num": "4",
+      "kicker": "14:45",
+      "title": "Mor Gabriel Manastırı",
+      "text": "**1600 yıllık**, Turabdin'in kalbi. Hâlâ yaşayan dünyanın en eski Süryani manastırlarından biri."
+    },
+    {
+      "template": "durak",
+      "photo": "foto/site/2025-03-WhatsApp-Image-2025-03-18-at-14.09.40-scaled-1-scaled.jpeg",
+      "num": "5",
+      "kicker": "16:00",
+      "title": "Midyat Konuk Evi & Çarşı",
+      "text": "Dizi setlerinden tanıdığınız taş konaklar, **Gelüşke Han**'da çay molası, telkari, badem şekeri ve baharat kokulu çarşı."
+    },
+    {
+      "template": "cta",
+      "photo": "foto/site/2025-03-WhatsApp-Image-2025-03-18-at-14.09.37-1.jpeg",
+      "title": "Günübirlik Mardin\nMidyat turu",
+      "text": "Havalimanı, otogar veya otelinizden alıyoruz.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ]
+}

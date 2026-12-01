@@ -1,0 +1,21 @@
+{
+  "name": "mardin-instagram",
+  "version": "1.0.0",
+  "description": "Mardin Gezi Rehberim Instagram otomasyonu",
+  "scripts": {
+    "render": "node tools/render.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imsebuktekin/mardin-instagram.git"
+  },
+  "bugs": {
+    "url": "https://github.com/imsebuktekin/mardin-instagram/issues"
+  },
+  "homepage": "https://github.com/imsebuktekin/mardin-instagram#readme",
+  "dependencies": {
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/playfair-display": "^5.3.0"
+  },
+  "private": true
+}

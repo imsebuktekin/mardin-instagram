@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "publish_at": "2026-12-07T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "caption": "🪨 Mardin'i Mardin yapan şey: taşı.\n\nBu şehir günde üç kez renk değiştirir 🎨\n🌤️ Sabah: krem ve açık sarı\n☀️ Öğle: ışıltılı altın\n🌇 Gün batımı: masalsı pembe ve turuncu\n\nMardin taşı ocaktan çıktığında yumuşak, beyaz ve hafiftir; ustalar onu kolayca oyar. Zamanla hava ve güneşle sertleşir, sararır 🏛️ Gözenekli yapısı sayesinde taş evler yazın serin, kışın sıcak kalır. Pencerelerde, kemerlerde ve minarelerde gördüğünüz o dantel gibi işçilik, Süryani ve Müslüman ustaların nesiller boyu süren emeğidir ✨\n\nBu yüzden butik Mardin turu programlarımızda şehri günün farklı saatlerinde gezdiriyoruz. Gün batımını Mezopotamya ovasına bakan bir terasta izlemeden dönmeyin 🌅\n\nSizce Mardin en güzel hangi saatte? Yorumlara yazın 👇\n💬 Mardin turu fiyatları ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardinturları #butikmardinturu",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "slides": [
+    {
+      "template": "soz",
+      "photo": "foto/site/2025-09-Mardin-Turu-10.jpeg",
+      "kicker": "Mardin taşı",
+      "title": "Bu şehir günde\nüç kez renk değiştirir.",
+      "text": "Kaydırın, taşın hikâyesini anlatalım →",
+      "dim": 0.45
+    },
+    {
+      "template": "durak",
+      "photo": "foto/site/2025-03-WhatsApp-Image-2025-03-18-at-14.09.37.jpeg",
+      "num": "🌤️",
+      "kicker": "Sabah",
+      "title": "Krem ve açık sarı",
+      "text": "İlk ışıklarla şehir **yumuşak krem tonlarına** bürünür. Fotoğraf için en sakin saatler.",
+      "focus": "center 70%"
+    },
+    {
+      "template": "durak",
+      "photo": "foto/site/2025-09-Mardin-Turu-14.jpeg",
+      "num": "☀️",
+      "kicker": "Öğle",
+      "title": "Işıltılı altın",
+      "text": "Güneş tepedeyken kalker taşı **altın gibi parlar**. Ulu Cami minaresi ve dar sokaklar en canlı hâlinde."
+    },
+    {
+      "template": "durak",
+      "photo": "foto/site/2025-03-WhatsApp-Image-2025-03-18-at-14.09.35-1.jpeg",
+      "num": "🌇",
+      "kicker": "Gün batımı",
+      "title": "Pembe ve turuncu",
+      "text": "Mezopotamya ovasına inen güneş taşları **masalsı pembe-turuncuya** boyar. Mardin turunun en unutulmaz anı."
+    },
+    {
+      "template": "liste",
+      "kicker": "Biliyor muydunuz?",
+      "title": "Mardin taşının sırları",
+      "items": [
+        {
+          "icon": "🪨",
+          "text": "Ocaktan çıktığında **yumuşak, beyaz ve hafiftir**; kolayca oyulur."
+        },
+        {
+          "icon": "⏳",
+          "text": "Hava ve güneşle zamanla **sertleşir, sararır** ve ağırlaşır."
+        },
+        {
+          "icon": "🌡️",
+          "text": "Gözenekli yapısı sayesinde evler **yazın serin, kışın sıcak** kalır."
+        },
+        {
+          "icon": "🕌",
+          "text": "Süryani ve Müslüman ustaların elinde pencere ve kemerlerde **dantel gibi** işlenmiştir."
+        }
+      ]
+    },
+    {
+      "template": "cta",
+      "photo": "foto/site/2025-09-Mardin-Turu-12.jpeg",
+      "title": "Taşın sesini\nyerinde dinleyin",
+      "text": "Yerel rehberlerle butik Mardin turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ]
+}

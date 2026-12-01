@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-02",
+  "publish_at": "2026-12-02T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "caption": "❄️ Kışın Mardin turu yapılır mı? Kesinlikle evet!\n\nSon yıllarda Aralık ve Ocak aylarında günlerin neredeyse yarısı bahar havasında geçiyor ☀️ Üstelik bahar ve sonbaharın yoğunluğu yok; Deyrulzafaran Manastırı'nı, Kasımiye Medresesi'ni ve eski Mardin sokaklarını sakin sakin gezebilirsiniz 🚶‍♀️\n\n🏨 Taş konak otellerde yer bulmak daha kolay\n🌅 Kış güneşinde Mardin taşı altın rengine bürünüyor\n📸 Kalabalıksız, bol ışıklı fotoğraflar\n\n💡 Yerel rehber tavsiyesi: Kış iklimi artık çok değişken. Biletinizi almadan önce hava tahminine mutlaka bakın; Ocak sonu – Mart ortası daha soğuk ve yağışlı geçebiliyor.\n\nKış Mardin turları için kişiye özel program hazırlıyoruz 🗺️\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n🌐 mardingezirehberim.com | TÜRSAB Belge No: 15355\n\n#mardinturu #mardinturları #mardingezisi",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "slides": [
+    {
+      "template": "kapak",
+      "photo": "foto/site/2025-09-Mardin-Turu-12.jpeg",
+      "kicker": "Aralık – Ocak",
+      "title": "Kışın Mardin?\nTam zamanı.",
+      "subtitle": "Kalabalıksız sokaklar, berrak Mezopotamya manzarası ve **butik bir Mardin turu** için en sakin dönem."
+    },
+    {
+      "template": "liste",
+      "kicker": "Neden kış?",
+      "title": "Kışın Mardin turu yapmak için 4 sebep",
+      "items": [
+        {
+          "icon": "☀️",
+          "text": "Son yıllarda Aralık ve Ocak'ta günlerin neredeyse yarısı **bahar havasında** geçiyor."
+        },
+        {
+          "icon": "🚶",
+          "text": "Bahar ve sonbahar yoğunluğu yok; Deyrulzafaran'da, Kasımiye'de **sırada beklemeden** gezersiniz."
+        },
+        {
+          "icon": "🏨",
+          "text": "Taş konak otellerde **yer bulmak daha kolay**, şehir daha sakin."
+        },
+        {
+          "icon": "🌅",
+          "text": "Kış güneşinde Mardin taşı **altın rengine** bürünür; fotoğraflar bambaşka olur."
+        }
+      ]
+    },
+    {
+      "template": "durak",
+      "photo": "foto/site/2025-03-WhatsApp-Image-2025-03-18-at-14.09.35.jpeg",
+      "focus": "center 40%",
+      "num": "💡",
+      "kicker": "Yerel rehber tavsiyesi",
+      "title": "Yola çıkmadan hava durumuna bakın",
+      "text": "Kış iklimi artık çok değişken. Biletinizi almadan önce **meteoroloji tahminine** göz atın; **Ocak sonu – Mart ortası** daha soğuk ve yağışlı geçebiliyor."
+    },
+    {
+      "template": "cta",
+      "photo": "foto/site/2025-09-Mardin-Turu-16.jpeg",
+      "title": "Kış Mardin turunuzu\nbirlikte planlayalım",
+      "text": "Kişiye özel program ve fiyat için\n**WhatsApp**'tan yazın"
+    }
+  ]
+}

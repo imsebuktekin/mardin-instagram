@@ -1,0 +1,21 @@
+{
+  "name": "Mardin Gezi Rehberim",
+  "legalName": "Nocturnal Travel Agency",
+  "instagram": "mardinturu",
+  "website": "mardingezirehberim.com",
+  "websiteUrl": "https://www.mardingezirehberim.com",
+  "whatsapp": "+905324797047",
+  "whatsappDisplay": "0532 479 70 47",
+  "whatsappLink": "https://wa.me/905324797047",
+  "email": "mardingezirehberi@gmail.com",
+  "tursab": "15355",
+  "colors": {
+    "navy": "#1F2A36",
+    "sand": "#D9B77E",
+    "sandLight": "#F3E7D3",
+    "cream": "#FBF6EE",
+    "accent": "#E85E34",
+    "accentDark": "#B8431F",
+    "whatsapp": "#25A85A"
+  }
+}
