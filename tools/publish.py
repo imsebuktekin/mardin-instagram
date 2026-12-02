@@ -16,7 +16,7 @@ Ortam değişkenleri (GitHub Actions gizli değerleri):
   GRAPH_VERSION    varsayılan v23.0
   IMAGE_BASE_URL   görsellerin herkese açık adresi; verilmezse
                    https://raw.githubusercontent.com/<GITHUB_REPOSITORY>/<GITHUB_SHA>/
-  WAIT_UNTIL_DUE   "1" ise zamanından en fazla 30 dk önce çalışan iş, saati bekler
+  WAIT_UNTIL_DUE   "1" ise zamanından en fazla 4 saat önce çalışan iş, saati bekler
 """
 import json
 import os
@@ -193,7 +193,7 @@ def run_due(dry=False):
     now = datetime.now(TR)
     items = due_posts(now)
     if env("WAIT_UNTIL_DUE") == "1":
-        soon = [at for at, _ in items if now < at <= now + timedelta(minutes=30)]
+        soon = [at for at, _ in items if now < at <= now + timedelta(hours=4)]
         if soon:
             wait = (min(soon) - now).total_seconds()
             print(f"Paylaşım saatine {int(wait)} sn var, bekleniyor…")
