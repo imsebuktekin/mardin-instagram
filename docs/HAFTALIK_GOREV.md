@@ -3,7 +3,7 @@
 Amaç: **gelecek haftanın 3 gönderisini** (Pazartesi, Çarşamba, Cuma 12:00) hazırlayıp `main` dalına göndermek. Paylaşımı GitHub Actions kendisi yapar.
 
 1. `CLAUDE.md` içindeki değişmez kuralları oku. Sonra `docs/KONU_HAVUZU.md`, `kaynak/acente.md` ve son 6 gönderinin `post.json` açıklamalarını oku (tekrar etme).
-2. Hangi tarihlerin eksik olduğunu bul: bugünden itibaren 10 gün içindeki her Pzt/Çrş/Cum için `posts/<tarih>/post.json` var mı? Yalnız eksik olanları hazırla.
+2. Hangi tarihlerin eksik olduğunu bul: bugünden itibaren 10 gün içindeki her Pzt/Çrş/Cum için `posts/<tarih>/post.json` var mı? Yalnız eksik olanları hazırla. Var olan gönderilere (ör. acentenin videosundan hazırlanmış Reels) dokunma; o hafta onu "duygu/ilham" ya da "misafir" gönderisi say.
 3. Konu seç. Haftalık denge:
    - 1 **tur/program** gönderisi (bir turu durak durak anlatan karusel),
    - 1 **bilgi/rehber** gönderisi (blog yazısından: gezilecek yer, ipucu, tarih, mevsim, yemek, alışveriş),

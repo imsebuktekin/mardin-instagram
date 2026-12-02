@@ -99,6 +99,20 @@ def validate(d, post):
         errs.append(f"açıklama çok uzun ({len(cap)} > 2200)")
     if len(tags) > MAX_HASHTAGS:
         errs.append(f"hashtag sayısı {len(tags)} > {MAX_HASHTAGS}")
+    if post.get("type") == "reel":
+        v = post.get("video") or ""
+        vp = POSTS / d / v
+        if not v or not vp.exists():
+            errs.append("video yok (önce: node tools/reel.js <video> posts/<tarih>)")
+        elif not v.lower().endswith(".mp4"):
+            errs.append("Reels videosu MP4 olmalı")
+        elif vp.stat().st_size > 95 * 1024 * 1024:
+            errs.append("video 95 MB'tan büyük (GitHub sınırı)")
+        if post.get("cover") and not (POSTS / d / post["cover"]).exists():
+            errs.append(f"kapak dosyası yok: {post['cover']}")
+        if errs:
+            sys.exit(f"{d} paylaşılamaz: " + "; ".join(errs))
+        return
     imgs = post.get("images") or []
     if not imgs:
         errs.append("görsel yok (önce: node tools/render.js posts/<tarih>)")
@@ -134,8 +148,8 @@ def check_public(url):
         return False
 
 
-def wait_container(cid):
-    for _ in range(40):
+def wait_container(cid, tries=40):
+    for _ in range(tries):
         st = api("GET", cid, {"fields": "status_code,status"})
         code = st.get("status_code")
         if code == "FINISHED":
@@ -152,8 +166,9 @@ def publish(d, dry=False):
     if post.get("status") == "yayinlandi":
         print(f"{d} zaten yayınlanmış, atlanıyor.")
         return False
-    urls = [image_url(d, i) for i in post["images"]]
-    print(f"→ {d}: {len(urls)} görsel, {len(post['caption'])} karakter açıklama")
+    reel = post.get("type") == "reel"
+    urls = [image_url(d, post["video"])] if reel else [image_url(d, i) for i in post["images"]]
+    print(f"→ {d}: {'Reels videosu' if reel else str(len(urls)) + ' görsel'}, {len(post['caption'])} karakter açıklama")
     if dry:
         for u in urls:
             print("   ", u)
@@ -165,7 +180,14 @@ def publish(d, dry=False):
             "ya da IMAGE_BASE_URL ile başka bir herkese açık adres verin."
         )
     uid = env("IG_USER_ID", required=True)
-    if len(urls) == 1:
+    if reel:
+        params = {"media_type": "REELS", "video_url": urls[0], "caption": post["caption"],
+                  "share_to_feed": "true"}
+        if post.get("cover"):
+            params["cover_url"] = image_url(d, post["cover"])
+        cid = api("POST", f"{uid}/media", params)["id"]
+        wait_container(cid, tries=120)  # video işleme 10 dakikaya kadar sürebilir
+    elif len(urls) == 1:
         cid = api("POST", f"{uid}/media", {"image_url": urls[0], "caption": post["caption"]})["id"]
     else:
         children = []
