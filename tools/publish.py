@@ -36,8 +36,17 @@ MAX_HASHTAGS = 3
 
 def env(name, default=None, required=False):
     v = os.environ.get(name, default)
+    if isinstance(v, str):
+        v = v.strip()
     if required and not v:
         sys.exit(f"HATA: {name} ortam değişkeni tanımlı değil (GitHub Secrets'a ekleyin).")
+    if v and name == "IG_USER_ID" and not v.isdigit():
+        sys.exit("HATA: IG_USER_ID yalnızca rakamlardan oluşmalı (ör. 17841400000000000). "
+                 "Gizli değere tırnak, süslü parantez ya da birden çok satır yapıştırılmış; "
+                 "GitHub Secrets'ta yalnız sayıyla güncelleyin.")
+    if v and name == "IG_ACCESS_TOKEN" and any(c.isspace() or c in '"{}' for c in v):
+        sys.exit("HATA: IG_ACCESS_TOKEN içinde boşluk, tırnak ya da satır sonu var; "
+                 "yalnız anahtarın kendisini (EAA… ile başlayan tek parça) yapıştırın.")
     return v
 
 
