@@ -1,0 +1,85 @@
+# Acentenin tur fotoğrafları (Google Drive, 2 Aralık 2026)
+
+Fotoğraflar küçültüldü (en uzun kenar 2048 px) ve konum (GPS/EXIF) bilgisi silindi.
+
+**Kesinlik:**
+- **✅** Yer görüntüden açıkça tanınıyor; o yer için kullanılabilir.
+- **≈** Büyük olasılıkla o yer. Görselde ya da metinde yer adı **yazmadan**, genel "Mardin" atmosferi olarak kullan.
+- **?** Yer belirsiz. Yalnız yer adı geçmeyen genel slaytlarda kullan.
+
+Acente sahibi bir fotoğrafın yerini düzeltirse bu tablo güncellenir.
+
+## ⛔ KULLANMA
+| Dosya | Neden |
+|---|---|
+| tur-063, tur-066, tur-071 | Başka bir firmanın pankartı/logosu görünüyor (rakip marka kuralı) |
+| tur-064 | Grup bayrağı ve tabela ön planda; yer belirsiz |
+
+## Mardin merkez
+| Dosya | İçerik | Kesinlik |
+|---|---|---|
+| tur-003, tur-007 | Zinciriye Medresesi çatısı: zincirli korkuluk, kubbe, Mezopotamya ovası | ✅ |
+| tur-088, tur-089, tur-095, tur-096 | Zinciriye Medresesi: dilimli kubbeler, çatı terası | ✅ |
+| tur-079, tur-094, tur-099 | Zinciriye kubbeleri, gün batımı / alacakaranlık | ✅ |
+| tur-008, tur-009, tur-010, tur-011, tur-026 | Kasımiye Medresesi avlusu, gece ışıklandırması | ✅ |
+| tur-024, tur-025, tur-075 | Kasımiye Medresesi: havuz ve kemerler (yansıma) | ✅ |
+| tur-012, tur-017, tur-022 | Kemerli kapıdan avlu / ağaçlara bakış (Kasımiye olabilir) | ≈ |
+| tur-018, tur-090 | Ulu Cami minaresi, arkada ova | ✅ |
+| tur-078 | Dar sokaktan Ulu Cami minaresi | ≈ |
+| tur-084, tur-085 | Ulu Cami minaresi, gece, ova ışıkları | ✅ |
+| tur-081 | Işıklı minare, gece (Şehidiye Camii olabilir) | ≈ |
+| tur-077 | Eski Mardin çatıları, gün batımı | ✅ |
+| tur-083 | Gece Mardin ve kale | ✅ |
+| tur-086, tur-091 | Mardin silueti, gün batımı | ✅ |
+| tur-092 | Eski Mardin caddesi, gece | ≈ |
+| tur-097 | Mardin şehir panoraması, gündüz | ✅ |
+| tur-076 | Yeşil tepede şehir, koyun sürüsü (Mardin'e uzaktan bakış olabilir) | ? |
+| tur-019 | Taş tonoz geçit / abbara | ≈ |
+| tur-020, tur-021 | Taş portal ve minare (Mardin) | ? |
+| tur-093 | Su birikintisinde yansıyan tarihî bina | ? |
+| tur-000 | Oymalı taş korkuluk ve kırlangıçlar (detay) | ? |
+| tur-005, tur-006 | Manastır/medrese avlusu ve iç mekân | ? |
+| tur-015, tur-016 | Işıklandırılmış taş kemerli iç mekân | ? |
+| tur-023 | Işıklı taş duvar ve korkuluk, gece | ? |
+| tur-027 | Merdivenli taş sokak, sarmaşık | ? |
+| tur-037 | Kemerden avlu ve burç | ? |
+| tur-046 | Oymalı taş cephe detayı | ? |
+| tur-047 | Kubbe ve minare, bulutlardan süzülen ışık, ova | ≈ |
+| tur-082 | Zincirli korkulukta minare, ova (Zinciriye çatısından) | ≈ |
+
+## Kilise / manastır (yer doğrulanmalı)
+| Dosya | İçerik | Kesinlik |
+|---|---|---|
+| tur-001, tur-004, tur-013, tur-014, tur-087 | Çan kuleli Süryani kilisesi/manastırı, kemerli korkuluk (Deyrulzafaran ya da Midyat) | ? |
+| tur-034 | Aynı yapıda grup fotoğrafı | ? |
+
+## Midyat / çevre
+| Dosya | İçerik | Kesinlik |
+|---|---|---|
+| tur-031, tur-032, tur-059 | Kayaya oyulmuş yüksek duvarlar önünde grup (Dara olabilir) | ≈ |
+| tur-050, tur-057, tur-058, tur-065 | Taş konak / kemerli cephe önünde misafirler (Mardin veya Midyat) | ? |
+| tur-002 | Tepeler arasında yol (tura gidiş) | ? |
+
+## Şanlıurfa · Göbeklitepe · Harran · Nemrut (Şahmeran Tur, Nemrut Turu)
+| Dosya | İçerik | Kesinlik |
+|---|---|---|
+| tur-028, tur-049 | Balıklıgöl, Şanlıurfa | ✅ |
+| tur-029, tur-052, tur-053, tur-061 | Göbeklitepe, örtü altındaki kazı alanı | ✅ |
+| tur-040 | Göbeklitepe kazı alanı önünde misafirler | ≈ |
+| tur-066, tur-067 | Harran kümbet evleri (066 KULLANMA) | ✅ |
+| tur-055 | Nemrut Dağı heykelleri | ✅ |
+| tur-062 | Dağda gün doğumu/batımı izleyen misafirler (Nemrut olabilir) | ≈ |
+| tur-030 | Dağda gün batımında kollarını açmış misafir | ? |
+| tur-041 | Tekne turu, baraj gölü (Halfeti olabilir) | ? |
+| tur-042 | Kurutulan kırmızı biberler önünde misafir | ? |
+
+## Diğer / yer belirsiz
+| Dosya | İçerik | Kesinlik |
+|---|---|---|
+| tur-033, tur-036, tur-038, tur-039, tur-043, tur-045, tur-048, tur-051, tur-054, tur-060, tur-068, tur-069, tur-070, tur-072, tur-073, tur-080, tur-098 | Misafir ve grup fotoğrafları | ? |
+| tur-035 | Taş meydanda kadın grubu, arkada tepede yerleşim | ? |
+| tur-044 | Kırmızı taşlı tarihî yapılar | ? |
+| tur-056 | Göl ve karlı dağ önünde misafirler | ? |
+| tur-074 | Süslü taş portal önünde grup | ? |
+
+**Misafir fotoğrafları** ("biz bu turları gerçekten yapıyoruz" gönderileri, misafir anıları) çok değerli. Yer adı vermeden, "misafirlerimizle" diye kullanılabilir. Acente sahibi yüzü görünen misafirlerin izni olduğunu bildirdi.
