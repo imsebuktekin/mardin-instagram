@@ -83,3 +83,28 @@ Acente sahibi bir fotoğrafın yerini düzeltirse bu tablo güncellenir.
 | tur-074 | Süslü taş portal önünde grup | ? |
 
 **Misafir fotoğrafları** ("biz bu turları gerçekten yapıyoruz" gönderileri, misafir anıları) çok değerli. Yer adı vermeden, "misafirlerimizle" diye kullanılabilir. Acente sahibi yüzü görünen misafirlerin izni olduğunu bildirdi.
+
+## 2 Aralık 2026'da GitHub'a yüklenenler (tur-100 … tur-127)
+| Dosya | İçerik | Kesinlik |
+|---|---|---|
+| tur-103 | Kasımiye Medresesi: iki katlı revaklar ve havuzda yansıma | ✅ |
+| tur-101 | Kubbeli, havuzlu taş salonda misafir grubu (Kasımiye olabilir) | ≈ |
+| tur-122 | Kubbeler ve kemerli revak, gün batımı (Kasımiye olabilir) | ≈ |
+| tur-116, tur-117, tur-123, tur-124 | Zinciriye Medresesi çatısı: dilimli kubbeler, zincirli korkuluk | ✅ |
+| tur-107, tur-127 | Dilimli kubbe(ler), gün batımı / karlı alacakaranlık | ≈ |
+| tur-110 | Zincirli korkuluk arasından Ulu Cami minaresi ve ova (Zinciriye çatısından) | ✅ |
+| tur-106, tur-118 | Ulu Cami minaresi, gündüz | ✅ |
+| tur-112, tur-113 | Ulu Cami minaresi, gece, ova ışıkları | ✅ |
+| tur-126 | Ulu Cami minaresi önünde misafir grubu | ✅ |
+| tur-109 | Işıklı minareler, gece (Şehidiye olabilir) | ≈ |
+| tur-120 | Gece Mardin caddesi, arkada minare | ≈ |
+| tur-105 | Eski Mardin çatıları ve minare, gün batımı | ✅ (Mardin) |
+| tur-114, tur-119 | Mardin, gün batımı / akşam, minare ve cadde | ✅ (Mardin) |
+| tur-111 | Gece Mardin ve kale | ✅ |
+| tur-125 | Mardin şehir panoraması, gündüz | ✅ |
+| tur-104 | Tepede şehir, koyun sürüsü (tur-076'ya benzer) | ? |
+| tur-108 | Taş meydanda büyük misafir grubu, özçekim | ? |
+| tur-100 | Kayalık vadide nehir kıyısında misafir grubu | ? |
+| tur-102 | Çok süslü taş taç kapı önünde misafir grubu (Mardin dışı olabilir) | ? |
+| tur-115 | Çan kuleli beyaz taş Süryani kilisesi | ? |
+| tur-121 | Taş bina ve kemerli kapı, su birikintisinde yansıma | ? |

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-14",
+  "publish_at": "2026-12-14T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "caption": "🕌 Mardin'de gezilecek yerler listenizde bu iki medrese mutlaka olsun!\n\nMardin turu programlarımızın vazgeçilmez iki durağı: Zinciriye ve Kasımiye medreseleri 👇\n\n⛓️ Zinciriye Medresesi\n1385'te Melik Necmeddin İsa yaptırdı; bu yüzden Sultan İsa Medresesi olarak da anılır. Dilimli kubbelerinin altında cami ve Sultan İsa'nın türbesi bulunur. Çatı terasından Ulu Cami minaresi ve Mezopotamya ovası bir arada görünür 🌄\n\n💧 Kasımiye Medresesi\nYapımına Artuklu döneminde başlandı, Akkoyunlu hükümdarı Sultan Kasım 1487-1502 yıllarında tamamlattı. Havuzlu eyvanı, iki katlı revakları ve dilimli kubbeli türbeleriyle şehrin en fotojenik avlularından biridir 📸\n\n📌 Biliyor muydunuz? Melik İsa, Timur ordusuyla savaşmış ve bir süre kendi yaptırdığı bu medresede hapsedilmiş.\n\nKaydedin, Mardin gezisi planlarken lazım olacak 🔖\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardingezilecekyerler #mardingezisi",
+  "slides": [
+    {
+      "template": "kapak",
+      "photo": "foto/tur/tur-124.jpg",
+      "kicker": "Mardin'de gezilecek yerler",
+      "title": "Mardin'in iki\nmedresesi",
+      "subtitle": "**Zinciriye** ve **Kasımiye**: taşın ve ilmin en güzel hâli 👇"
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-116.jpg",
+      "num": "1",
+      "kicker": "Zinciriye Medresesi · 1385",
+      "title": "Sultan İsa'nın medresesi",
+      "text": "Melik Necmeddin İsa yaptırdı. **Dilimli kubbelerin** altında cami ve onun türbesi bulunur."
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-110.jpg",
+      "num": "1",
+      "kicker": "Zinciriye · Çatı terası",
+      "title": "Zincirli korkuluklar",
+      "text": "Terastan **Ulu Cami minaresi** ve Mezopotamya ovası bir arada görünür."
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-103.jpg",
+      "num": "2",
+      "kicker": "Kasımiye Medresesi · 1487-1502",
+      "title": "Havuzlu avlu",
+      "text": "Artuklu döneminde başlandı, Akkoyunlu **Sultan Kasım** tamamlattı. Alt ve üst kat planları birbirinin eşidir.",
+      "focus": "center 60%"
+    },
+    {
+      "template": "liste",
+      "kicker": "Biliyor muydunuz?",
+      "title": "Medreselerin sırları",
+      "items": [
+        {
+          "icon": "⛓️",
+          "text": "Melik İsa, Timur ordusuyla savaştı ve bir süre **bu medresede hapsedildi**."
+        },
+        {
+          "icon": "🏛️",
+          "text": "Mardin Müzesi, yeni binasına taşınmadan önce **Zinciriye Medresesi'ndeydi**."
+        },
+        {
+          "icon": "🪨",
+          "text": "Kasımiye'nin taş bezemeleri **Zinciriye ile benzerlik** gösterir."
+        },
+        {
+          "icon": "💧",
+          "text": "Kasımiye'de avlunun kuzeyindeki ana eyvanda bir **havuz** bulunur."
+        }
+      ]
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-127.jpg",
+      "title": "Medreseleri\nrehberle gezin",
+      "text": "Yerel rehberlerle butik Mardin turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ]
+}

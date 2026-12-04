@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-11",
+  "publish_at": "2026-12-11T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "caption": "🗺️ 3 günde Mardin turu, Midyat ve Şanlıurfa: Şahmeran Tur programımız!\n\nGüneydoğu'yu acele etmeden görmek isteyenler için 2 gece 3 günlük, en çok tercih edilen ikinci programımız 👇\n\n1️⃣ Mardin 🏛️ Deyrulzafaran Manastırı, Kasımiye Medresesi, Ulu Cami, Zinciriye Medresesi, Kırklar Kilisesi ve abbaralar arasında çarşı yürüyüşü\n2️⃣ Dara ve Midyat ⛪ Dara Antik Kenti, Beyaz Su molası, Mor Gabriel Manastırı, Midyat Konuk Evi, Gelüşke Han ve Midyat çarşısı\n3️⃣ Şanlıurfa 🌿 Göbeklitepe, Şanlıurfa Müzesi ve Mozaik Müzesi, Balıklıgöl, Bedesten ve Bakırcılar Çarşısı\n\n✅ Havalimanı, otogar veya konakladığınız yerden alış\n✅ Özel araç ve yerel rehber eşliği\n✅ Saatler size göre ayarlanabilir\n\nBu Mardin gezisini birlikte yapmak istediğiniz kişiyi etiketleyin 👇\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #güneydoğuturu #mardinturları",
+  "slides": [
+    {
+      "template": "kapak",
+      "photo": "foto/tur/tur-108.jpg",
+      "kicker": "2 gece 3 gün · Özel araç",
+      "title": "Mardin, Midyat\n& Şanlıurfa",
+      "subtitle": "Güneydoğu'yu 3 günde keşfedin: **Şahmeran Tur** programımız 👇"
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-114.jpg",
+      "num": "1",
+      "kicker": "1. Gün",
+      "title": "Mardin",
+      "text": "Deyrulzafaran Manastırı ve Kasımiye Medresesi; ardından **Ulu Cami, Zinciriye, Kırklar Kilisesi** ve abbaralar arasında çarşı yürüyüşü."
+    },
+    {
+      "template": "liste",
+      "kicker": "2. Gün",
+      "title": "2  Dara ve Midyat",
+      "items": [
+        {
+          "icon": "🏛️",
+          "text": "**Dara Antik Kenti**: zindan, nekropol, sarnıçlar, agora ve surlar."
+        },
+        {
+          "icon": "💧",
+          "text": "Doğanın içinde **Beyaz Su**'da dinlenme molası, Midyat'ta öğle yemeği."
+        },
+        {
+          "icon": "⛪",
+          "text": "**Mor Gabriel (Deyrulumur) Manastırı**: 1600 yıllık emanet."
+        },
+        {
+          "icon": "🏘️",
+          "text": "**Midyat Konuk Evi, Gelüşke Han** ve Midyat mağaraları."
+        },
+        {
+          "icon": "🛍️",
+          "text": "**Midyat çarşısı**: telkari, badem şekeri, baharat."
+        }
+      ]
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-029.jpg",
+      "num": "3",
+      "kicker": "3. Gün · Şanlıurfa",
+      "title": "Göbeklitepe",
+      "text": "Günün ilk durağı: dünya tarihini baştan yazdıran keşif, **Göbeklitepe**."
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-028.jpg",
+      "num": "3",
+      "kicker": "3. Gün · Şanlıurfa",
+      "title": "Balıklıgöl ve çarşılar",
+      "text": "Şanlıurfa Müzesi ve Mozaik Müzesi'nin ardından **Balıklıgöl**'de serbest zaman, Bedesten ve Bakırcılar Çarşısı."
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-111.jpg",
+      "title": "Güneydoğu'yu\n3 günde keşfedin",
+      "text": "Özel araç ve yerel rehber eşliğinde.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ]
+}

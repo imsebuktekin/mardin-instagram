@@ -42,3 +42,6 @@ Kaynaklar `kaynak/` altında. Bir konu kullanıldığında aşağıdaki "Kullan�
 - 2026-12-02: Kışın Mardin turu (mevsim)
 - 2026-12-04: Telkari Tur, günübirlik Mardin-Midyat (tur)
 - 2026-12-07: Mardin taşı, günde üç renk (ilham)
+- 2026-12-09: Misafir memnuniyet videosu (Reels, misafir)
+- 2026-12-11: Şahmeran Tur, 2 gece 3 gün Mardin-Midyat-Şanlıurfa (tur)
+- 2026-12-14: Zinciriye ve Kasımiye medreseleri (bilgi)
