@@ -29,7 +29,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 280
     steps:
+      # Kuyrukta bekleyen iş, kendinden önceki işin "yayınlandı" kaydını görsün diye
+      # tetikleyen eski commit'i değil dalın EN SON halini al.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - name: Gönderileri doğrula
         run: python3 tools/publish.py validate

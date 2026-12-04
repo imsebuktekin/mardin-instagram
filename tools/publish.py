@@ -180,6 +180,11 @@ def publish(d, dry=False):
             "ya da IMAGE_BASE_URL ile başka bir herkese açık adres verin."
         )
     uid = env("IG_USER_ID", required=True)
+    dup = already_posted(uid, post["caption"])
+    if dup:
+        print(f"! {d} zaten Instagram'da var ({dup.get('permalink')}); tekrar paylaşılmıyor.")
+        mark_published(f, post, dup.get("id"), dup.get("permalink", ""))
+        return False
     if reel:
         params = {"media_type": "REELS", "video_url": urls[0], "caption": post["caption"],
                   "share_to_feed": "true"}
@@ -199,14 +204,40 @@ def publish(d, dry=False):
         cid = api("POST", f"{uid}/media", {
             "media_type": "CAROUSEL", "children": ",".join(children), "caption": post["caption"]})["id"]
     wait_container(cid)
+    # Son kontrol: bekleme sırasında başka bir iş paylaştıysa yayınlama
+    dup = already_posted(uid, post["caption"])
+    if dup:
+        print(f"! {d} bu arada başka bir işte paylaşılmış ({dup.get('permalink')}); atlanıyor.")
+        mark_published(f, post, dup.get("id"), dup.get("permalink", ""))
+        return False
     mid = api("POST", f"{uid}/media_publish", {"creation_id": cid})["id"]
     link = api("GET", mid, {"fields": "permalink"}).get("permalink", "")
+    mark_published(f, post, mid, link)
+    print(f"✓ Yayınlandı: {link or mid}")
+    return True
+
+
+def mark_published(f, post, mid, link):
     post["status"] = "yayinlandi"
     post["published"] = {"media_id": mid, "permalink": link,
                          "at": datetime.now(TR).isoformat(timespec="seconds")}
     f.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"✓ Yayınlandı: {link or mid}")
-    return True
+
+
+def already_posted(uid, caption):
+    """Aynı açıklamayla son 4 günde paylaşılmış gönderi varsa onu döndürür (çift paylaşım önlemi)."""
+    want = " ".join(caption.split())
+    res = api("GET", f"{uid}/media", {"fields": "id,caption,permalink,timestamp", "limit": "15"})
+    since = datetime.now(timezone.utc) - timedelta(days=4)
+    for m in res.get("data", []):
+        ts = m.get("timestamp", "")
+        try:
+            when = datetime.strptime(ts, "%Y-%m-%dT%H:%M:%S%z")
+        except ValueError:
+            continue
+        if when >= since and " ".join((m.get("caption") or "").split()) == want:
+            return m
+    return None
 
 
 def due_posts(now):
