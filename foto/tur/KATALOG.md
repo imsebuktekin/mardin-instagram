@@ -110,5 +110,6 @@ Acente sahibi bir fotoğrafın yerini düzeltirse bu tablo güncellenir.
 | tur-121 | Taş bina ve kemerli kapı, su birikintisinde yansıma | ? |
 
 ## 📷 Fotoğrafçı hakkı
-- **tur-112, tur-113, tur-116, tur-117, tur-124, tur-127: Feyzi Çölgeçen'e ait** (acente sahibi bildirdi, 4 Aralık 2026). Bu fotoğrafları kullanan her gönderinin açıklamasına `📷 Fotoğraflar: Feyzi Çölgeçen` satırı eklenir.
-- Aynı yüklemedeki diğer profesyonel görünümlü kareler (tur-103, 105, 107, 109, 110, 111, 114, 118, 119, 120, 121, 122, 123, 125) aynı fotoğrafçının olabilir; doğrulanana kadar bunlar da kullanılırsa aynı satır eklenir.
+- **Feyzi Çölgeçen'e ait, paylaşım izni var** (acente sahibi bildirdi, 4 Aralık 2026): 2 Aralık yüklemesindeki tüm profesyonel kareler: tur-103, 105, 107, 109, 110, 111, 112, 113, 114, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 127.
+- Bunlardan birini kullanan her gönderinin açıklamasına `📷 Fotoğraflar: Feyzi Çölgeçen` satırı eklenir (hashtag'lerden hemen önce). Etiket (@) gerekmez.
+- Misafir/grup fotoğrafları (tur-100, 101, 102, 104, 106, 108, 115, 126) acentenindir; kredi gerekmez.
