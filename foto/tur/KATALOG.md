@@ -105,6 +105,10 @@ Acente sahibi bir fotoğrafın yerini düzeltirse bu tablo güncellenir.
 | tur-104 | Tepede şehir, koyun sürüsü (tur-076'ya benzer) | ? |
 | tur-108 | Taş meydanda büyük misafir grubu, özçekim | ? |
 | tur-100 | Kayalık vadide nehir kıyısında misafir grubu | ? |
-| tur-102 | Çok süslü taş taç kapı önünde misafir grubu (Mardin dışı olabilir) | ? |
+| tur-102 | Divriği Ulu Camii taç kapısı önünde misafir grubu (acente Divriği'ye de tur yapıyor; Mardin diye kullanma) | ✅ (Divriği) |
 | tur-115 | Çan kuleli beyaz taş Süryani kilisesi | ? |
 | tur-121 | Taş bina ve kemerli kapı, su birikintisinde yansıma | ? |
+
+## 📷 Fotoğrafçı hakkı
+- **tur-112, tur-113, tur-116, tur-117, tur-124, tur-127: Feyzi Çölgeçen'e ait** (acente sahibi bildirdi, 4 Aralık 2026). Bu fotoğrafları kullanan her gönderinin açıklamasına `📷 Fotoğraflar: Feyzi Çölgeçen` satırı eklenir.
+- Aynı yüklemedeki diğer profesyonel görünümlü kareler (tur-103, 105, 107, 109, 110, 111, 114, 118, 119, 120, 121, 122, 123, 125) aynı fotoğrafçının olabilir; doğrulanana kadar bunlar da kullanılırsa aynı satır eklenir.
