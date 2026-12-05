@@ -96,6 +96,7 @@ Acente sahibi bir fotoğrafın yerini düzeltirse bu tablo güncellenir.
 | tur-106, tur-118 | Ulu Cami minaresi, gündüz | ✅ |
 | tur-112, tur-113 | Ulu Cami minaresi, gece, ova ışıkları | ✅ |
 | tur-126 | Ulu Cami minaresi önünde misafir grubu | ✅ |
+| tur-128 | **Ulu Cami minaresi, sisli kış akşamı ("kış modu")**: acentenin kendi fotoğrafı | ✅ |
 | tur-109 | Işıklı minareler, gece (Şehidiye olabilir) | ≈ |
 | tur-120 | Gece Mardin caddesi, arkada minare | ≈ |
 | tur-105 | Eski Mardin çatıları ve minare, gün batımı | ✅ (Mardin) |
