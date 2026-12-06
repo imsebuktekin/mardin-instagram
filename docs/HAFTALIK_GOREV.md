@@ -7,6 +7,7 @@ Amaç: **gelecek haftanın 3 gönderisini** (Pazartesi, Çarşamba, Cuma 12:00) 
 3. Konu seç. Haftalık denge:
    - 1 **tur/program** gönderisi (bir turu durak durak anlatan karusel),
    - 1 **bilgi/rehber** gönderisi (blog yazısından: gezilecek yer, ipucu, tarih, mevsim, yemek, alışveriş),
+   - Ayda en az 2 kez bir gönderiye `yorum` şablonuyla gerçek misafir yorumu ekle (`kaynak/yorumlar.md`; uydurma yok, metni değiştirme; kullandığını işaretle). Yorumlar biterse ekleme.
    - 1 **duygu/ilham** gönderisi (Mardin taşı, gün batımı, misafir anısı, "biliyor muydunuz").
    Mevsime ve yaklaşan özel günlere (bayram, yılbaşı, sömestr, Kültür Yolu Festivali, bienal) göre uyarla. Kullandığın konuyu `docs/KONU_HAVUZU.md` içinde "Kullanılanlar" bölümüne tarihle ekle.
 4. Bilgiyi `kaynak/` altından al. Blog yazısını kelimesi kelimesine kopyalama, kendi cümlelerinle özetle. Emin olmadığın bilgiyi yazma.

@@ -5,7 +5,7 @@ Bu depo, yerel tur acentesi **Mardin Gezi Rehberim (Nocturnal Travel Agency)** i
 - Haftalık içerik görevi: **docs/HAFTALIK_GOREV.md** dosyasını oku ve adım adım uygula.
 - Acente bilgileri: `kaynak/acente.md`. Tur programları: `kaynak/turlar/`. Blog yazıları: `kaynak/blog-yazilari.txt`.
 - Konu havuzu ve kullanılan konular: `docs/KONU_HAVUZU.md`.
-- Görsel üretimi: `node tools/render.js posts/<tarih>` (şablonlar `tools/render.js` içinde; kapak, durak, liste, soz, cta).
+- Görsel üretimi: `node tools/render.js posts/<tarih>` (şablonlar `tools/render.js` içinde; kapak, durak, liste, soz, yorum, cta). Misafir yorumları: `kaynak/yorumlar.md` (yalnız oradaki gerçek yorumlar, kelimesi kelimesine).
 - Video (Reels): `node tools/reel.js <video> posts/<tarih>`: dikey 1080×1920, sıcak filtre, logo filigranı, alt bant, WhatsApp kapanış kartı. Ham videolar depoya konmaz, yalnız işlenmiş `reel.mp4`.
 - Paylaşım: `.github/workflows/publish.yml` (Pzt/Çrş/Cum 12:00 TR) ve `tools/publish.py`.
 - Kimlik bilgileri (IG_ACCESS_TOKEN, IG_USER_ID) depoya ASLA yazılmaz; GitHub Actions gizli değerlerindedir.

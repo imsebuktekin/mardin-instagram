@@ -142,6 +142,38 @@ T.soz = (s, ctx) => `
   ${ctx.total > 1 ? `<div class="pager">${ctx.index}/${ctx.total}</div>` : ''}
 </div>`;
 
+// Misafir yorumu kartı: fotoğraf zemin, krem kart, yıldızlar, alıntı, isim ve kaynak.
+// Alanlar: photo, stars (1-5), quote, author, meta (ör. "Ekim 2025 · Mardin turu"), source ("Google" | "Tripadvisor"), kicker
+T.yorum = (s, ctx) => {
+  const n = Math.max(0, Math.min(5, s.stars ?? 5));
+  const len = String(s.quote || '').length;
+  const size = s.size || (len > 260 ? 34 : len > 170 ? 39 : len > 100 ? 45 : 52);
+  return `
+<div class="slide">
+  ${s.photo ? `<div class="bg" style="background-image:url('${fileUrl(s.photo)}');background-position:${s.focus || 'center'};filter:blur(3px);transform:scale(1.04)"></div>` : ''}
+  <div class="shade" style="background:${s.photo ? 'rgba(20,26,36,.55)' : C.navy}"></div>
+  <img class="logo" src="${fileUrl('brand/logo/logo.png')}">
+  <div style="position:absolute;left:70px;right:70px;top:50%;transform:translateY(-50%);background:${C.cream};border-radius:28px;padding:70px 68px 56px;box-shadow:0 30px 80px rgba(0,0,0,.35);color:${C.navy}">
+    <div style="position:absolute;top:-58px;left:56px;width:116px;height:116px;border-radius:50%;background:${C.accent};display:flex;align-items:center;justify-content:center;font-family:'Playfair Display';font-weight:800;font-size:120px;color:#fff;line-height:1;padding-top:48px">“</div>
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div style="font-size:44px;letter-spacing:6px;color:#F5B83D">${'★'.repeat(n)}<span style="color:#d9cfbf">${'★'.repeat(5 - n)}</span></div>
+      <div style="font-size:22px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:${C.accentDark}">${esc(s.kicker || 'Misafir yorumu')}</div>
+    </div>
+    <p style="font-family:'Playfair Display';font-style:italic;font-weight:500;font-size:${size}px;line-height:1.38;margin-top:34px">${rich(s.quote).replace(/<b>/g, `<b style="color:${C.accentDark}">`)}</p>
+    <div style="width:90px;height:5px;background:${C.sand};border-radius:3px;margin-top:40px"></div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:26px;gap:20px">
+      <div>
+        <div style="font-size:34px;font-weight:700">${esc(s.author)}</div>
+        ${s.meta ? `<div style="font-size:24px;margin-top:8px;opacity:.7">${esc(s.meta)}</div>` : ''}
+      </div>
+      ${s.source ? `<div style="flex:none;font-size:22px;font-weight:700;letter-spacing:2px;border:2px solid ${C.navy};border-radius:40px;padding:10px 22px">${esc(s.source)} yorumu</div>` : ''}
+    </div>
+  </div>
+  <div class="handle">@${brand.instagram}</div>
+  ${ctx.total > 1 ? `<div class="pager">${ctx.index}/${ctx.total}</div>` : ''}
+</div>`;
+};
+
 async function main() {
   const dir = path.resolve(process.argv[2] || '');
   const postFile = path.join(dir, 'post.json');
@@ -156,7 +188,7 @@ async function main() {
     const tpl = T[s.template];
     if (!tpl) throw new Error('Bilinmeyen şablon: ' + s.template);
     if (s.photo && !fs.existsSync(path.resolve(ROOT, s.photo))) throw new Error('Fotoğraf yok: ' + s.photo);
-    const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fontFaces()}${BASE_CSS}</style></head><body>${tpl(s, { index: i + 1, total: slides.length })}</body></html>`;
+    const html = `<!doctype html><html lang="tr"><head><meta charset="utf-8"><style>${fontFaces()}${BASE_CSS}</style></head><body>${tpl(s, { index: i + 1, total: slides.length })}</body></html>`;
     const tmp = path.join(dir, '.render.html');
     fs.writeFileSync(tmp, html);
     await page.goto('file://' + tmp);

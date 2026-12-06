@@ -39,7 +39,7 @@ function fontFaces() {
   }).join('\n');
 }
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const page = (body, bg = 'transparent') => `<!doctype html><html><head><meta charset="utf-8"><style>${fontFaces()}
+const page = (body, bg = 'transparent') => `<!doctype html><html lang="tr"><head><meta charset="utf-8"><style>${fontFaces()}
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:${W}px;height:${H}px;background:${bg};overflow:hidden}
 body{font-family:Montserrat,sans-serif;color:${C.cream};-webkit-font-smoothing:antialiased}
 b{color:${C.sand}}</style></head><body>${body}</body></html>`;
