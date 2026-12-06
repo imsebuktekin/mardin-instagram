@@ -3,7 +3,7 @@
   "publish_at": "2026-12-11T12:00:00+03:00",
   "status": "hazir",
   "type": "carousel",
-  "caption": "🗺️ 3 günde Mardin turu, Midyat ve Şanlıurfa: Şahmeran Tur programımız!\n\nGüneydoğu'yu acele etmeden görmek isteyenler için 2 gece 3 günlük, en çok tercih edilen ikinci programımız 👇\n\n1️⃣ Mardin 🏛️ Deyrulzafaran Manastırı, Kasımiye Medresesi, Ulu Cami, Zinciriye Medresesi, Kırklar Kilisesi ve abbaralar arasında çarşı yürüyüşü\n2️⃣ Dara ve Midyat ⛪ Dara Antik Kenti, Beyaz Su molası, Mor Gabriel Manastırı, Midyat Konuk Evi, Gelüşke Han ve Midyat çarşısı\n3️⃣ Şanlıurfa 🌿 Göbeklitepe, Şanlıurfa Müzesi ve Mozaik Müzesi, Balıklıgöl, Bedesten ve Bakırcılar Çarşısı\n\n✅ Havalimanı, otogar veya konakladığınız yerden alış\n✅ Özel araç ve yerel rehber eşliği\n✅ Saatler size göre ayarlanabilir\n\nBu Mardin gezisini birlikte yapmak istediğiniz kişiyi etiketleyin 👇\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #güneydoğuturu #mardinturları",
+  "caption": "🗺️ 3 günde Mardin turu, Midyat ve Şanlıurfa: Şahmeran Tur programımız!\n\nGüneydoğu'yu acele etmeden görmek isteyenler için 2 gece 3 günlük, en çok tercih edilen ikinci programımız 👇\n\n1️⃣ Mardin 🏛️ Deyrulzafaran Manastırı, Kasımiye Medresesi, Ulu Cami, Zinciriye Medresesi, Kırklar Kilisesi ve abbaralar arasında çarşı yürüyüşü\n2️⃣ Dara ve Midyat ⛪ Dara Antik Kenti, Beyaz Su molası, Mor Gabriel Manastırı, Midyat Konuk Evi, Gelüşke Han ve Midyat çarşısı\n3️⃣ Şanlıurfa 🌿 Göbeklitepe, Şanlıurfa Müzesi ve Mozaik Müzesi, Balıklıgöl, Bedesten ve Bakırcılar Çarşısı\n\n✅ Havalimanı, otogar veya konakladığınız yerden alış\n✅ Özel araç ve yerel rehber eşliği\n✅ Saatler size göre ayarlanabilir\n\n⭐ Kaydırın, bu turu yapan misafirimizin Google yorumu da içeride.\n\nBu Mardin gezisini birlikte yapmak istediğiniz kişiyi etiketleyin 👇\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #güneydoğuturu #mardinturları",
   "slides": [
     {
       "template": "kapak",
@@ -64,6 +64,15 @@
       "text": "Şanlıurfa Müzesi ve Mozaik Müzesi'nin ardından **Balıklıgöl**'de serbest zaman, Bedesten ve Bakırcılar Çarşısı."
     },
     {
+      "template": "yorum",
+      "photo": "foto/tur/tur-126.jpg",
+      "stars": 5,
+      "quote": "3 günlük Mardin-Midyat turu, başından sonuna kadar harika bir deneyimdi. … Her detayın özenle düşünüldüğü, kendimizi yalnızca bir müşteri değil, **misafir gibi** hissettiğimiz harika bir organizasyondu.",
+      "author": "Volkan Y.",
+      "meta": "Ekim 2026 · 3 günlük Mardin-Midyat turu",
+      "source": "Google"
+    },
+    {
       "template": "cta",
       "photo": "foto/tur/tur-111.jpg",
       "title": "Güneydoğu'yu\n3 günde keşfedin",
@@ -76,6 +85,7 @@
     "03.jpg",
     "04.jpg",
     "05.jpg",
-    "06.jpg"
+    "06.jpg",
+    "07.jpg"
   ]
 }

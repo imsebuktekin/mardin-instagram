@@ -45,7 +45,7 @@ Highly recommended!
 <!-- Google (Mardin & GAP Turu), 204 karakter -->
 23-25 Ekim tarihinde 8 kişilik bir grup ile yaptığımız Mardin yöresi gezimizden çok memnun kaldık. Rehberimiz Orhan Bey bizden tam puan aldı. Tur sahibi bizzat aradı, hatırımızı sordu, hediyeler verdiler.
 
-## Google · Volkan Y. · 5/5 · 2026-10-26
+## Google · Volkan Y. · 5/5 · 2026-10-26 · Kullanıldı: 2026-12-11
 <!-- Google (Mardin & GAP Turu), 690 karakter -->
 3 günlük Mardin-Midyat turu, başından sonuna kadar harika bir deneyimdi. Tur rehberimiz Orhan Bey, hem engin bilgisi hem de güler yüzü ve samimiyetiyle gezimizi çok daha keyifli ve unutulmaz hâle getirdi. Kullandığımız araç son model, son derece konforlu ve temizdi.
 
