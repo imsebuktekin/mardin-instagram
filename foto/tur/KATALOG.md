@@ -114,3 +114,86 @@ Acente sahibi bir fotoğrafın yerini düzeltirse bu tablo güncellenir.
 - **Feyzi Çölgeçen'e ait, paylaşım izni var** (acente sahibi bildirdi, 4 Aralık 2026): 2 Aralık yüklemesindeki tüm profesyonel kareler: tur-103, 105, 107, 109, 110, 111, 112, 113, 114, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 127.
 - Bunlardan birini kullanan her gönderinin açıklamasına `📷 Fotoğraflar: Feyzi Çölgeçen` satırı eklenir (hashtag'lerden hemen önce). Etiket (@) gerekmez.
 - Misafir/grup fotoğrafları (tur-100, 101, 102, 104, 106, 108, 115, 126) acentenindir; kredi gerekmez.
+
+## Google İşletme Profili fotoğrafları (Takeout, 6 Aralık 2026): tur-129 … tur-204
+Acentenin kendi tur fotoğrafları (gruplar, araçlar, belgeler). Kesinlik işaretleri satır içinde (✅ ≈ ?). ⚠️ pankart: görünen pankart bir kurum/müşteri adı taşıyor, kapakta ve büyük kullanma.
+Profilde ayrıca ~90 profesyonel/sosyal medya tarzı fotoğraf var (bazılarında başka fotoğrafçıların filigranı); hakları netleşmediği için depoya alınmadı.
+
+| Dosya | İçerik |
+|---|---|
+| tur-129 | Taş kapı önünde büyük grup, kurum pankartı ⚠️ pankart |
+| tur-130 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-131 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-132 | TÜRSAB belgesi plaketi (Nocturnal Travel Agency, 15355) |
+| tur-133 | Havalimanında misafir karşılama, minibüs |
+| tur-134 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-135 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-136 | Tur otobüsü ve midibüs |
+| tur-137 | Tur otobüsü ve midibüs |
+| tur-138 | Sema gösterisi, taş mekân ? |
+| tur-139 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-140 | Kurak arazide yalnız ağaç ? |
+| tur-141 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-142 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-143 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-144 | VIP minibüs (siyah) |
+| tur-145 | Kayaya oyulmuş mezarlar önünde misafirler (Dara olabilir) ≈ |
+| tur-146 | VIP minibüs (beyaz) |
+| tur-147 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-148 | VIP minibüs (siyah) |
+| tur-149 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-150 | VIP minibüs (beyaz) |
+| tur-151 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-152 | Yeraltı sarnıcı, ışık huzmesi, grup (Dara olabilir) ≈ |
+| tur-153 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-154 | Tekne turu, misafir grubu (Halfeti olabilir) ? |
+| tur-155 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-156 | Göbeklitepe kazı alanı ✅ |
+| tur-157 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-158 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-159 | Göbeklitepe kazı alanı ✅ |
+| tur-160 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-161 | Midyat çarşısında kafe önünde misafirler ≈ (Midyat) |
+| tur-162 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-163 | Kaya mezarı girişinde misafirler (Dara olabilir) ≈ |
+| tur-164 | #mardin yazısı önünde misafirler, arkada Mardin ✅ |
+| tur-165 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-166 | Renkli dar sokakta misafirler ? |
+| tur-167 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-168 | Zincirli korkuluk ve Ulu Cami minaresi, ova ✅ |
+| tur-169 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-170 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-171 | Ulu Cami minaresi gece, Mardin ✅ |
+| tur-172 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-173 | Ulu Cami minaresi gece, Mardin ✅ |
+| tur-174 | Kemerli avluda grup ? |
+| tur-175 | Kemerli avluda büyük grup, kurum pankartı ⚠️ pankart |
+| tur-176 | Geniş merdivenli taş avlu, kalabalık grup (Deyrulzafaran olabilir) ≈ |
+| tur-177 | Geniş merdivenli taş avlu, kalabalık grup (Deyrulzafaran olabilir) ≈ |
+| tur-178 | Çan kuleli avluda grup (Deyrulzafaran olabilir) ≈ |
+| tur-179 | Merdivenli taş avlu, boş (Deyrulzafaran olabilir) ≈ |
+| tur-180 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-181 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-182 | Oymalı taç kapı önünde grup ? |
+| tur-183 | Yeraltı sarnıcı, ışık huzmesi, grup (Dara olabilir) ≈ |
+| tur-184 | Çan kuleli kilise önünde grup (Midyat olabilir) ≈ |
+| tur-185 | Minibüs |
+| tur-186 | VIP minibüs (beyaz) |
+| tur-187 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-188 | Gece Mardin ışıkları ✅ (Mardin) |
+| tur-189 | VIP minibüs (siyah) |
+| tur-190 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-191 | Gün batımı, terasta büyük grup ? |
+| tur-192 | Gün batımı, terasta büyük grup ? |
+| tur-193 | Antik kalıntı önünde büyük grup, gün batımı ? |
+| tur-194 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-195 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-196 | Bazalt taş bina önünde grup (Diyarbakır olabilir) ≈ |
+| tur-197 | Bazalt kemer altında grup (Diyarbakır olabilir) ≈ |
+| tur-198 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-199 | Dükkân önünde misafirler, alışveriş ? |
+| tur-200 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-201 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-202 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-203 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
+| tur-204 | Renkli dar sokakta misafirler ? |
