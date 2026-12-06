@@ -22,7 +22,7 @@ Her iki Google kaydının yorumları da kullanılabilir; görselde kaynak etiket
 ## Yorumlar
 Kaynak: Google İşletme Profili dışa aktarımı (Takeout, 6 Aralık 2026); 4-5 yıldızlı, 40 karakterden uzun yorumlar, en yeniden eskiye. Google'ın otomatik çevirileri çıkarıldı, yorumun orijinal dili bırakıldı. Tripadvisor yorumları henüz yok.
 
-⚠️ **İbrahim Bey (acente sahibi) adının geçtiği cümleleri görselde kullanma**: acente sahibi adının videodan da çıkarılmasını istedi. Bu cümleyi atla ("…") ya da başka bir yorum seç. Rehber adları (Orhan Bey, Tamara vb.) için de mümkünse adsız bir bölüm seç.
+✅ Yorum kartlarında İbrahim Bey (acente sahibi) ve rehber adları (Orhan Bey, Tamara vb.) geçebilir; acente sahibi onayladı (7 Aralık 2026).
 
 ## Google · Valeriya K. · 5/5 · 2026-11-17
 <!-- Google (Mardin & GAP Turu), 706 karakter -->
