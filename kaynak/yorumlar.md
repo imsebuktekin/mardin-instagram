@@ -12,5 +12,12 @@ Biçim:
 <yorum metni>
 ```
 
+## Kaynaklar (acente sahibi onayladı, 6 Aralık 2026)
+- Google: "Mardin & GAP Turu - Mardin Tur Şirketleri … Nocturnal Travel" (Turistik Gezi Acentesi)
+- Google: "Nocturnal Travel & Event" (Organizasyon Şirketi)
+- Tripadvisor: Nocturnal Travel Mesopotamia Mardin Tours
+
+Her iki Google kaydının yorumları da kullanılabilir; görselde kaynak etiketi "Google" yazılır.
+
 ## Yorumlar
 (Henüz eklenmedi: acente sahibinden kopyalanmış metin veya ekran görüntüsü bekleniyor.)
