@@ -41,7 +41,7 @@ Good hotels, amazing choice of restaurants and nice planning. We had no problems
 Very interesting programs of visiting Istanbul, Mesopotamia, Cappadokia, reasonable prices, interesting programs, nice authentic hotels, clean comfortable transport, professional drivers and guides!
 Highly recommended!
 
-## Google · İlker Ç. · 5/5 · 2026-10-28
+## Google · İlker Ç. · 5/5 · 2026-10-28 · Kullanıldı: 2026-12-18
 <!-- Google (Mardin & GAP Turu), 204 karakter -->
 23-25 Ekim tarihinde 8 kişilik bir grup ile yaptığımız Mardin yöresi gezimizden çok memnun kaldık. Rehberimiz Orhan Bey bizden tam puan aldı. Tur sahibi bizzat aradı, hatırımızı sordu, hediyeler verdiler.
 
@@ -148,7 +148,7 @@ Mardin, Diyarbakır ve Şanlıurfa’yı kapsayan harika bir gezi deneyimimiz ol
 <!-- Google (Mardin & GAP Turu), 52 karakter -->
 İbrahim bey ve muhammed bey e çok teşekkür ediyoruz,
 
-## Google · Ece K. · 5/5 · 2025-04-13
+## Google · Ece K. · 5/5 · 2025-04-13 · Kullanıldı: 2026-12-18
 <!-- Google (Mardin & GAP Turu), 262 karakter -->
 Merhaba,Mardin Midyat turumuz için İbrahim bey ve transferlerimiz için Muhammed bey’e çok teşekkür ederiz. Konforlu,güvenli bir gezi geçirdik.14 kişilik Çocuklu bir gruptuk İbrahim  bey’in anlatımları her yaşdan insanın anlayacağı şekildeydi.Çok teşekkür ederiz.
 
@@ -176,7 +176,7 @@ Misafirlerimizi en iyi şekilde ağırlayan en profesyonel Mardin tür şirketin
 <!-- Google (Mardin & GAP Turu), 213 karakter -->
 Mardin zaten çok büyülü bir şehir. Bir de memleketini seven ve iyi bilen bir insanın yardımıyla bu kültürü tanımak şahane bir deneyim oldu. Tatilimizi bir kat daha güzelleştiren İbrahim Bey'e gönülden teşekkürler.
 
-## Google · Ozge K. · 5/5 · 2022-10-08
+## Google · Ozge K. · 5/5 · 2022-10-08 · Kullanıldı: 2026-12-18
 <!-- Google (Mardin & GAP Turu), 305 karakter -->
 İbrahim beyle harika bir günübirlik tur geçirdik. 6 kişilik kız grubu olarak hem güvenli, hem keyifli, hem de eğlenceli bir Mardin günüydü. Kendisi Mardin’deki tarihi mekanlarla ilgili son derece bilgili, can alıcı detaylara değiniyor. Güneydoğu, İbrahim bey ile gezilir, kendisine çok teşekkür ediyoruz🙏👋
 
@@ -184,7 +184,7 @@ Mardin zaten çok büyülü bir şehir. Bir de memleketini seven ve iyi bilen bi
 <!-- Google (Nocturnal Travel), 268 karakter -->
 İzmir den 5 kişilik arkadaş grubu olarak geldik. Karşımıza kimin çıkacağını bilmediğimiz için ilk başta tedirgindik fakat çok şükür İbrahim bey ile tura çıktık ve bize olabilecek en güzel Mardin turunu yaşattı.  Kendisine teşekkür eder,  kariyerinde başarılar dilerim.
 
-## Google · Cesur B. · 5/5 · 2022-08-22
+## Google · Cesur B. · 5/5 · 2022-08-22 · Kullanıldı: 2026-12-18
 <!-- Google (Mardin & GAP Turu), 220 karakter -->
 Ankara'dan 12 kişilik ekibimizle geldik, firma yetkilileri en baştan beri çok ilgili ve nazikti. İbrahim bey A dan Z ye ihtiyacımız olan herşeyi karşıladı. Güneydoğu turu yapmak isteyen herkese bu şirketi tavsiye ederim.
 

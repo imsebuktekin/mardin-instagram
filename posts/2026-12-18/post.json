@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-18",
+  "publish_at": "2026-12-18T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "yorum",
+  "caption": "⭐ Mardin turu yapan misafirlerimiz anlatıyor: Google'daki yorumlarınızdan seçtiklerimiz.\n\nYıllardır aileler, arkadaş grupları ve kurumlarla Mardin, Midyat ve Güneydoğu'yu geziyoruz 🗺️ Bize en çok güç veren şey, turdan sonra yazdığınız bu satırlar 🙏\n\n👨‍👩‍👧 Çocuklu ailelerden 6 kişilik arkadaş gruplarına\n🚐 Günübirlik Mardin turundan 3 günlük Mardin Midyat turuna\n💬 Her yorumu tek tek okuyor, her birine teşekkür ediyoruz\n\nYorum yazan tüm misafirlerimize gönülden teşekkürler ❤️ Kaydırın, sözü onlara bırakalım 👉\n\nSıradaki misafirimiz siz olun ✨\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardinturları #mardingezisi",
+  "slides": [
+    {
+      "template": "kapak",
+      "photo": "foto/tur/tur-191.jpg",
+      "kicker": "Misafirlerimiz anlatıyor",
+      "title": "Sizin sözleriniz,\nbizim gururumuz",
+      "subtitle": "Google'daki **5 yıldızlı** yorumlarınızdan seçtiklerimiz 👇"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-194.jpg",
+      "stars": 5,
+      "quote": "23-25 Ekim tarihinde 8 kişilik bir grup ile yaptığımız Mardin yöresi gezimizden çok memnun kaldık. Rehberimiz Orhan Bey bizden tam puan aldı. Tur sahibi bizzat aradı, hatırımızı sordu, hediyeler verdiler.",
+      "author": "İlker Ç.",
+      "meta": "Ekim 2026",
+      "source": "Google"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-195.jpg",
+      "stars": 5,
+      "quote": "Merhaba,Mardin Midyat turumuz için İbrahim bey ve transferlerimiz için Muhammed bey’e çok teşekkür ederiz. Konforlu,güvenli bir gezi geçirdik.14 kişilik Çocuklu bir gruptuk İbrahim  bey’in anlatımları her yaşdan insanın anlayacağı şekildeydi.Çok teşekkür ederiz.",
+      "author": "Ece K.",
+      "meta": "Nisan 2025",
+      "source": "Google"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-198.jpg",
+      "stars": 5,
+      "quote": "İbrahim beyle harika bir günübirlik tur geçirdik. 6 kişilik kız grubu olarak hem güvenli, hem keyifli, hem de eğlenceli bir Mardin günüydü. Kendisi Mardin’deki tarihi mekanlarla ilgili son derece bilgili, can alıcı detaylara değiniyor. Güneydoğu, İbrahim bey ile gezilir, kendisine çok teşekkür ediyoruz🙏👋",
+      "author": "Ozge K.",
+      "meta": "Ekim 2022",
+      "source": "Google"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-200.jpg",
+      "stars": 5,
+      "quote": "Ankara'dan 12 kişilik ekibimizle geldik, firma yetkilileri en baştan beri çok ilgili ve nazikti. İbrahim bey A dan Z ye ihtiyacımız olan herşeyi karşıladı. Güneydoğu turu yapmak isteyen herkese bu şirketi tavsiye ederim.",
+      "author": "Cesur B.",
+      "meta": "Ağustos 2022",
+      "source": "Google"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-193.jpg",
+      "title": "Sıradaki misafirimiz\nsiz olun",
+      "text": "Yerel rehberlerle butik Mardin turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ]
+}

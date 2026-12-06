@@ -4,10 +4,12 @@ Amaç: **gelecek haftanın 3 gönderisini** (Pazartesi, Çarşamba, Cuma 12:00) 
 
 1. `CLAUDE.md` içindeki değişmez kuralları oku. Sonra `docs/KONU_HAVUZU.md`, `kaynak/acente.md` ve son 6 gönderinin `post.json` açıklamalarını oku (tekrar etme).
 2. Hangi tarihlerin eksik olduğunu bul: bugünden itibaren 10 gün içindeki her Pzt/Çrş/Cum için `posts/<tarih>/post.json` var mı? Yalnız eksik olanları hazırla. Var olan gönderilere (ör. acentenin videosundan hazırlanmış Reels) dokunma; o hafta onu "duygu/ilham" ya da "misafir" gönderisi say.
-3. Konu seç. Haftalık denge:
+3. **Kategori dengesi (acente sahibinin talimatı, 7 Aralık 2026): gönderilerin %50'si yorum, %50'si içerik.** Her `post.json`'a `"kategori": "yorum"` ya da `"kategori": "icerik"` yaz. Son 6 gönderinin kategorisine bak ve yorum ile içerik sayısını eşitleyecek şekilde seç (haftada bir 2 yorum + 1 içerik, ertesi hafta 1 yorum + 2 içerik).
+   - **Yorum gönderisi:** kapak + 3-5 `yorum` kartı + `cta` (örnek: `posts/2026-12-18`). Misafir videosu (Reels) da yorum sayılır. Yorumlar yalnız `kaynak/yorumlar.md`'den, kelimesi kelimesine; "Kullanıldı" işaretli olanları 2 ay tekrar kullanma; kullandıklarını işaretle. Arka planda acentenin grup fotoğrafları (bulanık) kullanılabilir. Yorumlar biterse içerik gönderisi yap.
+   - **İçerik gönderisi:** ilk gönderiler gibi bilgi ve fotoğraf ağırlıklı karusel; aşağıdaki konu dengesine göre.
+   Konu seç (içerik gönderileri için). Denge:
    - 1 **tur/program** gönderisi (bir turu durak durak anlatan karusel),
    - 1 **bilgi/rehber** gönderisi (blog yazısından: gezilecek yer, ipucu, tarih, mevsim, yemek, alışveriş),
-   - Ayda en az 2 kez bir gönderiye `yorum` şablonuyla gerçek misafir yorumu ekle (`kaynak/yorumlar.md`; uydurma yok, metni değiştirme; kullandığını işaretle). Yorumlar biterse ekleme.
    - 1 **duygu/ilham** gönderisi (Mardin taşı, gün batımı, misafir anısı, "biliyor muydunuz").
    Mevsime ve yaklaşan özel günlere (bayram, yılbaşı, sömestr, Kültür Yolu Festivali, bienal) göre uyarla. Kullandığın konuyu `docs/KONU_HAVUZU.md` içinde "Kullanılanlar" bölümüne tarihle ekle.
 4. Bilgiyi `kaynak/` altından al. Blog yazısını kelimesi kelimesine kopyalama, kendi cümlelerinle özetle. Emin olmadığın bilgiyi yazma.
