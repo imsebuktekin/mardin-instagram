@@ -14,6 +14,7 @@ Acente sahibi bir fotoğrafın yerini düzeltirse bu tablo güncellenir.
 |---|---|
 | tur-063, tur-066, tur-071 | Başka bir firmanın pankartı/logosu görünüyor (rakip marka kuralı) |
 | tur-064 | Grup bayrağı ve tabela ön planda; yer belirsiz |
+| tur-235 | Yeni yerleşim apartmanları, gece (eski Mardin değil; tura uygun değil) |
 
 ## Mardin merkez
 | Dosya | İçerik | Kesinlik |
@@ -113,11 +114,12 @@ Acente sahibi bir fotoğrafın yerini düzeltirse bu tablo güncellenir.
 ## 📷 Fotoğrafçı hakkı
 - **Feyzi Çölgeçen'e ait, paylaşım izni var** (acente sahibi bildirdi, 4 Aralık 2026): 2 Aralık yüklemesindeki tüm profesyonel kareler: tur-103, 105, 107, 109, 110, 111, 112, 113, 114, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 127.
 - Bunlardan birini kullanan her gönderinin açıklamasına `📷 Fotoğraflar: Feyzi Çölgeçen` satırı eklenir (hashtag'lerden hemen önce). Etiket (@) gerekmez.
+- **tur-205 … tur-277** (Google profilinin profesyonel kareleri; acente sahibi 15 Aralık 2026'da Feyzi Çölgeçen'e ait olduğunu bildirdi): aşağıdaki tabloda "📷" işaretli olanlar Feyzi Çölgeçen'in; işaretsiz olanlar (telefon çekimi, grup, ofis) acentenindir.
 - Misafir/grup fotoğrafları (tur-100, 101, 102, 104, 106, 108, 115, 126) acentenindir; kredi gerekmez.
 
 ## Google İşletme Profili fotoğrafları (Takeout, 6 Aralık 2026): tur-129 … tur-204
 Acentenin kendi tur fotoğrafları (gruplar, araçlar, belgeler). Kesinlik işaretleri satır içinde (✅ ≈ ?). ⚠️ pankart: görünen pankart bir kurum/müşteri adı taşıyor, kapakta ve büyük kullanma.
-Profilde ayrıca ~90 profesyonel/sosyal medya tarzı fotoğraf var (bazılarında başka fotoğrafçıların filigranı); hakları netleşmediği için depoya alınmadı.
+Profilin profesyonel fotoğrafları ayrı bölümde: tur-205 … tur-277 (aşağıda).
 
 | Dosya | İçerik |
 |---|---|
@@ -197,3 +199,82 @@ Profilde ayrıca ~90 profesyonel/sosyal medya tarzı fotoğraf var (bazılarınd
 | tur-202 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
 | tur-203 | Misafir/grup fotoğrafı (tur, yemek, gezi) ? |
 | tur-204 | Renkli dar sokakta misafirler ? |
+
+## Google İşletme Profili profesyonel kareleri (15 Aralık 2026): tur-205 … tur-277
+📷 = **Feyzi Çölgeçen'e ait** (acente sahibi bildirdi); kullanılırsa açıklamaya `📷 Fotoğraflar: Feyzi Çölgeçen` satırı. Çoğu ~750×930 px (düşük çözünürlük): tam ekran yerine `cerceve`, `kolaj`, `ikili` ya da bulanık arka planlarda tercih et. Başka fotoğrafçının imzası görünen 7 kare depoya alınmadı. Kişilerin göründüğü kareleri "misafirimiz" diye sunma.
+
+| Dosya | İçerik | Kesinlik | Hak |
+|---|---|---|---|
+| tur-205 | Mardin panoraması, kale ve eski şehir, gün batımı | ✅ (Mardin) | 📷 Feyzi |
+| tur-206 | Taş konaklar, kemerli cepheler | ≈ | 📷 Feyzi |
+| tur-207 | Taş merdivenli sokak, kubbe | ≈ | 📷 Feyzi |
+| tur-208 | Kemerli abbara (üstü örtülü sokak), yürüyen kadın | ≈ | 📷 Feyzi |
+| tur-209 | "mardin" yazısı önünde misafir grubu | ✅ (Mardin) | acente |
+| tur-210 | Malabadi Köprüsü (Silvan, Diyarbakır) | ≈ | acente |
+| tur-211 | Taş bina balkonunda bayrak ve ziyaretçiler | ? | acente |
+| tur-212 | Kemer içinden şehir ve ova | ≈ | 📷 Feyzi |
+| tur-213 | Gece cadde, sokak lambaları | ≈ | 📷 Feyzi |
+| tur-214 | Kafesli pencere önünde siluet | ≈ | 📷 Feyzi |
+| tur-215 | Bulutlu havada Mardin ve yamaç | ✅ (Mardin) | acente |
+| tur-216 | Çift kubbeli medrese (Kasımiye olabilir) | ≈ | 📷 Feyzi |
+| tur-217 | "bilmeyen şehir" yazılı dükkân, ibrik | ≈ | 📷 Feyzi |
+| tur-218 | Karlı Mardin çatıları ve Ulu Cami | ✅ | 📷 Feyzi |
+| tur-219 | Divan, halılar ve elde çay | ≈ | 📷 Feyzi |
+| tur-220 | Cadde, dükkânlar ve minare | ≈ | 📷 Feyzi |
+| tur-221 | Ayna içinde Ulu Cami minaresi yansıması | ✅ | 📷 Feyzi |
+| tur-222 | Yukarıdan cami avlusu ve minare, ova | ≈ | 📷 Feyzi |
+| tur-223 | Yamaçta köy, otoparkta araçlar | ? | acente |
+| tur-224 | Halı üzerinde sanat yerleştirmesi | ? | acente |
+| tur-225 | Saksılı merdivenli sokak | ≈ | 📷 Feyzi |
+| tur-226 | Kemerli revaklar, kubbe, güvercin | ≈ | 📷 Feyzi |
+| tur-227 | Gece sokak, yıldızlı gök (düzenlenmiş) | ≈ | 📷 Feyzi |
+| tur-228 | Sokakta şapkalı kadın | ≈ | 📷 Feyzi |
+| tur-229 | Kubbeli medrese, bulutlu gök | ≈ | 📷 Feyzi |
+| tur-230 | Karanlık dar sokak | ≈ | 📷 Feyzi |
+| tur-231 | Gece ışıklı tarihî yapı | ≈ | 📷 Feyzi |
+| tur-232 | Kemer arasından Ulu Cami minaresi | ✅ | 📷 Feyzi |
+| tur-233 | Yamaçta köy, araçlar (tur-223 ile aynı yer) | ? | acente |
+| tur-234 | Ulu Cami minaresi ve Mezopotamya ovası | ✅ | 📷 Feyzi |
+| tur-235 | ⛔ Yeni yerleşim apartmanları | ⛔ | acente |
+| tur-236 | Karlı avluda kubbeli kilise ve çan kulesi | ≈ | 📷 Feyzi |
+| tur-237 | Kemerli salonda anne ve çocuklar | ≈ | 📷 Feyzi |
+| tur-238 | Kubbe kalıntısı önünde kadın | ? | 📷 Feyzi |
+| tur-239 | Pirinç tepside çay ve ceviz | ≈ | acente |
+| tur-240 | Mardin eski şehir, yukarıdan | ✅ (Mardin) | 📷 Feyzi |
+| tur-241 | Ulu Cami minaresi, gece ve ova ışıkları | ✅ | 📷 Feyzi |
+| tur-242 | Gece elde çay, Ulu Cami minaresi | ✅ | 📷 Feyzi |
+| tur-243 | Kemerli taş kapı, ağaç | ≈ | 📷 Feyzi |
+| tur-244 | Pencereden kubbe ve gün ışığı | ≈ | 📷 Feyzi |
+| tur-245 | Revaklı avlu ve su kanalı (Kasımiye olabilir) | ≈ | 📷 Feyzi |
+| tur-246 | Haçlı kilise kapısı | ? | acente |
+| tur-247 | Oymalı taç kapı önünde kadın | ≈ | 📷 Feyzi |
+| tur-248 | Gece kemerler ve hilal (düzenlenmiş) | ≈ | 📷 Feyzi |
+| tur-249 | Sokakta fotoğraf çeken kadın | ≈ | 📷 Feyzi |
+| tur-250 | Yamaçta Mardin evleri | ✅ (Mardin) | 📷 Feyzi |
+| tur-251 | Taş merdivende kadın | ≈ | 📷 Feyzi |
+| tur-252 | Dar merdivenli sokak | ≈ | 📷 Feyzi |
+| tur-253 | Ulu Cami minaresi ve meydan, yukarıdan | ≈ | 📷 Feyzi |
+| tur-254 | Kemerli kafesli pencerede kırmızı elbiseli kadın | ≈ | 📷 Feyzi |
+| tur-255 | Dar taş sokak | ≈ | 📷 Feyzi |
+| tur-256 | Kilise avlusu, haç, yeşil çalı | ? | acente |
+| tur-257 | Kemerli kafesli pencerede kadın | ≈ | 📷 Feyzi |
+| tur-258 | Gün batımında Mardin evleri ve kale | ✅ (Mardin) | 📷 Feyzi |
+| tur-259 | Gece fenerli sokak | ≈ | 📷 Feyzi |
+| tur-260 | Gün batımında Ulu Cami minaresi | ✅ | 📷 Feyzi |
+| tur-261 | Ulu Cami minaresi gece, ışık huzmeleri (düzenlenmiş) | ✅ | 📷 Feyzi |
+| tur-262 | Avizeli kemer, konak avlusu | ≈ | acente |
+| tur-263 | Konak terasında kırmızı elbiseli kadın | ≈ | 📷 Feyzi |
+| tur-264 | Demirci ustası, ocak | ? | 📷 Feyzi |
+| tur-265 | Bulutlu havada Ulu Cami minaresi | ✅ | 📷 Feyzi |
+| tur-266 | Renkli ışıklı gece sokağı | ≈ | 📷 Feyzi |
+| tur-267 | Mağara ağzından nehir ve vadi | ? | 📷 Feyzi |
+| tur-268 | Çiçekli dairesel merdiven | ≈ | 📷 Feyzi |
+| tur-269 | Ulu Cami, yukarıdan, gün batımı | ✅ | 📷 Feyzi |
+| tur-270 | Kemer içinden şehir, bulutlu gök | ≈ | 📷 Feyzi |
+| tur-271 | Fenerli taş merdiven | ≈ | 📷 Feyzi |
+| tur-272 | Su kenarında minderli oturma alanı | ? | 📷 Feyzi |
+| tur-273 | Elde Türk kahvesi, arkada Ulu Cami minaresi | ✅ | 📷 Feyzi |
+| tur-274 | Karlı yamaçta Mardin, güneş | ≈ | 📷 Feyzi |
+| tur-275 | Oymalı taç kapı önünde kadın | ≈ | 📷 Feyzi |
+| tur-276 | Gün batımında Mardin eski şehir, yukarıdan | ✅ (Mardin) | 📷 Feyzi |
+| tur-277 | Acente ofisi (Nocturnal tabelası) | ✅ (acente ofisi) | acente |
