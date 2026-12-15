@@ -123,7 +123,7 @@ Kendisine çok teşekkür ederiz
 <!-- Google (Mardin & GAP Turu), 260 karakter -->
 Diyarbakır, Urfa, Mardin, Midyat .. unutulmaz bir Mezopotamya gezisi oldu. Hem tarihi hem de sosyolojik açıdan yöre bilgisine hakim olmanın yanısıra dinler tarihinden kapsamlı bilgilendirmeleriyle bize rehberlik eden ibrahim Mürsel Sebuktekin’e çok teşekkürler
 
-## Google · Ismail G. · 5/5 · 2025-04-17
+## Google · Ismail G. · 5/5 · 2025-04-17 · Kullanıldı: 2026-12-22
 <!-- Google (Mardin & GAP Turu), 149 karakter -->
 Katıldığım en güzel turdu.
 Rehberimiz İbrahim Sebuktekin bilgisi ve güzel insanlığıyla bize çok güzel dört gün yaşattı,kendisine çok çok teşekkürler🙏
@@ -156,7 +156,7 @@ Merhaba,Mardin Midyat turumuz için İbrahim bey ve transferlerimiz için Muhamm
 <!-- Google (Mardin & GAP Turu), 142 karakter -->
 Güvenle gidebileceğiniz bir tur şirketi Kesinlikle tavsiye ederim.. Muhsin bey işin ehli profesyonel bir rehber.. kendisine teşekkür ederim :)
 
-## Google · Defne U. · 5/5 · 2023-05-14
+## Google · Defne U. · 5/5 · 2023-05-14 · Kullanıldı: 2026-12-17
 <!-- Google (Nocturnal Travel), 244 karakter -->
 Muhsin bey rehberliğinde Mardin ve Midyat gezisi yaptık. Çok güzel vakit geçirdik. Hem gördüğümüz yerler hem yemek için tavsiyeleri çok iyiydi. Bilgisi ve tavrı, tarzı  ile oralara yolumuz düştüğünde tekrar tercih edeceğimiz bir rehber kendisi.
 
@@ -180,7 +180,7 @@ Mardin zaten çok büyülü bir şehir. Bir de memleketini seven ve iyi bilen bi
 <!-- Google (Mardin & GAP Turu), 305 karakter -->
 İbrahim beyle harika bir günübirlik tur geçirdik. 6 kişilik kız grubu olarak hem güvenli, hem keyifli, hem de eğlenceli bir Mardin günüydü. Kendisi Mardin’deki tarihi mekanlarla ilgili son derece bilgili, can alıcı detaylara değiniyor. Güneydoğu, İbrahim bey ile gezilir, kendisine çok teşekkür ediyoruz🙏👋
 
-## Google · Yusuf İ. · 5/5 · 2022-08-22
+## Google · Yusuf İ. · 5/5 · 2022-08-22 · Kullanıldı: 2026-12-20
 <!-- Google (Nocturnal Travel), 268 karakter -->
 İzmir den 5 kişilik arkadaş grubu olarak geldik. Karşımıza kimin çıkacağını bilmediğimiz için ilk başta tedirgindik fakat çok şükür İbrahim bey ile tura çıktık ve bize olabilecek en güzel Mardin turunu yaşattı.  Kendisine teşekkür eder,  kariyerinde başarılar dilerim.
 
@@ -215,7 +215,7 @@ Aile olarak yapmış olduğumuz 2 günlük Mardin Turu için Tur operatörü İb
 Iki günlük özel reyhan turumuz oldu ve kusursuz keyifli turumuz oldu herkese tavsiye ederim.
 Rehberimiz Süleyman beye tesekürler bize Mardini dolu dolu yasatigi icin.
 
-## Google · Maşide Y. · 5/5 · 2022-06-20
+## Google · Maşide Y. · 5/5 · 2022-06-20 · Kullanıldı: 2026-12-17
 <!-- Google (Nocturnal Travel), 308 karakter -->
 Cümlelerime nasıl başlayacağımı bilmiyorum ama iyi ki sizi tercih ettik diyorum.Bize eşlik eden IBRAHIM beyede ayrıca teşekkürlerimi sunuyorum iyi niyetiniz,guler yüzünüz ictenliginiz o kadar güven verdi ki  bize sanki yıllardır tanıdığımız insanlar eşlik ediyordu...Umarım tekrar karşılaşma şansımız olur...
 
@@ -235,7 +235,7 @@ Cümlelerime nasıl başlayacağımı bilmiyorum ama iyi ki sizi tercih ettik di
 <!-- Google (Nocturnal Travel), 394 karakter -->
 Tüm nazımızı niyazımızı keyifle çeken rehberimiz İbrahim Bey’e bize sunduğu eşsiz deneyimler için teşekkürlerimizi borç biliriz. Gerek bilgi ve donanımıyla, gerek efendiliğiyle, gerekse nokta atışı alışveriş durakları ve sağladığı indirim imkanlarıyla hayallerimizin ötesinde bir tatil yaşadık. Bitmeyen şehir Mardin’de  İbrahim Bey eşliğinde unutulmaz anılara sahip olduk. Çok teşekkür ederiz.
 
-## Google · Burcu E. · 5/5 · 2022-05-28
+## Google · Burcu E. · 5/5 · 2022-05-28 · Kullanıldı: 2026-12-22
 <!-- Google (Nocturnal Travel), 121 karakter -->
 İbrahim mükemmel bi rehber 3 tam gün harika vakit geçirdik hayal gibi bir tatil oldu onun sayesinde çok teşekkür ediyorum
 
@@ -261,7 +261,7 @@ Tekrar geldiğimizde aynı firmayı tercih edecek ve çevremize referans olacak 
 <!-- Google (Mardin & GAP Turu), 63 karakter -->
 Özverili ve ilgili Mardin Midyat turunuz için teşekkür ederim ✋
 
-## Google · Elif K. · 5/5 · 2021-12-30
+## Google · Elif K. · 5/5 · 2021-12-30 · Kullanıldı: 2026-12-17
 <!-- Google (Mardin & GAP Turu), 222 karakter -->
 Çok ilgili ve kibarlar.  5 arkadaş olarak gitmiştik ve sayelerinde gayet memnun ayrıldık Mardin'den. Önümüzdeki sene ailemle bir kez daha gitmek istiyorum ve yine kendilerinden yardım isteyeceğim. Her şey için teşekkürler.
 

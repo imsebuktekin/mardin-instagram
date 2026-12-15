@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-21",
+  "publish_at": "2026-12-21T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "icerik",
+  "caption": "⛪ Mardin'de gezilecek yerler listenizin başına koymanız gereken iki manastır: Deyrulzafaran ve Mor Gabriel. Rakamlarla anlatalım 👇\n\n🏛️ Deyrulzafaran Manastırı: 5. yüzyılda inşa edildi ve 1932'ye kadar, 640 yıl boyunca Süryani Ortodoks patriklerinin ikametgâhı oldu. Mardin'in 4 km doğusunda, ovaya bakan bir yamaçtadır.\n\n🖨️ Bölgenin ilk matbaası da burada kuruldu: Patrik 4. Petrus'un İngiltere'den aldığı matbaa 1876'da manastıra getirildi.\n\n🕯️ Mor Gabriel (Deyrulumur) Manastırı: Midyat'ın 18 km doğusunda, 397 yılında yaptırıldı.\n\nMardin Midyat turu programlarımızda iki manastırı da ziyaret ediyoruz 🗺️\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #midyatturu #mardingezilecekyerler",
+  "slides": [
+    {
+      "template": "cerceve",
+      "tema": "krem",
+      "photo": "foto/site/2021-07-deyrulzafaran-manastiri.jpg",
+      "kicker": "Mardin'de gezilecek yerler",
+      "etiket": "Deyrulzafaran Manastırı",
+      "title": "İki kadim manastır",
+      "text": "Kaydırın, **rakamlarla** anlatalım →"
+    },
+    {
+      "template": "rakam",
+      "tema": "kiremit",
+      "kicker": "Deyrulzafaran",
+      "rakam": "640 yıl",
+      "rakamSize": 210,
+      "title": "Patriklerin evi",
+      "text": "1932'ye kadar **Süryani Ortodoks patriklerinin** ikametgâhıydı.",
+      "photo": "foto/site/2021-07-deyrulzafaran-manastiri.jpg"
+    },
+    {
+      "template": "rakam",
+      "tema": "kum",
+      "kicker": "Deyrulzafaran",
+      "rakam": "1876",
+      "title": "Bölgenin ilk matbaası",
+      "text": "Patrik **4. Petrus**'un İngiltere'den aldığı matbaa manastıra getirildi."
+    },
+    {
+      "template": "rakam",
+      "tema": "gece",
+      "kicker": "Mor Gabriel · Midyat",
+      "rakam": "397",
+      "title": "Deyrulumur Manastırı",
+      "text": "Midyat'ın **18 km** doğusunda, 397 yılında yaptırıldı.",
+      "photo": "foto/site/2021-07-morgabriel-manastiri-mardin.jpg"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/site/2021-07-deyrulzafaran-manastiri.jpg",
+      "title": "Manastırları\nrehberle gezin",
+      "text": "Mardin Midyat turu, özel araç ve yerel rehber.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

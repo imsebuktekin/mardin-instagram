@@ -47,3 +47,8 @@ Kaynaklar `kaynak/` altında. Bir konu kullanıldığında aşağıdaki "Kullan�
 - 2026-12-14: Zinciriye ve Kasımiye medreseleri (bilgi)
 - 2026-12-16: Ulu Cami kış modu, sisli minare (ilham)
 - 2026-12-18: Misafir yorumları, 4 Google yorumu (yorum)
+- 2026-12-17: Google puanı 4,9 + 3 renkli yorum kartı (yorum)
+- 2026-12-19: Gündüz seyranlık, gece gerdanlık: Mardin gece (ilham)
+- 2026-12-20: Tek görselli yorum (yorum)
+- 2026-12-21: İki kadim manastır rakamlarla: Deyrulzafaran, Mor Gabriel (bilgi)
+- 2026-12-22: Misafir albümü + 2 yorum (yorum)

@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-19",
+  "publish_at": "2026-12-19T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "icerik",
+  "caption": "🌙 Mardin için ne derler? “Gündüzleri seyranlık, geceleri gerdanlık.” Mardin turu yapanlar bu sözün hakkını gece anlar.\n\n☀️ Gündüz taş evler ovaya doğru basamak basamak iner, şehri seyre doyamazsınız.\n✨ Gece ise ışıklar yanar; dağın yamacındaki Mardin, boyna takılmış bir gerdanlık gibi parlar.\n\nKaydırın, şehrin gece hâlini birlikte gezelim 👉\n\n💡 Yerel rehber tavsiyesi: Mardin gezisi planlarken en az bir akşamı serbest bırakın; Ulu Cami çevresinde ve teraslarda gece manzarasını kaçırmayın.\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #mardingezisi #mardingezilecekyerler",
+  "slides": [
+    {
+      "template": "ikili",
+      "photos": [
+        {
+          "photo": "foto/tur/tur-125.jpg",
+          "label": "Gündüz seyranlık"
+        },
+        {
+          "photo": "foto/tur/tur-111.jpg",
+          "label": "Gece gerdanlık"
+        }
+      ],
+      "kicker": "Bir Mardin sözü",
+      "title": "Mardin için ne derler?"
+    },
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-119.jpg",
+      "kicker": "Gün batarken",
+      "title": "Şehir ışıklarını yakar"
+    },
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-085.jpg",
+      "kicker": "Ulu Cami",
+      "title": "Gecenin en parlak minaresi",
+      "ust": true
+    },
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-083.jpg",
+      "kicker": "Gece Mardin",
+      "title": "Dağın yamacında bir gerdanlık"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-139.jpg",
+      "title": "Mardin gecesini\nyerinde görün",
+      "text": "Akşam programı olan butik Mardin turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

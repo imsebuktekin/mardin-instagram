@@ -174,6 +174,129 @@ T.yorum = (s, ctx) => {
 </div>`;
 };
 
+// ---- Çeşitlilik şablonları (15 Aralık 2026) ----
+const TEMALAR = {
+  gece: { bg: C.navy, fg: C.cream, vurgu: C.sand, cizgi: C.accent },
+  kum: { bg: C.sandLight, fg: C.navy, vurgu: C.accentDark, cizgi: C.accent },
+  kiremit: { bg: '#B8431F', fg: '#FBF6EE', vurgu: '#F3E7D3', cizgi: '#F3E7D3' },
+  krem: { bg: C.cream, fg: C.navy, vurgu: C.accentDark, cizgi: C.sand },
+};
+const tema = s => TEMALAR[s.tema] || TEMALAR.gece;
+const altBilgi = (s, ctx, renk) => `
+  <div class="handle" style="color:${renk}">@${brand.instagram}</div>
+  ${ctx.total > 1 ? `<div class="pager" style="color:${renk}">${ctx.index === 1 ? 'KAYDIR →' : ctx.index + '/' + ctx.total}</div>` : ''}`;
+
+// Tam ekran fotoğraf, köşede küçük cam etiket. Fotoğraf öne çıksın diye yazı az.
+T.tam = (s, ctx) => `
+<div class="slide">
+  <div class="bg" style="background-image:url('${fileUrl(s.photo)}');background-position:${s.focus || 'center'}"></div>
+  <div class="shade" style="background:linear-gradient(180deg,rgba(20,26,36,.45) 0%,rgba(20,26,36,0) 18%,rgba(20,26,36,0) 70%,rgba(20,26,36,.55) 100%)"></div>
+  <img class="logo" src="${fileUrl('brand/logo/logo.png')}">
+  <div style="position:absolute;left:56px;${s.ust ? 'top:150px' : 'bottom:130px'};max-width:${s.genislik || 760}px;background:rgba(20,26,36,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px 38px">
+    ${s.kicker ? `<div style="font-size:22px;font-weight:700;letter-spacing:5px;text-transform:uppercase;color:${C.sand}">${esc(s.kicker)}</div>` : ''}
+    <h2 style="font-size:${s.size || 58}px;margin-top:10px">${rich(s.title)}</h2>
+    ${s.text ? `<p style="font-size:30px;margin-top:14px;opacity:.92">${rich(s.text)}</p>` : ''}
+  </div>
+  ${altBilgi(s, ctx, C.cream)}
+</div>`;
+
+// Kâğıt zemin üzerinde çerçeveli (polaroid) fotoğraf, altında el yazısı havasında italik başlık
+T.cerceve = (s, ctx) => {
+  const t = tema({ tema: s.tema || 'krem' });
+  const r = s.egim ?? -2.5;
+  return `
+<div class="slide" style="background:${t.bg};color:${t.fg}">
+  <div class="shade" style="background:radial-gradient(circle at 15% 10%,rgba(217,183,126,.25),transparent 40%),radial-gradient(circle at 90% 95%,rgba(232,94,52,.12),transparent 45%)"></div>
+  ${s.kicker ? `<div style="position:absolute;top:70px;left:0;right:0;text-align:center;font-size:24px;font-weight:700;letter-spacing:7px;text-transform:uppercase;color:${t.vurgu}">${esc(s.kicker)}</div>` : ''}
+  <div style="position:absolute;left:120px;right:120px;top:140px;height:820px;background:#fff;padding:26px 26px 0;box-shadow:0 24px 60px rgba(31,42,54,.28);transform:rotate(${r}deg)">
+    <div style="width:100%;height:700px;background:url('${fileUrl(s.photo)}') ${s.focus || 'center'}/cover"></div>
+    <div style="font-family:'Playfair Display';font-style:italic;font-size:34px;color:${C.navy};text-align:center;padding-top:22px">${esc(s.etiket || '')}</div>
+  </div>
+  <div style="position:absolute;left:90px;right:90px;top:1010px;text-align:center">
+    <h2 style="font-size:${s.size || 60}px;font-style:italic;font-weight:700">${rich(s.title)}</h2>
+    ${s.text ? `<p style="font-size:30px;margin-top:14px;opacity:.85">${rich(s.text).replace(/<b>/g, `<b style="color:${t.vurgu}">`)}</p>` : ''}
+  </div>
+  ${altBilgi(s, ctx, t.fg)}
+</div>`;
+};
+
+// İki fotoğraf üst üste (gündüz/gece, önce/sonra), her birinde küçük etiket
+T.ikili = (s, ctx) => {
+  const [a, b] = s.photos || [];
+  const lab = (x, pos) => x.label ? `<div style="position:absolute;${pos};background:${C.cream};color:${C.navy};font-size:24px;font-weight:700;letter-spacing:4px;text-transform:uppercase;padding:12px 22px;border-radius:40px">${esc(x.label)}</div>` : '';
+  return `
+<div class="slide" style="background:${C.cream}">
+  <div style="position:absolute;left:0;right:0;top:0;height:${s.title ? 560 : 671}px;background:url('${fileUrl(a.photo)}') ${a.focus || 'center'}/cover">${lab(a, 'left:40px;bottom:30px')}</div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:${s.title ? 560 : 671}px;background:url('${fileUrl(b.photo)}') ${b.focus || 'center'}/cover">${lab(b, 'left:40px;top:30px')}</div>
+  ${s.title ? `<div style="position:absolute;left:0;right:0;top:560px;height:230px;background:${C.navy};display:flex;flex-direction:column;justify-content:center;padding:0 64px">
+    ${s.kicker ? `<div style="font-size:22px;font-weight:700;letter-spacing:5px;text-transform:uppercase;color:${C.sand}">${esc(s.kicker)}</div>` : ''}
+    <h2 style="font-size:${s.size || 56}px;margin-top:8px">${rich(s.title)}</h2></div>` : ''}
+  <img class="logo" src="${fileUrl('brand/logo/logo.png')}">
+  ${ctx.total > 1 ? `<div class="pager" style="bottom:auto;top:60px">${ctx.index === 1 ? 'KAYDIR →' : ctx.index + '/' + ctx.total}</div>` : ''}
+</div>`;
+};
+
+// Üç fotoğraflı kolaj: solda büyük, sağda iki küçük; altta başlık bandı
+T.kolaj = (s, ctx) => {
+  const p = s.photos || [];
+  const t = tema({ tema: s.tema || 'gece' });
+  const box = (x, st) => `<div style="position:absolute;${st};border-radius:18px;background:url('${fileUrl(x.photo)}') ${x.focus || 'center'}/cover"></div>`;
+  return `
+<div class="slide" style="background:${t.bg};color:${t.fg}">
+  ${box(p[0], 'left:40px;top:40px;width:612px;height:930px')}
+  ${box(p[1], 'left:672px;top:40px;width:368px;height:455px')}
+  ${box(p[2], 'left:672px;top:515px;width:368px;height:455px')}
+  <div style="position:absolute;left:64px;right:64px;top:1010px">
+    ${s.kicker ? `<div style="font-size:22px;font-weight:700;letter-spacing:5px;text-transform:uppercase;color:${t.vurgu}">${esc(s.kicker)}</div>` : ''}
+    <h2 style="font-size:${s.size || 58}px;margin-top:8px">${rich(s.title)}</h2>
+    ${s.text ? `<p style="font-size:28px;margin-top:10px;opacity:.85">${rich(s.text)}</p>` : ''}
+  </div>
+  ${altBilgi(s, ctx, t.fg)}
+</div>`;
+};
+
+// Büyük rakam/kelime: "1199", "3 gün", "%100 yerel" gibi tek bir çarpıcı bilgi
+T.rakam = (s, ctx) => {
+  const t = tema({ tema: s.tema || 'kiremit' });
+  return `
+<div class="slide" style="background:${t.bg};color:${t.fg}">
+  ${s.photo ? `<div class="bg" style="background-image:url('${fileUrl(s.photo)}');opacity:.16;filter:grayscale(1)"></div>` : ''}
+  <svg style="position:absolute;right:-80px;bottom:-80px;opacity:.12" width="560" height="560" viewBox="0 0 100 100"><g fill="none" stroke="${t.fg}" stroke-width="1">${[...Array(6)].map((_, i) => `<path d="M${10 + i * 6} 100 V${50 + i * 3} A${40 - i * 6} ${40 - i * 6} 0 0 1 ${90 - i * 6} ${50 + i * 3} V100"/>`).join('')}</g></svg>
+  <img class="logo" src="${fileUrl('brand/logo/logo.png')}" style="${t.fg === C.navy ? 'filter:invert(1) brightness(.3)' : ''}">
+  <div style="position:absolute;left:80px;right:80px;top:50%;transform:translateY(-50%)">
+    ${s.kicker ? `<div style="font-size:26px;font-weight:700;letter-spacing:6px;text-transform:uppercase;color:${t.vurgu}">${esc(s.kicker)}</div>` : ''}
+    <div style="font-family:'Playfair Display';font-weight:800;font-size:${s.rakamSize || 300}px;line-height:.95;margin-top:20px;letter-spacing:-6px">${esc(s.rakam)}</div>
+    <div style="width:140px;height:8px;background:${t.cizgi};border-radius:4px;margin-top:36px"></div>
+    <h2 style="font-size:${s.size || 56}px;margin-top:36px">${rich(s.title)}</h2>
+    ${s.text ? `<p style="font-size:32px;margin-top:20px;opacity:.9">${rich(s.text).replace(/<b>/g, `<b style="color:${t.vurgu}">`)}</p>` : ''}
+  </div>
+  ${altBilgi(s, ctx, t.fg)}
+</div>`;
+};
+
+// Sade yorum: fotoğrafsız renkli zemin, büyük tırnak ve iri alıntı (yorum kartına alternatif)
+T.yorumsade = (s, ctx) => {
+  const t = tema({ tema: s.tema || 'kiremit' });
+  const n = Math.max(0, Math.min(5, s.stars ?? 5));
+  const len = String(s.quote || '').length;
+  const size = s.size || (len > 260 ? 38 : len > 170 ? 44 : len > 100 ? 52 : 62);
+  return `
+<div class="slide" style="background:${t.bg};color:${t.fg}">
+  <div style="position:absolute;left:60px;top:40px;font-family:'Playfair Display';font-weight:800;font-size:420px;line-height:1;opacity:.14">“</div>
+  <img class="logo" src="${fileUrl('brand/logo/logo.png')}" style="left:auto;right:64px;${t.fg === C.navy ? 'filter:invert(1) brightness(.3)' : ''}">
+  <div style="position:absolute;left:90px;right:90px;top:50%;transform:translateY(-50%)">
+    <div style="font-size:46px;letter-spacing:8px;color:#F5B83D">${'★'.repeat(n)}</div>
+    <p style="font-family:'Playfair Display';font-style:italic;font-weight:500;font-size:${size}px;line-height:1.35;margin-top:36px">${rich(s.quote).replace(/<b>/g, `<b style="color:${t.vurgu}">`)}</p>
+    <div style="display:flex;align-items:center;gap:22px;margin-top:48px">
+      <div style="width:80px;height:80px;border-radius:50%;background:${t.fg};color:${t.bg};display:flex;align-items:center;justify-content:center;font-weight:700;font-size:34px">${esc(String(s.author || '?').trim()[0] || '?')}</div>
+      <div><div style="font-size:34px;font-weight:700">${esc(s.author)}</div>
+      <div style="font-size:24px;opacity:.8;margin-top:4px">${esc([s.meta, s.source && s.source + ' yorumu'].filter(Boolean).join(' · '))}</div></div>
+    </div>
+  </div>
+  ${altBilgi(s, ctx, t.fg)}
+</div>`;
+};
+
 async function main() {
   const dir = path.resolve(process.argv[2] || '');
   const postFile = path.join(dir, 'post.json');

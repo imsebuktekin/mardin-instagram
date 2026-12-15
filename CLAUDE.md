@@ -5,14 +5,14 @@ Bu depo, yerel tur acentesi **Mardin Gezi Rehberim (Nocturnal Travel Agency)** i
 - Haftalık içerik görevi: **docs/HAFTALIK_GOREV.md** dosyasını oku ve adım adım uygula.
 - Acente bilgileri: `kaynak/acente.md`. Tur programları: `kaynak/turlar/`. Blog yazıları: `kaynak/blog-yazilari.txt`.
 - Konu havuzu ve kullanılan konular: `docs/KONU_HAVUZU.md`.
-- Görsel üretimi: `node tools/render.js posts/<tarih>` (şablonlar `tools/render.js` içinde; kapak, durak, liste, soz, yorum, cta). Misafir yorumları: `kaynak/yorumlar.md` (yalnız oradaki gerçek yorumlar, kelimesi kelimesine).
+- Görsel üretimi: `node tools/render.js posts/<tarih>` (şablonlar `tools/render.js` içinde; kapak, durak, liste, soz, yorum, cta; çeşitlilik için tam, cerceve, ikili, kolaj, rakam, yorumsade ve renk temaları gece/kum/kiremit/krem). Misafir yorumları: `kaynak/yorumlar.md` (yalnız oradaki gerçek yorumlar, kelimesi kelimesine).
 - Video (Reels): `node tools/reel.js <video> posts/<tarih>`: dikey 1080×1920, sıcak filtre, logo filigranı, alt bant, WhatsApp kapanış kartı. Ham videolar depoya konmaz, yalnız işlenmiş `reel.mp4`.
-- Paylaşım: `.github/workflows/publish.yml` (Pzt/Çrş/Cum 12:00 TR) ve `tools/publish.py`.
+- Paylaşım: `.github/workflows/publish.yml` (her gün 12:00 TR) ve `tools/publish.py`.
 - Kimlik bilgileri (IG_ACCESS_TOKEN, IG_USER_ID) depoya ASLA yazılmaz; GitHub Actions gizli değerlerindedir.
 
 ## Değişmez içerik kuralları (acente sahibinin talimatı)
 
-1. **Haftada 3 gönderi:** Pazartesi, Çarşamba, Cuma saat **12:00** (`publish_at`: `YYYY-MM-DDT12:00:00+03:00`).
+1. **Her gün 1 gönderi** (15 Aralık 2026'dan itibaren), saat **12:00** (`publish_at`: `YYYY-MM-DDT12:00:00+03:00`).
 2. **Hashtag en fazla 3 tane**, açıklamanın en sonunda. Her zaman `#mardinturu` olsun; diğer ikisi konuya göre şunlardan: `#mardinturları`, `#mardingezisi`, `#midyatturu`, `#butikmardinturu`, `#mardingezilecekyerler`, `#güneydoğuturu`.
 3. **Anahtar kelimeler hem açıklamaya hem hashtag'e gömülür.** İlk satırda (ilk 125 karakter) en az bir ana anahtar kelime geçsin. Ana kelimeler: *Mardin turu, Mardin turları, Mardin turu fiyatları, Midyat turu, butik Mardin turu, Mardin gezisi, günübirlik Mardin turu, Mardin Midyat turu, Mardin'de gezilecek yerler*. Doğal cümle içinde kullan, art arda doldurma.
 4. **Fiyat yazılmaz.** Her açıklamada fiyat için WhatsApp'a yönlendir: `💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47`.
@@ -21,8 +21,9 @@ Bu depo, yerel tur acentesi **Mardin Gezi Rehberim (Nocturnal Travel Agency)** i
 7. **Hedef kitle:** 25-65 yaş, kültür turu meraklıları. Hitap **"siz"**, sıcak, bilgili, yerel rehber ağzından. Argo ve abartılı satış dili yok.
 8. Bilgiler `kaynak/` altındaki site içeriğine dayanır. **Tarihî bilgi uydurma**; emin olmadığın tarih/sayıyı yazma.
 9. **Fotoğraflar:** önce `foto/` altındaki gerçek tur fotoğrafları. Bir fotoğrafı yalnızca gerçekten gösterdiği yer için kullan (yanlış yer etiketi yok). Uygun fotoğraf yoksa fotoğrafsız şablon (`liste`, `cta`) kullan. Yapay zekâ ile üretilmiş görsel gerçek tur fotoğrafı gibi sunulmaz.
-10. Görseller 1080×1350 JPEG, karuselde en fazla 10 slayt; son slayt her zaman `cta` (WhatsApp).
+10. Görseller 1080×1350 JPEG, karuselde en fazla 10 slayt; karuselde son slayt her zaman `cta` (WhatsApp). Tek görselli gönderi de olabilir (cta slaytı gerekmez, açıklamada WhatsApp satırı yine olur).
 11. Açıklama 2.200 karakteri geçmez; ideal 600-1.000 karakter.
+12. **Tekdüzelik yok** (acente sahibinin talimatı, 15 Aralık 2026): art arda iki gönderi aynı kapak şablonuyla ve aynı görünümle başlamaz; şablonları ve renk temalarını dönüşümlü kullan.
 
 ## Gönderi dosya biçimi
 

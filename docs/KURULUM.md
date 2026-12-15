@@ -1,6 +1,6 @@
 # Kurulum: tam otomatik Instagram paylaşımı
 
-Bu adımlar **bir kez** yapılır. Sonrasında gönderiler Pazartesi, Çarşamba ve Cuma 12:00'de kendiliğinden paylaşılır.
+Bu adımlar **bir kez** yapılır. Sonrasında gönderiler her gün 12:00'de kendiliğinden paylaşılır.
 
 ## 1. Instagram hesabını hazırlayın
 1. Instagram uygulaması → Profil → ☰ → *Hesap türü ve araçlar* → **Profesyonel hesaba geç → İşletme**.

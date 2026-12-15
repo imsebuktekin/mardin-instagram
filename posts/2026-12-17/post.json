@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-17",
+  "publish_at": "2026-12-17T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "yorum",
+  "caption": "⭐ Mardin turu sonrası misafirlerimizin yazdıkları, bizim en değerli referansımız.\n\nGoogle'da 4,9 puanla değerlendirilmek, her turda gösterdiğimiz özenin karşılığı 🙏 Bu hafta üç misafirimizin satırlarını paylaşıyoruz:\n\n🗺️ Rehberin anlattığı her hikâye\n🍽️ Yemek ve mekân tavsiyeleri\n🤝 Kendinizi misafir gibi hissettiğiniz bir Mardin gezisi\n\nYorum yazan herkese gönülden teşekkürler ❤️\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardinturları #butikmardinturu",
+  "slides": [
+    {
+      "template": "rakam",
+      "tema": "kum",
+      "kicker": "Google puanımız",
+      "rakam": "4,9",
+      "title": "Misafirlerimizin gözünden",
+      "text": "Kaydırın, yorumlarından **birkaçı** →",
+      "photo": "foto/tur/tur-191.jpg"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "kiremit",
+      "stars": 5,
+      "quote": "Muhsin bey rehberliğinde Mardin ve Midyat gezisi yaptık. Çok güzel vakit geçirdik. Hem gördüğümüz yerler hem yemek için tavsiyeleri çok iyiydi. Bilgisi ve tavrı, tarzı  ile oralara yolumuz düştüğünde tekrar tercih edeceğimiz bir rehber kendisi.",
+      "author": "Defne U.",
+      "meta": "Mayıs 2023",
+      "source": "Google"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "gece",
+      "stars": 5,
+      "quote": "Cümlelerime nasıl başlayacağımı bilmiyorum ama iyi ki sizi tercih ettik diyorum.Bize eşlik eden IBRAHIM beyede ayrıca teşekkürlerimi sunuyorum iyi niyetiniz,guler yüzünüz ictenliginiz o kadar güven verdi ki  bize sanki yıllardır tanıdığımız insanlar eşlik ediyordu...Umarım tekrar karşılaşma şansımız olur...",
+      "author": "Maşide Y.",
+      "meta": "Haziran 2022",
+      "source": "Google"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "kum",
+      "stars": 5,
+      "quote": "Çok ilgili ve kibarlar.  5 arkadaş olarak gitmiştik ve sayelerinde gayet memnun ayrıldık Mardin'den. Önümüzdeki sene ailemle bir kez daha gitmek istiyorum ve yine kendilerinden yardım isteyeceğim. Her şey için teşekkürler.",
+      "author": "Elif K.",
+      "meta": "Aralık 2021",
+      "source": "Google"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-187.jpg",
+      "title": "Sıradaki yorumu\nsiz yazın",
+      "text": "Yerel rehberlerle butik Mardin turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}
