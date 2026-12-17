@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "publish_at": "2026-12-17T12:00:00+03:00",
-  "status": "hazir",
+  "status": "yayinlandi",
   "type": "carousel",
   "kategori": "yorum",
   "caption": "⭐ Mardin turu sonrası misafirlerimizin yazdıkları, bizim en değerli referansımız.\n\nGoogle'da 4,9 puanla değerlendirilmek, her turda gösterdiğimiz özenin karşılığı 🙏 Bu hafta üç misafirimizin satırlarını paylaşıyoruz:\n\n🗺️ Rehberin anlattığı her hikâye\n🍽️ Yemek ve mekân tavsiyeleri\n🤝 Kendinizi misafir gibi hissettiğiniz bir Mardin gezisi\n\nYorum yazan herkese gönülden teşekkürler ❤️\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardinturları #butikmardinturu",
@@ -55,5 +55,10 @@
     "03.jpg",
     "04.jpg",
     "05.jpg"
-  ]
+  ],
+  "published": {
+    "media_id": "18112386236253612",
+    "permalink": "https://www.instagram.com/p/DhCzozXIJBe/",
+    "at": "2026-12-17T12:00:38+03:00"
+  }
 }
