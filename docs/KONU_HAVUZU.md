@@ -52,3 +52,7 @@ Kaynaklar `kaynak/` altında. Bir konu kullanıldığında aşağıdaki "Kullan�
 - 2026-12-20: Tek görselli yorum (yorum)
 - 2026-12-21: İki kadim manastır rakamlarla: Deyrulzafaran, Mor Gabriel (bilgi)
 - 2026-12-22: Misafir albümü + 2 yorum (yorum)
+- 2026-12-23: Reyhan Tur, 1 gece 2 gün Mardin-Dara-Midyat (tur)
+- 2026-12-24: İlk kez gelecekler için 5 tavsiye (bilgi)
+- 2026-12-25: Misafir yorumları, "Mardin zaten çok büyülü bir şehir" (yorum)
+- 2026-12-26: Abbaralar (ilham)

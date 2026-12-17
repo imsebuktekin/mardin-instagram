@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-24",
+  "publish_at": "2026-12-24T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "icerik",
+  "caption": "🧭 Mardin gezisi planlıyorsanız ve ilk kez geliyorsanız, yerel rehber olarak en çok verdiğimiz tavsiyeleri derledik.\n\n1️⃣ En az iki gece kalın. Eski Mardin'de, Artuklu'daki taş konaklarda kalırsanız akşam canlanan atmosferi kaçırmazsınız.\n2️⃣ Bir günü Mardin'e, bir günü Midyat turuna ayırın; vakit varsa üçüncü günü serbest bırakın.\n3️⃣ Mart-Haziran ve Eylül-Aralık en çok tercih edilen dönemler.\n4️⃣ Bıttım sabunu, telkari, Süryani çöreği, badem şekeri ve kahve alabileceğiniz yöresel ürünler. İkramları geri çevirmeyin 🙂\n5️⃣ Mardin'e uçuş bulamazsanız Diyarbakır Havalimanı'nı düşünün: Mardin'e 95 km, araçla yaklaşık 1 saat.\n\nKaydırın, kaydedin, gezinizi planlarken yanınızda olsun 📌\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #mardingezisi #mardingezilecekyerler",
+  "slides": [
+    {
+      "template": "rakam",
+      "tema": "krem",
+      "kicker": "Mardin'e ilk kez geliyorsanız",
+      "rakam": "5",
+      "title": "Yerel rehberden tavsiye",
+      "text": "Kaydırın, **kaydedin** →"
+    },
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-250.jpg",
+      "kicker": "Tavsiye 1",
+      "title": "En az iki gece kalın",
+      "text": "Eski Mardin'deki taş konaklarda kalırsanız akşam canlanan atmosferi kaçırmazsınız."
+    },
+    {
+      "template": "cerceve",
+      "tema": "kum",
+      "photo": "foto/tur/tur-242.jpg",
+      "etiket": "Akşam çayı, Ulu Cami minaresi",
+      "kicker": "Tavsiye 2",
+      "title": "Bir gün Mardin, bir gün Midyat",
+      "text": "Vakit varsa üçüncü günü **serbest** bırakın."
+    },
+    {
+      "template": "liste",
+      "kicker": "Tavsiye 3 · 4 · 5",
+      "title": "Küçük ama önemli",
+      "items": [
+        {
+          "icon": "📅",
+          "text": "**Mart-Haziran** ve **Eylül-Aralık** en çok tercih edilen dönemler."
+        },
+        {
+          "icon": "🛍️",
+          "text": "**Bıttım sabunu, telkari, Süryani çöreği, badem şekeri, kahve.** İkramları geri çevirmeyin."
+        },
+        {
+          "icon": "✈️",
+          "text": "Alternatif: **Diyarbakır Havalimanı**, Mardin'e 95 km, yaklaşık 1 saat."
+        }
+      ]
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-241.jpg",
+      "title": "Planı birlikte\nyapalım",
+      "text": "Kişiye özel Mardin ve Midyat turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

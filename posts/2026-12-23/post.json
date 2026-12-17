@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-23",
+  "publish_at": "2026-12-23T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "icerik",
+  "caption": "🗺️ Hafta sonunu Mardin turu ile değerlendirmek isteyenlere: Reyhan Tur, 1 gece 2 günlük ve en çok tercih edilen programımız.\n\n📍 1. Gün · Mardin\nDeyrulzafaran Manastırı ve Kasımiye Medresesi ile başlıyoruz; ardından Kırklar Kilisesi, Ulu Cami, Zinciriye Medresesi, çarşılar ve abbaralar arasında Mardin merkez gezisi.\n\n📍 2. Gün · Dara, Beyaz Su, Midyat\nDara Antik Kenti'nin sarnıçları ve nekropolü, Beyaz Su'da mola, Mor Gabriel Manastırı, Midyat Konuk Evi, Gelüşke Han ve Midyat çarşısı.\n\n🚐 Havalimanı transferi (tur gününde), araç ve yerel rehberlik programa dahil. Kişiye özel tarihlerle de planlıyoruz.\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #midyatturu #mardinturları",
+  "slides": [
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-276.jpg",
+      "kicker": "Reyhan Tur · 1 gece 2 gün",
+      "title": "Hafta sonuna sığan Mardin",
+      "text": "En çok tercih edilen programımız →"
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-232.jpg",
+      "num": "1",
+      "kicker": "1. Gün",
+      "title": "Mardin",
+      "text": "**Deyrulzafaran Manastırı** ve **Kasımiye Medresesi**; ardından Kırklar Kilisesi, Ulu Cami, Zinciriye ve çarşılar."
+    },
+    {
+      "template": "liste",
+      "kicker": "2. Gün",
+      "title": "Dara, Beyaz Su ve Midyat",
+      "items": [
+        {
+          "icon": "🏛️",
+          "text": "**Dara Antik Kenti**: zindan, nekropol, sarnıçlar ve surlar."
+        },
+        {
+          "icon": "💧",
+          "text": "**Beyaz Su**'da dinlenme molası."
+        },
+        {
+          "icon": "⛪",
+          "text": "**Mor Gabriel (Deyrulumur) Manastırı**."
+        },
+        {
+          "icon": "🏘️",
+          "text": "**Midyat Konuk Evi**, **Gelüşke Han** ve mağaralar."
+        },
+        {
+          "icon": "🛍️",
+          "text": "**Midyat çarşısı**: telkari, badem şekeri, baharat."
+        }
+      ]
+    },
+    {
+      "template": "yorumsade",
+      "tema": "kum",
+      "stars": 5,
+      "quote": "Iki günlük özel reyhan turumuz oldu ve kusursuz keyifli turumuz oldu herkese tavsiye ederim.\nRehberimiz Süleyman beye tesekürler bize Mardini dolu dolu yasatigi icin.",
+      "author": "Muhammed B.",
+      "meta": "Haziran 2022",
+      "source": "Google"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-260.jpg",
+      "title": "Hafta sonunuzu\nMardin'e ayırın",
+      "text": "Reyhan Tur: 1 gece 2 gün, özel araç ve yerel rehber.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

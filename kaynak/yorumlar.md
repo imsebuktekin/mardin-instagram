@@ -53,7 +53,7 @@ Ayrıca tur şirketinin sahiplerinin gezi boyunca memnuniyetimizle yakından ilg
 
 Her detayın özenle düşünüldüğü, kendimizi yalnızca bir müşteri değil, misafir gibi hissettiğimiz harika bir organizasyondu. Mardin ve Midyat’ı keşfetmek isteyen herkese gönül rahatlığıyla tavsiye ederim. Emeği geçen herkese çok teşekkürler!
 
-## Google · Taner E. · 5/5 · 2026-10-25
+## Google · Taner E. · 5/5 · 2026-10-25 · Kullanıldı: 2026-12-25
 <!-- Google (Mardin & GAP Turu), 303 karakter -->
 Nocturnal Travel ile 3 gün özel tur aldık. İnanılmaz güzel rehberlik ettiler bize. Bilgileri , anlatımları , davranışları , saygı ve güleryüzlülükleyle bizi çok memnun ettiler. Rehberimiz Orhan a ayrıca özel teşekkürlerimizi iletirim , inanılmaz güleryüzlü iyi bir rehber , çok çok çok memnun kaldık🙏🙏🙏🙏
 
@@ -172,7 +172,7 @@ We took two seperate multi-day tours with our wonderful guide Muhsin. As a nativ
 <!-- Google (Nocturnal Travel), 94 karakter -->
 Misafirlerimizi en iyi şekilde ağırlayan en profesyonel Mardin tür şirketine teşekkür ederim 🙏
 
-## Google · Gülşen (. · 5/5 · 2022-10-10
+## Google · Gülşen (. · 5/5 · 2022-10-10 · Kullanıldı: 2026-12-25
 <!-- Google (Mardin & GAP Turu), 213 karakter -->
 Mardin zaten çok büyülü bir şehir. Bir de memleketini seven ve iyi bilen bir insanın yardımıyla bu kültürü tanımak şahane bir deneyim oldu. Tatilimizi bir kat daha güzelleştiren İbrahim Bey'e gönülden teşekkürler.
 
@@ -192,7 +192,7 @@ Ankara'dan 12 kişilik ekibimizle geldik, firma yetkilileri en baştan beri çok
 <!-- Google (Mardin & GAP Turu), 41 karakter -->
 En kaliteli ve detaylı mardin tur şirketi
 
-## Google · Süleyman K. · 5/5 · 2022-08-16
+## Google · Süleyman K. · 5/5 · 2022-08-16 · Kullanıldı: 2026-12-25
 <!-- Google (Nocturnal Travel), 160 karakter -->
 Tecrübeleri hizmetlerine yansıyor, 8 kişilik ekibimizle Ağustos ayında yaptığımız geziden çok memnun kaldık Mardin'de bulabileceğiniz en iyi tur şirketi burası.
 
@@ -210,7 +210,7 @@ Mardin tur şirketi ararsanız başka yere bakmanıza gerek yok 😊⭐
 <!-- Google (Mardin & GAP Turu), 130 karakter -->
 Aile olarak yapmış olduğumuz 2 günlük Mardin Turu için Tur operatörü İbrahim Bey'e ve Kılavuzumuz Sıraç Bey'e çok teşekkür ederiz.
 
-## Google · Muhammed B. · 5/5 · 2022-06-29
+## Google · Muhammed B. · 5/5 · 2022-06-29 · Kullanıldı: 2026-12-23
 <!-- Google (Mardin & GAP Turu), 166 karakter -->
 Iki günlük özel reyhan turumuz oldu ve kusursuz keyifli turumuz oldu herkese tavsiye ederim.
 Rehberimiz Süleyman beye tesekürler bize Mardini dolu dolu yasatigi icin.

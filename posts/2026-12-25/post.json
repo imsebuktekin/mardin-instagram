@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-25",
+  "publish_at": "2026-12-25T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "yorum",
+  "caption": "✨ “Mardin zaten çok büyülü bir şehir.” Mardin turu sonrası misafirimiz Gülşen Hanım'ın yorumu böyle başlıyor.\n\nBir şehri, onu seven ve iyi bilen biriyle gezmek başka bir deneyim. Misafirlerimizin Google'a yazdıklarından üçünü paylaşıyoruz 👉\n\n🤝 Aileler, arkadaş grupları ve ekipler için kişiye özel programlar\n🗺️ Yerel rehberlerle Mardin, Midyat ve çevresi\n\nGüzel sözleriniz için hepinize teşekkür ederiz ❤️\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #butikmardinturu #mardinturları",
+  "slides": [
+    {
+      "template": "soz",
+      "photo": "foto/tur/tur-258.jpg",
+      "kicker": "Misafirimizin sözleri",
+      "title": "Mardin zaten\nçok büyülü bir şehir.",
+      "text": "Gülşen Hanım · Kaydırın →",
+      "dim": 0.5
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-209.jpg",
+      "stars": 5,
+      "quote": "Mardin zaten çok büyülü bir şehir. Bir de memleketini seven ve iyi bilen bir insanın yardımıyla bu kültürü tanımak şahane bir deneyim oldu. Tatilimizi bir kat daha güzelleştiren İbrahim Bey'e gönülden teşekkürler.",
+      "author": "Gülşen",
+      "meta": "Ekim 2022",
+      "source": "Google"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "gece",
+      "stars": 5,
+      "quote": "Nocturnal Travel ile 3 gün özel tur aldık. İnanılmaz güzel rehberlik ettiler bize. Bilgileri , anlatımları , davranışları , saygı ve güleryüzlülükleyle bizi çok memnun ettiler. Rehberimiz Orhan a ayrıca özel teşekkürlerimizi iletirim , inanılmaz güleryüzlü iyi bir rehber , çok çok çok memnun kaldık🙏🙏🙏🙏",
+      "author": "Taner E.",
+      "meta": "Ekim 2026",
+      "source": "Google"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "kiremit",
+      "stars": 5,
+      "quote": "Tecrübeleri hizmetlerine yansıyor, 8 kişilik ekibimizle Ağustos ayında yaptığımız geziden çok memnun kaldık Mardin'de bulabileceğiniz en iyi tur şirketi burası.",
+      "author": "Süleyman K.",
+      "meta": "Ağustos 2022",
+      "source": "Google"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-240.jpg",
+      "title": "Mardin'i bir de\nbizimle görün",
+      "text": "Yerel rehberlerle butik Mardin turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}
