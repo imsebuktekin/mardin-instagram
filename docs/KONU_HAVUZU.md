@@ -39,8 +39,7 @@ Kaynaklar `kaynak/` altında. Bir konu kullanıldığında aşağıdaki "Kullan�
 - Süryani şarabı ve bağ kültürü
 
 ## Fikir kaynağı: @gomardin (Mardin'in resmî tanıtım hesabı, acente değil)
-Acente sahibi 19 Aralık 2026'da konu/fikir almak için önerdi; sayfayı etiketlemek serbest. **Görselleri ve videoları kopyalanmaz** (hakları sayfanındır); yalnız konu ve anlatım fikri alınır. Sayfanın konusuyla örtüşen gönderilerde açıklamaya haftada en fazla bir kez `📍 @gomardin` satırı eklenebilir (hashtag sınırını etkilemez). Son Reels'lerinden (Kasım-Aralık 2026) çıkan fikirler:
-- "Ulu Cami minaresi sizi en beklemediğiniz anda karşılar": eski şehrin sokak aralarından görünen minare (elde çok fotoğraf var: tur-078, 220, 232, 253)
+Acente sahibi 19 Aralık 2026'da konu/fikir almak için önerdi; sayfayı etiketlemek serbest. Acente sahibi 20 Aralık 2026'da sayfadan alınan her şey için açıklamada sayfanın etiketlenmesini istedi: **@gomardin'den fikir, konu ya da bilgi alınan her gönderinin açıklamasına `📍 İlham: @gomardin` satırı** (hashtag'lerden önce) eklenir. Sayfanın fotoğraf ve videoları depoya indirilip yeniden paylaşılmaz. Son Reels'lerinden (Kasım-Aralık 2026) çıkan fikirler:
 - "Kamera hafızanız yetmeyecek": Mardin'de fotoğraf noktaları karuseli
 - "Midyat için ayırdığınız birkaç saat birkaç güne dönüşebilir": Midyat taş konakları ve sokakları
 - Şahmeran: sokaklarda, atölyelerde ve el işlerinde karşınıza çıkan efsane (efsaneyi anlatırken yalnız kaynaktaki bilgiyi kullan)

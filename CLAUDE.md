@@ -24,6 +24,7 @@ Bu depo, yerel tur acentesi **Mardin Gezi Rehberim (Nocturnal Travel Agency)** i
 10. Görseller 1080×1350 JPEG, karuselde en fazla 10 slayt; karuselde son slayt her zaman `cta` (WhatsApp). Tek görselli gönderi de olabilir (cta slaytı gerekmez, açıklamada WhatsApp satırı yine olur).
 11. Açıklama 2.200 karakteri geçmez; ideal 600-1.000 karakter.
 12. **Tekdüzelik yok** (acente sahibinin talimatı, 15 Aralık 2026): art arda iki gönderi aynı kapak şablonuyla ve aynı görünümle başlamaz; şablonları ve renk temalarını dönüşümlü kullan.
+13. **Ulu Cami'ye ara** (acente sahibinin talimatı, 20 Aralık 2026: "Ulu Cami'nin suyunu çıkardın"): **15 Ocak 2027'ye kadar** hiçbir gönderide Ulu Cami fotoğrafı (minare, kubbe, uzaktan görünse bile ana konu olacak şekilde) ve Ulu Cami konusu yok. Sonrasında en fazla **10 gönderide 1**. Kapak ve CTA arka planları dahil. KATALOG.md'de "Ulu Cami" geçen fotoğraflar bu kurala tabidir.
 
 ## Gönderi dosya biçimi
 

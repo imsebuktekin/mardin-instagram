@@ -4,7 +4,7 @@
   "status": "hazir",
   "type": "carousel",
   "kategori": "icerik",
-  "caption": "🗺️ Hafta sonunu Mardin turu ile değerlendirmek isteyenlere: Reyhan Tur, 1 gece 2 günlük ve en çok tercih edilen programımız.\n\n📍 1. Gün · Mardin\nDeyrulzafaran Manastırı ve Kasımiye Medresesi ile başlıyoruz; ardından Kırklar Kilisesi, Ulu Cami, Zinciriye Medresesi, çarşılar ve abbaralar arasında Mardin merkez gezisi.\n\n📍 2. Gün · Dara, Beyaz Su, Midyat\nDara Antik Kenti'nin sarnıçları ve nekropolü, Beyaz Su'da mola, Mor Gabriel Manastırı, Midyat Konuk Evi, Gelüşke Han ve Midyat çarşısı.\n\n🚐 Havalimanı transferi (tur gününde), araç ve yerel rehberlik programa dahil. Kişiye özel tarihlerle de planlıyoruz.\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #midyatturu #GoMardin",
+  "caption": "🗺️ Hafta sonunu Mardin turu ile değerlendirmek isteyenlere: Reyhan Tur, 1 gece 2 günlük ve en çok tercih edilen programımız.\n\n📍 1. Gün · Mardin\nDeyrulzafaran Manastırı ve Kasımiye Medresesi ile başlıyoruz; ardından Kırklar Kilisesi, Zinciriye Medresesi, çarşılar ve abbaralar arasında Mardin merkez gezisi.\n\n📍 2. Gün · Dara, Beyaz Su, Midyat\nDara Antik Kenti'nin sarnıçları ve nekropolü, Beyaz Su'da mola, Mor Gabriel Manastırı, Midyat Konuk Evi, Gelüşke Han ve Midyat çarşısı.\n\n🚐 Havalimanı transferi (tur gününde), araç ve yerel rehberlik programa dahil. Kişiye özel tarihlerle de planlıyoruz.\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #midyatturu #GoMardin",
   "slides": [
     {
       "template": "tam",
@@ -15,11 +15,11 @@
     },
     {
       "template": "durak",
-      "photo": "foto/tur/tur-232.jpg",
+      "photo": "foto/tur/tur-225.jpg",
       "num": "1",
       "kicker": "1. Gün",
       "title": "Mardin",
-      "text": "**Deyrulzafaran Manastırı** ve **Kasımiye Medresesi**; ardından Kırklar Kilisesi, Ulu Cami, Zinciriye ve çarşılar."
+      "text": "**Deyrulzafaran Manastırı** ve **Kasımiye Medresesi**; ardından Kırklar Kilisesi, Zinciriye Medresesi, çarşılar ve abbaralar."
     },
     {
       "template": "liste",
@@ -59,7 +59,7 @@
     },
     {
       "template": "cta",
-      "photo": "foto/tur/tur-260.jpg",
+      "photo": "foto/tur/tur-206.jpg",
       "title": "Hafta sonunuzu\nMardin'e ayırın",
       "text": "Reyhan Tur: 1 gece 2 gün, özel araç ve yerel rehber.\nFiyat için **WhatsApp**'tan yazın"
     }
