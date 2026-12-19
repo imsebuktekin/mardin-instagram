@@ -13,7 +13,7 @@ Bu depo, yerel tur acentesi **Mardin Gezi Rehberim (Nocturnal Travel Agency)** i
 ## Değişmez içerik kuralları (acente sahibinin talimatı)
 
 1. **Her gün 1 gönderi** (15 Aralık 2026'dan itibaren), saat **12:00** (`publish_at`: `YYYY-MM-DDT12:00:00+03:00`).
-2. **Hashtag en fazla 3 tane**, açıklamanın en sonunda. Her zaman `#mardinturu` olsun; diğer ikisi konuya göre şunlardan: `#mardinturları`, `#mardingezisi`, `#midyatturu`, `#butikmardinturu`, `#mardingezilecekyerler`, `#güneydoğuturu`.
+2. **Hashtag en fazla 3 tane**, açıklamanın en sonunda. Her zaman `#mardinturu` olsun; diğer ikisi konuya göre şunlardan: `#mardinturları`, `#mardingezisi`, `#midyatturu`, `#butikmardinturu`, `#mardingezilecekyerler`, `#güneydoğuturu`. Haftada 2-3 gönderide bunlardan birinin yerine **`#GoMardin`** (Mardin'in resmî tanıtım hesabı @gomardin, bu etiketle paylaşılan fotoğrafları öne çıkarıyor; acente sahibi onayladı, 19 Aralık 2026), tercihen acentenin ya da Feyzi Çölgeçen'in güzel Mardin fotoğraflarının olduğu gönderilerde.
 3. **Anahtar kelimeler hem açıklamaya hem hashtag'e gömülür.** İlk satırda (ilk 125 karakter) en az bir ana anahtar kelime geçsin. Ana kelimeler: *Mardin turu, Mardin turları, Mardin turu fiyatları, Midyat turu, butik Mardin turu, Mardin gezisi, günübirlik Mardin turu, Mardin Midyat turu, Mardin'de gezilecek yerler*. Doğal cümle içinde kullan, art arda doldurma.
 4. **Fiyat yazılmaz.** Her açıklamada fiyat için WhatsApp'a yönlendir: `💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47`.
 5. **Emoji kullan**: paragraf ve madde başlarında, abartmadan.

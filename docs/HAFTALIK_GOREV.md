@@ -2,6 +2,7 @@
 
 Amaç: **önümüzdeki günlerin gönderilerini** (her gün 12:00) hazırlayıp `main` dalına göndermek. Paylaşımı GitHub Actions kendisi yapar.
 
+0. **@gomardin takibi (acente sahibinin talimatı, 19 Aralık 2026):** vidIQ araçlarıyla önce ücretsiz günlük krediyi al (`vidiq_daily_credits_claim`), sonra `vidiq_ig_profile_reels` ile `gomardin` hesabının son Reels'lerine bak (5 kredi). `docs/KONU_HAVUZU.md` içindeki "Fikir kaynağı: @gomardin" bölümüne yeni konu/anlatım fikirlerini tarihle ekle. Bu, mevcut konu ve kurallara **destek** içindir; dengeyi bozmaz. Sayfanın fotoğraf ve videoları kopyalanmaz (hakları sayfanındır, sayfa izin verirse bu kural güncellenir). vidIQ kullanılamıyorsa bu adımı atla ve raporda belirt.
 1. `CLAUDE.md` içindeki değişmez kuralları oku. Sonra `docs/KONU_HAVUZU.md`, `kaynak/acente.md` ve son 6 gönderinin `post.json` açıklamalarını oku (tekrar etme).
 2. Hangi tarihlerin eksik olduğunu bul: bugünden itibaren 10 gün içindeki **her gün** için `posts/<tarih>/post.json` var mı? Yalnız eksik olanları hazırla. Var olan gönderilere (ör. acentenin videosundan hazırlanmış Reels) dokunma; o hafta onu "duygu/ilham" ya da "misafir" gönderisi say.
 3. **Kategori dengesi (acente sahibinin talimatı, 7 Aralık 2026): gönderilerin %50'si yorum, %50'si içerik.** Her `post.json`'a `"kategori": "yorum"` ya da `"kategori": "icerik"` yaz. Son 6 gönderinin kategorisine bak ve yorum ile içerik sayısını eşitleyecek şekilde seç (günler arasında yorum ve içerik dönüşümlü gitsin).
