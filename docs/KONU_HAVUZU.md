@@ -38,6 +38,18 @@ Kaynaklar `kaynak/` altında. Bir konu kullanıldığında aşağıdaki "Kullan�
 - Taş ustalığı, pencere ve kemer süslemeleri
 - Süryani şarabı ve bağ kültürü
 
+## Fikir kaynağı: @gomardin (Mardin'in resmî tanıtım hesabı, acente değil)
+Acente sahibi 19 Aralık 2026'da konu/fikir almak için önerdi; sayfayı etiketlemek serbest. **Görselleri ve videoları kopyalanmaz** (hakları sayfanındır); yalnız konu ve anlatım fikri alınır. Sayfanın konusuyla örtüşen gönderilerde açıklamaya haftada en fazla bir kez `📍 @gomardin` satırı eklenebilir (hashtag sınırını etkilemez). Son Reels'lerinden (Kasım-Aralık 2026) çıkan fikirler:
+- "Ulu Cami minaresi sizi en beklemediğiniz anda karşılar": eski şehrin sokak aralarından görünen minare (elde çok fotoğraf var: tur-078, 220, 232, 253)
+- "Kamera hafızanız yetmeyecek": Mardin'de fotoğraf noktaları karuseli
+- "Midyat için ayırdığınız birkaç saat birkaç güne dönüşebilir": Midyat taş konakları ve sokakları
+- Şahmeran: sokaklarda, atölyelerde ve el işlerinde karşınıza çıkan efsane (efsaneyi anlatırken yalnız kaynaktaki bilgiyi kullan)
+- Kasımiye Medresesi'nin avlusu ve simetrisi (detay odaklı)
+- "Gündüz güneş, gece binlerce ışık" (19 Aralık'ta yapıldı; tekrar etme)
+- Mardin'i biriyle paylaşmak: çiftler, arkadaşlar, aileler (misafir fotoğraflarıyla)
+- Nusaybin Zeynel Abidin Camii (⚠️ `kaynak/` altında bilgisi yok; UNESCO vb. bilgi yazmadan önce doğrulanmalı)
+- Anlatım biçimi: kısa, merak uyandıran ilk satır ("👀", "Kaydedin"), sonra 2-3 cümle bilgi
+
 ## Kullanılanlar
 - 2026-12-02: Kışın Mardin turu (mevsim)
 - 2026-12-04: Telkari Tur, günübirlik Mardin-Midyat (tur)
