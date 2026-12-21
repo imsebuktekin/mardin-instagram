@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-29",
+  "publish_at": "2026-12-29T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "yorum",
+  "caption": "🗺️ Bir Mardin turunu unutulmaz yapan şey çoğu zaman rehberdir. Misafirlerimiz de yorumlarında en çok bundan söz ediyor.\n\n📚 Bilgili ve akıcı anlatım\n📖 Tarihi hikâyeleştiren bir dil\n🤝 Saygı, nezaket ve güler yüz\n\nKaydırın, misafirlerimizin Google'a yazdıklarını okuyun 👉 Ekibimize gösterdiğiniz ilgi için teşekkür ederiz ❤️\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardinturları #midyatturu",
+  "slides": [
+    {
+      "template": "kapak",
+      "photo": "foto/tur/tur-134.jpg",
+      "kicker": "Misafirlerimiz anlatıyor",
+      "title": "Rehberimiz\nnasıldı?",
+      "subtitle": "Cevabı misafirlerimizden dinleyin 👇"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-155.jpg",
+      "stars": 5,
+      "quote": "Merhaba . Çok memnun kaldığımız bir gezi gerçekleştirdik. Rehberimiz İbrahim beye çok teşekkür ediyoruz. Bize çok güzel rehberlik ve arkadaşlık yaptı. Bilgili ve akışkan konuşması, saygılı ve bir o kadar da nezaketli olmasıyla güzel bir gezi yaptık . Kendisine tekrar çok teşekkür ediyoruz.",
+      "author": "Beyhan U.",
+      "meta": "Mayıs 2025",
+      "source": "Google"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-166.jpg",
+      "stars": 5,
+      "quote": "Rehberimiz ibrahim beyden çok memnun kaldık.iyi donanımının yanında tarihi hikayeleştirerek anlatımı dikkatimi çekti.transfer aracımız yeni şöförümüz gayet tecrubeliydi.özetle çok mükemmel bir tur yaptık.tekrar teşekkürler",
+      "author": "Erkan Y.",
+      "meta": "Mayıs 2025",
+      "source": "Google"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-142.jpg",
+      "stars": 5,
+      "quote": "İbrahim bey ve Muhammed bey ile çok güzel üç gün geçirdik. İlgi ve alakaları çok iyiydi. Sağolsunlar bize ayak uydurdular. Gezdiğimiz yerler hakkında çok fazla bilgi öğrendik. 14 kişilik grup olarak çok teşekkür ederiz…",
+      "author": "Duru K.",
+      "meta": "Nisan 2025",
+      "source": "Google"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-135.jpg",
+      "title": "Rehberinizle\ntanışmaya hazır mısınız?",
+      "text": "Yerel rehberlerle Mardin ve Midyat turları.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

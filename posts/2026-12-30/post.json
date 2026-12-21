@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-30",
+  "publish_at": "2026-12-30T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "yorum",
+  "caption": "🙏 Bir yılı daha geride bırakırken Mardin turu ve Güneydoğu gezilerimize katılan tüm misafirlerimize teşekkür ediyoruz.\n\nAileler, arkadaş grupları, 15 kişilik ekipler… Her biri Mezopotamya'yı bizimle birlikte keşfetti. Bugün, yorumlarıyla bize güç veren misafirlerimizden üç notu paylaşıyoruz 👉\n\n✨ 2027'de de taş sokaklarda, manastırlarda ve sofralarda buluşmak dileğiyle.\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #güneydoğuturu #mardinturları",
+  "slides": [
+    {
+      "template": "rakam",
+      "tema": "gece",
+      "kicker": "Yıl biterken",
+      "rakam": "2026",
+      "title": "Bizimle yol alan herkese teşekkürler",
+      "text": "Misafirlerimizden üç not →",
+      "photo": "foto/tur/tur-155.jpg"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "krem",
+      "stars": 5,
+      "quote": "15 kişilik 3 günlük mardin turumuzda bize rehberlik  eden İbrahim bey ve Muhammed beye çok teşekkür ederiz. Sayelerinde çok güzel bir 3 gün geçirdik, güler yüzlü ve misafirperverliklerinden dolayı da teşekkür ederiz. Tavsiye ederim.",
+      "author": "Zeynep K.",
+      "meta": "Nisan 2025",
+      "source": "Google"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "kum",
+      "stars": 5,
+      "quote": "zaman bulup istanbuldan gelen 8 kişilik misafirlerimi gezdirme vakti ve firsati bulamayip bu tur şirketine emanet edip 3 günlük tur sonunda alnım açık misafirlerim memnun şekilde ayrildirlar. beni mahcup etmediğiniz için teşekkürler.",
+      "author": "Bilal C.",
+      "meta": "Ağustos 2022",
+      "source": "Google"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "kiremit",
+      "stars": 5,
+      "quote": "Diyarbakır, Urfa, Mardin, Midyat .. unutulmaz bir Mezopotamya gezisi oldu. Hem tarihi hem de sosyolojik açıdan yöre bilgisine hakim olmanın yanısıra dinler tarihinden kapsamlı bilgilendirmeleriyle bize rehberlik eden ibrahim Mürsel Sebuktekin’e çok teşekkürler",
+      "author": "Nese",
+      "meta": "Nisan 2025",
+      "source": "Google"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-146.jpg",
+      "title": "2027'de de\nyollardayız",
+      "text": "Mardin, Midyat ve Güneydoğu turları.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}
