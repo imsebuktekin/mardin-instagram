@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "publish_at": "2026-12-22T12:00:00+03:00",
-  "status": "hazir",
+  "status": "yayinlandi",
   "type": "carousel",
   "kategori": "yorum",
   "caption": "📸 Mardin turu albümümüzden: birlikte gezdiğimiz misafirlerimiz ve onların yorumları.\n\nAileler, arkadaş grupları, kurumlar… Her grubun Mardin'i biraz farklı ama hepsinin ortak noktası aynı: taş sokaklarda, manastırlarda ve sofralarda geçen dolu dolu günler 🙏\n\nKaydırın, misafirlerimizin Google'a yazdıklarını okuyun 👉\nSiz de fotoğrafınızı bizimle paylaştıysanız, kendinizi yorumlarda etiketleyin 😊\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardinturları #güneydoğuturu",
@@ -55,5 +55,10 @@
     "02.jpg",
     "03.jpg",
     "04.jpg"
-  ]
+  ],
+  "published": {
+    "media_id": "18035703731879155",
+    "permalink": "https://www.instagram.com/p/DhPrm7YjvV5/",
+    "at": "2026-12-22T12:00:32+03:00"
+  }
 }
