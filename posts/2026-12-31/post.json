@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-31",
+  "publish_at": "2026-12-31T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "icerik",
+  "caption": "🗓️ 2027'de Mardin turu planlıyorsanız ilk soru hep aynı: Ne zaman gelmeli? Kısa cevap: Her mevsimin Mardin'i başka. Uzun cevap aşağıda 👇\n\n❄️ Ocak - Mart: En sakin dönem. Sezonda dolup taşan tarihî mekânları neredeyse baş başa gezersiniz. Hava değişkendir; yola çıkmadan tahmine bakın.\n🌿 Nisan - Haziran: Tepeler ve ova yemyeşil, hava 25 derece civarı. Yılın en yoğun dönemlerinden biri, yerinizi erken ayırtın.\n☀️ Temmuz - Ağustos: Sıcaklık 35-45 dereceyi bulur. Gündüz yerine akşam turunu öneririz.\n🍇 Ekim - Aralık: Üzüm hasadı ve nar mevsimi. Ekim ve kasım yine kalabalık, aralık daha sakin.\n\nBu gönderiyi kaydedin, 2027 planınızı yaparken elinizin altında olsun 📌\nSiz hangi mevsimde gelmek istersiniz? Yorumlara yazın 😊\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #mardingezisi #mardinturları",
+  "slides": [
+    {
+      "template": "kolaj",
+      "tema": "gece",
+      "photos": [
+        {
+          "photo": "foto/tur/tur-236.jpg"
+        },
+        {
+          "photo": "foto/tur/tur-228.jpg"
+        },
+        {
+          "photo": "foto/tur/tur-266.jpg"
+        }
+      ],
+      "kicker": "2027 planı",
+      "title": "Mardin'e ne zaman gelmeli?",
+      "text": "Mevsim mevsim, **yerel rehberden** →"
+    },
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-236.jpg",
+      "kicker": "Ocak · Şubat · Mart",
+      "title": "En sakin dönem",
+      "text": "Tarihî mekânları neredeyse baş başa gezersiniz. Hava değişken, tahmine bakın."
+    },
+    {
+      "template": "cerceve",
+      "tema": "krem",
+      "photo": "foto/tur/tur-228.jpg",
+      "kicker": "Nisan · Mayıs · Haziran",
+      "etiket": "Bahar yürüyüşü",
+      "title": "Her yer yemyeşil",
+      "text": "Hava **25 derece** civarı. Yoğun sezon, yerinizi erken ayırtın."
+    },
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-266.jpg",
+      "kicker": "Temmuz · Ağustos",
+      "title": "Akşam turu zamanı",
+      "text": "Gündüz 35-45 derece; sokaklar akşam serinliğinde güzel."
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-130.jpg",
+      "num": "🍇",
+      "kicker": "Ekim · Kasım · Aralık",
+      "title": "Hasat mevsimi",
+      "text": "**Üzüm ve nar** zamanı. Ekim ve kasım kalabalık, aralık daha sakin."
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-257.jpg",
+      "title": "Tarihinizi seçin,\ngerisi bizde",
+      "text": "Kişiye özel Mardin turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ]
+}

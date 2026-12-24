@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-02",
+  "publish_at": "2027-01-02T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "yorum",
+  "caption": "👥 Mardin turu için kaç kişi olmalısınız? Cevap: Kaç kişiyseniz o kadar!\n\nMisafirlerimizden kimi 6 kişiyle, kimi 10 kişilik bir grupla geldi; kimi de kalabalıkla gezmeyi sevmediği için özel rehberli tur istedi. Üçünün de yorumunu kaydırarak okuyabilirsiniz 👉\n\n🚐 Grubunuza uygun araç\n🗺️ Temponuza göre hazırlanan program\n🤝 Size eşlik eden yerel rehber\n\nGüvenip bizimle yola çıkan herkese teşekkür ederiz ❤️ Siz kaç kişi geliyorsunuz? Yazın, programı birlikte kuralım.\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #butikmardinturu #midyatturu",
+  "slides": [
+    {
+      "template": "cerceve",
+      "tema": "kum",
+      "photo": "foto/tur/tur-141.jpg",
+      "egim": 2,
+      "kicker": "Misafirlerimiz anlatıyor",
+      "etiket": "Turdan bir kare",
+      "title": "Kaç kişi gelmeli?",
+      "text": "6 kişi, 10 kişi ya da **yalnız siz** →"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "kiremit",
+      "stars": 5,
+      "quote": "6 kişilik ve 2 günlük Mardin turumuzda bize rehberlik eden İbrahim Bey’e çok teşekkür ederiz. Kısa ve öz anlatımıyla, efendiliğiyle, önerdiği yeme & içme & eğlence yerleri ve alışveriş durakları ile bize çok güzel bir tatil imkanı sundu. Mardin ve Midyat’ta gezilebilecek heryeri vakitlice ve detaylıca gezdirdi. Seçilen araçlarda oldukça konforluydu. Tekrar tekrar teşekkürler 🙏🏼",
+      "author": "Tugba T.",
+      "meta": "Nisan 2023",
+      "source": "Google"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-203.jpg",
+      "stars": 5,
+      "quote": "10 kişilik grup olarak Mardin’den daha bugün döndük.Giderken tereddütlerim vardı.sonuçta internet üzerinden ,yorumlara bakarak buldum.Rehberimiz İbrahim bey o kadar enerjik , anlatımı sade ve heyecan verici.Çözüm odaklı yaklaşıyor herşeye ne isterseniz isteyen kesinlikle bir çözüm buluyor.Birinci sınıf hizmet almak istiyorsanız tereddütsüzce tercih edin.Asla pişman olmayacaksınız…",
+      "author": "Nazlı İ.",
+      "meta": "Mayıs 2022",
+      "source": "Google"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "gece",
+      "stars": 5,
+      "quote": "Kalabalık grupla gezmeyi sevmediğimiz için özel rehberli tur aldık. Gaziantep, Şanlıurfa ve Mardin' i kapsayan gezimizde olumsuz hiçbir şey yaşamadık, bilgi, birikim ve kültürleriyle herşey mükemmeldi. Diyarbakır' ı da görmek istiyoruz, yine sizinle gitmeyi planlıyoruz. Kesinlikle herkese tavsiye ediyoruz. İbrahim bey ve Sıraç bey'e çok teşekkür ediyoruz.",
+      "author": "Yıldız Ö.",
+      "meta": "Mayıs 2022",
+      "source": "Google"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-144.jpg",
+      "title": "Siz kaç kişi\ngeliyorsunuz?",
+      "text": "Grubunuza özel Mardin ve Midyat turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

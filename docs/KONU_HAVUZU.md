@@ -47,7 +47,7 @@ Acente sahibi 19 Aralık 2026'da konu/fikir almak için önerdi; sayfayı etiket
 - "Gündüz güneş, gece binlerce ışık" (19 Aralık'ta yapıldı; tekrar etme)
 - Mardin'i biriyle paylaşmak: çiftler, arkadaşlar, aileler (misafir fotoğraflarıyla)
 - Nusaybin Zeynel Abidin Camii (⚠️ `kaynak/` altında bilgisi yok; UNESCO vb. bilgi yazmadan önce doğrulanmalı)
-- 21 Aralık kontrolü: yeni Reels yok (son paylaşım 15 Aralık).
+- 21 ve 24 Aralık kontrolleri: yeni Reels yok (son paylaşım 15 Aralık).
 - Anlatım biçimi: kısa, merak uyandıran ilk satır ("👀", "Kaydedin"), sonra 2-3 cümle bilgi
 
 ## Kullanılanlar
@@ -72,3 +72,6 @@ Acente sahibi 19 Aralık 2026'da konu/fikir almak için önerdi; sayfayı etiket
 - 2026-12-28: Mardin'de fotoğraf kareleri, @gomardin ilhamı (ilham)
 - 2026-12-29: Misafirler rehberlerimizi anlatıyor (yorum)
 - 2026-12-30: Yıl sonu teşekkürü + 3 yorum (yorum)
+- 2026-12-31: 2027'de Mardin'e ne zaman gelmeli, mevsim rehberi (bilgi)
+- 2027-01-01: Yeni yıl selamı, tek görsel (ilham)
+- 2027-01-02: Kaç kişi gelmeli, 3 yorum (yorum)

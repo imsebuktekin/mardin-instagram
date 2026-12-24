@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-01",
+  "publish_at": "2027-01-01T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "icerik",
+  "caption": "✨ 2027'nin ilk sabahından, Mardin'den merhaba! Bu yılın listesine bir Mardin gezisi eklemeye ne dersiniz?\n\n🕊️ Taşın sabah ışığında yavaş yavaş altın rengine dönmesini izlemek,\n🚶‍♀️ Bir abbaradan geçip hiç bilmediğiniz bir sokağa çıkmak,\n☕ Ovaya karşı bir kahve içmek için güzel bir yıl olsun.\n\nYeni yılın size sağlık, huzur ve bol yolculuk getirmesini dileriz 🙏\nBu yıl kiminle yola çıkmak istiyorsanız onu yorumlarda etiketleyin 👇\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #mardingezisi #GoMardin",
+  "slides": [
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-244.jpg",
+      "kicker": "1 Ocak",
+      "title": "2027'ye Mardin'den merhaba",
+      "text": "Sağlık, huzur ve bol yolculuk dileğiyle."
+    }
+  ],
+  "images": [
+    "01.jpg"
+  ]
+}

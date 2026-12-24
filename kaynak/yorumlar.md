@@ -160,7 +160,7 @@ Güvenle gidebileceğiniz bir tur şirketi Kesinlikle tavsiye ederim.. Muhsin be
 <!-- Google (Nocturnal Travel), 244 karakter -->
 Muhsin bey rehberliğinde Mardin ve Midyat gezisi yaptık. Çok güzel vakit geçirdik. Hem gördüğümüz yerler hem yemek için tavsiyeleri çok iyiydi. Bilgisi ve tavrı, tarzı  ile oralara yolumuz düştüğünde tekrar tercih edeceğimiz bir rehber kendisi.
 
-## Google · Tugba T. · 5/5 · 2023-04-08
+## Google · Tugba T. · 5/5 · 2023-04-08 · Kullanıldı: 2027-01-02
 <!-- Google (Nocturnal Travel), 380 karakter -->
 6 kişilik ve 2 günlük Mardin turumuzda bize rehberlik eden İbrahim Bey’e çok teşekkür ederiz. Kısa ve öz anlatımıyla, efendiliğiyle, önerdiği yeme & içme & eğlence yerleri ve alışveriş durakları ile bize çok güzel bir tatil imkanı sundu. Mardin ve Midyat’ta gezilebilecek heryeri vakitlice ve detaylıca gezdirdi. Seçilen araçlarda oldukça konforluydu. Tekrar tekrar teşekkürler 🙏🏼
 
@@ -239,7 +239,7 @@ Tüm nazımızı niyazımızı keyifle çeken rehberimiz İbrahim Bey’e bize s
 <!-- Google (Nocturnal Travel), 121 karakter -->
 İbrahim mükemmel bi rehber 3 tam gün harika vakit geçirdik hayal gibi bir tatil oldu onun sayesinde çok teşekkür ediyorum
 
-## Google · Nazlı İ. · 5/5 · 2022-05-22
+## Google · Nazlı İ. · 5/5 · 2022-05-22 · Kullanıldı: 2027-01-02
 <!-- Google (Mardin & GAP Turu), 383 karakter -->
 10 kişilik grup olarak Mardin’den daha bugün döndük.Giderken tereddütlerim vardı.sonuçta internet üzerinden ,yorumlara bakarak buldum.Rehberimiz İbrahim bey o kadar enerjik , anlatımı sade ve heyecan verici.Çözüm odaklı yaklaşıyor herşeye ne isterseniz isteyen kesinlikle bir çözüm buluyor.Birinci sınıf hizmet almak istiyorsanız tereddütsüzce tercih edin.Asla pişman olmayacaksınız…
 
@@ -247,7 +247,7 @@ Tüm nazımızı niyazımızı keyifle çeken rehberimiz İbrahim Bey’e bize s
 <!-- Google (Mardin & GAP Turu), 368 karakter -->
 Rehberimiz ibrahim bey eşliğinde mardin urfa gezimiz gerçekten harikaydı.bize sağladıkları ulaşım rehberlik ve her türlü hizmet için çok tesekkürler.ibrahim bey ve ulaşımdaki ibrahim bey görülmesi gereken heryeri tüm detaylarıyla bizimle paylaştı.her türlü konuda eksiksiz yardımseverliklerini hissettirdiler.gözal turiZmi kesinlikle tavsiye ediyorum.tesekkür ediyorum
 
-## Google · Yıldız Ö. · 5/5 · 2022-05-17
+## Google · Yıldız Ö. · 5/5 · 2022-05-17 · Kullanıldı: 2027-01-02
 <!-- Google (Mardin & GAP Turu), 357 karakter -->
 Kalabalık grupla gezmeyi sevmediğimiz için özel rehberli tur aldık. Gaziantep, Şanlıurfa ve Mardin' i kapsayan gezimizde olumsuz hiçbir şey yaşamadık, bilgi, birikim ve kültürleriyle herşey mükemmeldi. Diyarbakır' ı da görmek istiyoruz, yine sizinle gitmeyi planlıyoruz. Kesinlikle herkese tavsiye ediyoruz. İbrahim bey ve Sıraç bey'e çok teşekkür ediyoruz.
 
