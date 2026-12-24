@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-03",
+  "publish_at": "2027-01-03T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "icerik",
+  "caption": "🏘️ Midyat turu için birkaç saat ayırdıysanız baştan söyleyelim: Yetmeyebilir 😊\n\nMidyat'ta bizim rotamız genelde şöyle:\n\n🏛️ Midyat Konuk Evi: Merdivenleri ve teraslarıyla fotoğraf çekmeye doyamayacağınız bir taş konak. Dizi severler \"Hercai\" ve \"Uzak Şehir\"den hatırlayacaktır.\n☕ Gelüşke Han: Telkari dükkânlarının arasında kısa bir çay molası.\n🕯️ Midyat Mağaraları: Kuyu biçimindeki bu mağaralarda eski yaşamın izleri var.\n🛍️ Midyat Çarşısı: Hediyelikler için son durak.\n\n💡 Yerel rehber tavsiyesi: Vaktiniz varsa Midyat'ı 2 güne yayın. İkinci günü Mor Gabriel Manastırı'na ve çevredeki Süryani köylerine ayırın.\n\nMidyat'a hiç geldiniz mi? En çok neresini sevdiniz? 👇\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📍 İlham: @gomardin\n\n#mardinturu #midyatturu #GoMardin",
+  "slides": [
+    {
+      "template": "kapak",
+      "photo": "foto/tur/tur-278.jpg",
+      "kicker": "Midyat rehberi",
+      "title": "Midyat'a birkaç saat yetmez",
+      "subtitle": "Taş konaklar, telkari ve mağaralar →"
+    },
+    {
+      "template": "cerceve",
+      "tema": "krem",
+      "photo": "foto/tur/tur-280.jpg",
+      "kicker": "1. durak",
+      "etiket": "Midyat Konuk Evi",
+      "title": "Dizilerden tanıdık",
+      "text": "**Hercai** ve **Uzak Şehir** dizilerinin çekildiği taş konak."
+    },
+    {
+      "template": "liste",
+      "kicker": "Sonraki duraklar",
+      "title": "Çarşıya doğru yürürken",
+      "items": [
+        {
+          "icon": "☕",
+          "text": "**Gelüşke Han:** telkari dükkânları arasında çay molası"
+        },
+        {
+          "icon": "🕯️",
+          "text": "**Midyat Mağaraları:** kuyu biçiminde, eski yaşamın izleri"
+        },
+        {
+          "icon": "🛍️",
+          "text": "**Midyat Çarşısı:** hediyelikler için son durak"
+        }
+      ]
+    },
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-279.jpg",
+      "kicker": "Yerel rehber tavsiyesi",
+      "title": "Vaktiniz varsa 2 gün",
+      "text": "İkinci gün Mor Gabriel ve Süryani köylerine."
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-278.jpg",
+      "title": "Midyat'ı birlikte\ngezelim mi?",
+      "text": "Size özel Mardin ve Midyat turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

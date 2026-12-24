@@ -278,3 +278,12 @@ Profilin profesyonel fotoğrafları ayrı bölümde: tur-205 … tur-277 (aşağ
 | tur-275 | Oymalı taç kapı önünde kadın | ≈ | 📷 Feyzi |
 | tur-276 | Gün batımında Mardin eski şehir, yukarıdan | ✅ (Mardin) | 📷 Feyzi |
 | tur-277 | Acente ofisi (Nocturnal tabelası) | ✅ (acente ofisi) | acente |
+
+## Midyat (acente sahibi gönderdi, 24 Aralık 2026)
+Acente sahibi kullanılmasını istedi. Çekeni bilinmiyor: fotoğrafçı adı yazma, "bizim çekimimiz" deme. İtiraz gelirse kaldır.
+
+| Fotoğraf | İçerik | Kesinlik |
+|---|---|---|
+| tur-278 | Midyat Konuk Evi, teraslar ve ziyaretçiler, mavi gök (1600×1200) | ✅ |
+| tur-279 | Tepeden Eski Midyat taş evleri, uzakta çan kulesi (1472×979) | ✅ |
+| tur-280 | Midyat Konuk Evi, sokak ve merdivenler (554×554, küçük: yalnız cerceve/kolaj) | ✅ |
