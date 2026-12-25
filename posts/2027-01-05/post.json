@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-05",
+  "publish_at": "2027-01-05T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "icerik",
+  "caption": "🛍️ Mardin turundan eve ne götürülür? Misafirlerimizin en çok sorduğu sorulardan biri. İşte yerel rehberden kısa liste 👇\n\n💍 Telkari: İnce gümüş telin elde işlenmesiyle yapılan takılar. Midyat'ın bu işçiliği meşhurdur.\n🧼 Bıttım sabunu: Bölgenin geleneksel sabunu, hafif ve kullanışlı bir hediye.\n🍬 Badem şekeri: Çay ve kahve yanına, eş dost için ideal.\n🌰 Cevizli sucuk ve yöresel baharatlar: Mutfağınıza Mardin'den bir tat.\n🥐 Süryani çöreği: Yolda bitmezse eve kadar gelir 😊\n\n💡 Turlarımızda çarşı için zaman ayırıyoruz; nereden ne alacağınızı rehberinize sorabilirsiniz.\n\nSiz Mardin'den ne almıştınız? Yorumlara yazın 👇\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n🎨 \"Temsilî görsel\" yazan kareler yapay zekâ ile üretildi.\n\n#mardinturu #mardingezisi #midyatturu",
+  "slides": [
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-217.jpg",
+      "kicker": "Alışveriş rehberi",
+      "title": "Mardin'den ne alınır?",
+      "text": "Yerel rehberden kısa liste →"
+    },
+    {
+      "template": "cerceve",
+      "tema": "krem",
+      "photo": "foto/yapay/telkari.jpg",
+      "etiket": "Telkari",
+      "title": "Gümüş telin sabrı",
+      "text": "Elde işlenen takılar, **Midyat**'ın meşhur işçiliği."
+    },
+    {
+      "template": "durak",
+      "photo": "foto/yapay/sabun-badem.jpg",
+      "num": "🎁",
+      "kicker": "Hafif hediyeler",
+      "title": "Sabun ve badem şekeri",
+      "text": "**Bıttım sabunu** ve **badem şekeri**, eş dost için ideal."
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-220.jpg",
+      "focus": "100% 85%",
+      "num": "🌶️",
+      "kicker": "Çarşıda",
+      "title": "Mutfağınıza da yer ayırın",
+      "text": "**Cevizli sucuk**, yöresel baharatlar ve **Süryani çöreği**."
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-217.jpg",
+      "title": "Çarşıyı birlikte\ngezelim mi?",
+      "text": "Size özel Mardin ve Midyat turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

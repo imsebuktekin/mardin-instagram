@@ -297,6 +297,10 @@ T.yorumsade = (s, ctx) => {
 </div>`;
 };
 
+// foto/yapay/ altındaki görsellerin geçtiği her slayta otomatik "yapay zekâ" etiketi (kaldırılamaz)
+const yapayMi = (s) => [s.photo, ...(s.photos || []).map(p => p && p.photo)].some(p => p && path.resolve(ROOT, p).startsWith(path.join(ROOT, 'foto', 'yapay') + path.sep));
+const yapayEtiket = `<div style="position:absolute;right:56px;top:56px;z-index:50;background:rgba(20,26,36,.72);color:#fff;font-size:22px;font-weight:600;padding:10px 20px;border-radius:999px">Temsilî görsel · yapay zekâ</div>`;
+
 async function main() {
   const dir = path.resolve(process.argv[2] || '');
   const postFile = path.join(dir, 'post.json');
@@ -311,7 +315,7 @@ async function main() {
     const tpl = T[s.template];
     if (!tpl) throw new Error('Bilinmeyen şablon: ' + s.template);
     if (s.photo && !fs.existsSync(path.resolve(ROOT, s.photo))) throw new Error('Fotoğraf yok: ' + s.photo);
-    const html = `<!doctype html><html lang="tr"><head><meta charset="utf-8"><style>${fontFaces()}${BASE_CSS}</style></head><body>${tpl(s, { index: i + 1, total: slides.length })}</body></html>`;
+    const html = `<!doctype html><html lang="tr"><head><meta charset="utf-8"><style>${fontFaces()}${BASE_CSS}</style></head><body>${tpl(s, { index: i + 1, total: slides.length })}${yapayMi(s) ? yapayEtiket : ''}</body></html>`;
     const tmp = path.join(dir, '.render.html');
     fs.writeFileSync(tmp, html);
     await page.goto('file://' + tmp);

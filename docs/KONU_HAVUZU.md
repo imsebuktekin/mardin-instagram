@@ -76,3 +76,4 @@ Acente sahibi 19 Aralık 2026'da konu/fikir almak için önerdi; sayfayı etiket
 - 2027-01-01: Yeni yıl selamı, tek görsel (ilham)
 - 2027-01-02: Kaç kişi gelmeli, 3 yorum (yorum)
 - 2027-01-03: Midyat'a birkaç saat yetmez, @gomardin ilhamı (bilgi)
+- 2027-01-05: Mardin'den ne alınır, 2 gerçek + 2 yapay zekâ görseli (bilgi)
