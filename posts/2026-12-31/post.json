@@ -22,14 +22,16 @@
       ],
       "kicker": "2027 planı",
       "title": "Mardin'e ne zaman gelmeli?",
-      "text": "Mevsim mevsim, **yerel rehberden** →"
+      "text": "Mevsim mevsim, **yerel rehberden** →",
+      "canli": 1.05
     },
     {
       "template": "tam",
       "photo": "foto/tur/tur-236.jpg",
       "kicker": "Ocak · Şubat · Mart",
       "title": "En sakin dönem",
-      "text": "Tarihî mekânları neredeyse baş başa gezersiniz. Hava değişken, tahmine bakın."
+      "text": "Tarihî mekânları neredeyse baş başa gezersiniz. Hava değişken, tahmine bakın.",
+      "canli": 1.05
     },
     {
       "template": "cerceve",
