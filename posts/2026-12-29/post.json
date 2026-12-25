@@ -3,48 +3,71 @@
   "publish_at": "2026-12-29T12:00:00+03:00",
   "status": "hazir",
   "type": "carousel",
-  "kategori": "yorum",
-  "caption": "🗺️ Bir Mardin turunu unutulmaz yapan şey çoğu zaman rehberdir. Misafirlerimiz de yorumlarında en çok bundan söz ediyor.\n\n📚 Bilgili ve akıcı anlatım\n📖 Tarihi hikâyeleştiren bir dil\n🤝 Saygı, nezaket ve güler yüz\n\nKaydırın, misafirlerimizin Google'a yazdıklarını okuyun 👉 Ekibimize gösterdiğiniz ilgi için teşekkür ederiz ❤️\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardinturları #midyatturu",
+  "kategori": "icerik",
+  "caption": "📸 Mardin gezisine çıkmadan önce telefonunuzda yer açın: bu şehirde her köşe ayrı bir kare.\n\nYerel rehberler olarak misafirlerimize en çok gösterdiğimiz kare türleri:\n🏛️ Bir kemeri çerçeve yapın; şehir ve ova kadraja kendiliğinden girer.\n🚪 Taş kapılar ve avlular, en sade hâliyle bile fotoğraflık.\n🪜 Merdivenli sokaklarda her basamak başka bir açı sunar.\n🌇 Akşamüstü taş evler altın rengine döner; o saati kaçırmayın.\n\nMardin turu sırasında rehberiniz fotoğraf molalarını da programa göre ayarlar 😊\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n📍 İlham: @gomardin\n\n#mardinturu #mardingezilecekyerler #GoMardin",
   "slides": [
     {
-      "template": "kapak",
-      "photo": "foto/tur/tur-134.jpg",
-      "kicker": "Misafirlerimiz anlatıyor",
-      "title": "Rehberimiz\nnasıldı?",
-      "subtitle": "Cevabı misafirlerimizden dinleyin 👇"
+      "template": "ikili",
+      "photos": [
+        {
+          "photo": "foto/tur/tur-214.jpg",
+          "label": "Kafesli pencere"
+        },
+        {
+          "photo": "foto/tur/tur-268.jpg",
+          "label": "Çiçekli merdiven"
+        }
+      ],
+      "kicker": "Mardin'de fotoğraf",
+      "title": "Kamera hafızanız yetmeyecek 📸"
     },
     {
-      "template": "yorum",
-      "photo": "foto/tur/tur-155.jpg",
-      "stars": 5,
-      "quote": "Merhaba . Çok memnun kaldığımız bir gezi gerçekleştirdik. Rehberimiz İbrahim beye çok teşekkür ediyoruz. Bize çok güzel rehberlik ve arkadaşlık yaptı. Bilgili ve akışkan konuşması, saygılı ve bir o kadar da nezaketli olmasıyla güzel bir gezi yaptık . Kendisine tekrar çok teşekkür ediyoruz.",
-      "author": "Beyhan U.",
-      "meta": "Mayıs 2025",
-      "source": "Google"
+      "template": "cerceve",
+      "tema": "krem",
+      "photo": "foto/tur/tur-270.jpg",
+      "egim": -2,
+      "etiket": "Kemerin içinden",
+      "kicker": "Kare 1",
+      "title": "Bir kemeri çerçeve yapın",
+      "text": "Şehir ve ova **kadraja kendiliğinden** girer."
     },
     {
-      "template": "yorum",
-      "photo": "foto/tur/tur-166.jpg",
-      "stars": 5,
-      "quote": "Rehberimiz ibrahim beyden çok memnun kaldık.iyi donanımının yanında tarihi hikayeleştirerek anlatımı dikkatimi çekti.transfer aracımız yeni şöförümüz gayet tecrubeliydi.özetle çok mükemmel bir tur yaptık.tekrar teşekkürler",
-      "author": "Erkan Y.",
-      "meta": "Mayıs 2025",
-      "source": "Google"
+      "template": "tam",
+      "photo": "foto/tur/tur-243.jpg",
+      "kicker": "Kare 2",
+      "title": "Taş kapılar ve avlular",
+      "text": "En sade hâliyle bile fotoğraflık."
     },
     {
-      "template": "yorum",
-      "photo": "foto/tur/tur-142.jpg",
-      "stars": 5,
-      "quote": "İbrahim bey ve Muhammed bey ile çok güzel üç gün geçirdik. İlgi ve alakaları çok iyiydi. Sağolsunlar bize ayak uydurdular. Gezdiğimiz yerler hakkında çok fazla bilgi öğrendik. 14 kişilik grup olarak çok teşekkür ederiz…",
-      "author": "Duru K.",
-      "meta": "Nisan 2025",
-      "source": "Google"
+      "template": "kolaj",
+      "tema": "kum",
+      "photos": [
+        {
+          "photo": "foto/tur/tur-225.jpg"
+        },
+        {
+          "photo": "foto/tur/tur-271.jpg"
+        },
+        {
+          "photo": "foto/tur/tur-252.jpg"
+        }
+      ],
+      "kicker": "Kare 3",
+      "title": "Merdivenli sokaklar",
+      "text": "Her basamak başka bir **açı** sunar."
+    },
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-258.jpg",
+      "kicker": "Kare 4",
+      "title": "Akşamüstü altın saati",
+      "text": "Taş evler güneşle birlikte renk değiştirir."
     },
     {
       "template": "cta",
-      "photo": "foto/tur/tur-135.jpg",
-      "title": "Rehberinizle\ntanışmaya hazır mısınız?",
-      "text": "Yerel rehberlerle Mardin ve Midyat turları.\nFiyat için **WhatsApp**'tan yazın"
+      "photo": "foto/tur/tur-205.jpg",
+      "title": "Kareleri birlikte\nçekelim",
+      "text": "Yerel rehberle butik Mardin turu.\nFiyat için **WhatsApp**'tan yazın"
     }
   ],
   "images": [
@@ -52,6 +75,7 @@
     "02.jpg",
     "03.jpg",
     "04.jpg",
-    "05.jpg"
+    "05.jpg",
+    "06.jpg"
   ]
 }

@@ -3,79 +3,20 @@
   "publish_at": "2026-12-28T12:00:00+03:00",
   "status": "hazir",
   "type": "carousel",
-  "kategori": "icerik",
-  "caption": "📸 Mardin gezisine çıkmadan önce telefonunuzda yer açın: bu şehirde her köşe ayrı bir kare.\n\nYerel rehberler olarak misafirlerimize en çok gösterdiğimiz kare türleri:\n🏛️ Bir kemeri çerçeve yapın; şehir ve ova kadraja kendiliğinden girer.\n🚪 Taş kapılar ve avlular, en sade hâliyle bile fotoğraflık.\n🪜 Merdivenli sokaklarda her basamak başka bir açı sunar.\n🌇 Akşamüstü taş evler altın rengine döner; o saati kaçırmayın.\n\nMardin turu sırasında rehberiniz fotoğraf molalarını da programa göre ayarlar 😊\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n📍 İlham: @gomardin\n\n#mardinturu #mardingezilecekyerler #GoMardin",
+  "kategori": "yorum",
+  "caption": "👨‍👩‍👧‍👦 Çocuklarla Mardin turu yapılır mı? Misafirimiz Sibel Hanım'ın yorumu bu sorunun en güzel cevabı.\n\n“Çocuklarımızın abisi oldu” 🙏 3 gün boyunca hem bilgi dolu hem de eğlenceli bir gezi… Aileyle yapılan bir Mardin gezisinde aradığımız da tam olarak bu.\n\n🧒 Programı çocukların temposuna göre ayarlıyoruz\n🚐 Özel araçla, acele etmeden\n\nSömestr tatilinde aileyle Mardin'e gelmeyi düşünüyorsanız bize yazın.\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardingezisi #butikmardinturu",
   "slides": [
     {
-      "template": "ikili",
-      "photos": [
-        {
-          "photo": "foto/tur/tur-214.jpg",
-          "label": "Kafesli pencere"
-        },
-        {
-          "photo": "foto/tur/tur-268.jpg",
-          "label": "Çiçekli merdiven"
-        }
-      ],
-      "kicker": "Mardin'de fotoğraf",
-      "title": "Kamera hafızanız yetmeyecek 📸"
-    },
-    {
-      "template": "cerceve",
-      "tema": "krem",
-      "photo": "foto/tur/tur-270.jpg",
-      "egim": -2,
-      "etiket": "Kemerin içinden",
-      "kicker": "Kare 1",
-      "title": "Bir kemeri çerçeve yapın",
-      "text": "Şehir ve ova **kadraja kendiliğinden** girer."
-    },
-    {
-      "template": "tam",
-      "photo": "foto/tur/tur-243.jpg",
-      "kicker": "Kare 2",
-      "title": "Taş kapılar ve avlular",
-      "text": "En sade hâliyle bile fotoğraflık."
-    },
-    {
-      "template": "kolaj",
-      "tema": "kum",
-      "photos": [
-        {
-          "photo": "foto/tur/tur-225.jpg"
-        },
-        {
-          "photo": "foto/tur/tur-271.jpg"
-        },
-        {
-          "photo": "foto/tur/tur-252.jpg"
-        }
-      ],
-      "kicker": "Kare 3",
-      "title": "Merdivenli sokaklar",
-      "text": "Her basamak başka bir **açı** sunar."
-    },
-    {
-      "template": "tam",
-      "photo": "foto/tur/tur-258.jpg",
-      "kicker": "Kare 4",
-      "title": "Akşamüstü altın saati",
-      "text": "Taş evler güneşle birlikte renk değiştirir."
-    },
-    {
-      "template": "cta",
-      "photo": "foto/tur/tur-205.jpg",
-      "title": "Kareleri birlikte\nçekelim",
-      "text": "Yerel rehberle butik Mardin turu.\nFiyat için **WhatsApp**'tan yazın"
+      "template": "yorumsade",
+      "tema": "gece",
+      "stars": 5,
+      "quote": "İbrahim bey ile 3 günlük turumuzu,çok ca bilgi içeren,ilgili ve bir o kadarda eğlenceli geçirdik,çocuklarımızın abisi oldu🙏kendisine çok teşekkür ederiz.",
+      "author": "Sibel Ş.",
+      "meta": "Nisan 2025",
+      "source": "Google"
     }
   ],
   "images": [
-    "01.jpg",
-    "02.jpg",
-    "03.jpg",
-    "04.jpg",
-    "05.jpg",
-    "06.jpg"
+    "01.jpg"
   ]
 }

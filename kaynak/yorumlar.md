@@ -89,7 +89,7 @@ Sevgili İbrahim mürsel kardeşim sayesinde harika doyumsuz müthiş bir üç g
 <!-- Google (Mardin & GAP Turu), 321 karakter -->
 Gezi rehberimiz İbrahim Mürsel kardeşimiz e sonuna kadar hakettiği gezi rehberliğini birde insani vasıflarıyla taçlandırıp bize harika bir 3 gün yaşattığı için çok çok çok teşekkür ediyoruz. Eğer Mardin ve çevresi için gezi düşünüyorsanız kesinlikle İbrahim Mürsel rehberiniz olmalı, mükemmel bir rehber harika bir İNSAN.
 
-## Google · Beyhan U. · 5/5 · 2025-05-19 · Kullanıldı: 2026-12-29
+## Google · Beyhan U. · 5/5 · 2025-05-19 · Kullanıldı: 2027-01-04
 <!-- Google (Mardin & GAP Turu), 290 karakter -->
 Merhaba . Çok memnun kaldığımız bir gezi gerçekleştirdik. Rehberimiz İbrahim beye çok teşekkür ediyoruz. Bize çok güzel rehberlik ve arkadaşlık yaptı. Bilgili ve akışkan konuşması, saygılı ve bir o kadar da nezaketli olmasıyla güzel bir gezi yaptık . Kendisine tekrar çok teşekkür ediyoruz.
 
@@ -106,7 +106,7 @@ Bize unutulmaz anılar bırakan Mardin , midyat gezimizin baş kahramanı olarak
 Mükemmel olmak sana çok yakışıyor 🙂
 Başarılarının devamını dilerim. Unutma Bursa da artık evin var ! Bizde sana ve ailene oraları gezdirmek isteriz . Bizim ki ücretsiz 🙂🙂
 
-## Google · Erkan Y. · 5/5 · 2025-05-03 · Kullanıldı: 2026-12-29
+## Google · Erkan Y. · 5/5 · 2025-05-03 · Kullanıldı: 2027-01-04
 <!-- Google (Mardin & GAP Turu), 222 karakter -->
 Rehberimiz ibrahim beyden çok memnun kaldık.iyi donanımının yanında tarihi hikayeleştirerek anlatımı dikkatimi çekti.transfer aracımız yeni şöförümüz gayet tecrubeliydi.özetle çok mükemmel bir tur yaptık.tekrar teşekkürler
 
@@ -132,11 +132,11 @@ Rehberimiz İbrahim Sebuktekin bilgisi ve güzel insanlığıyla bize çok güze
 <!-- Google (Mardin & GAP Turu), 581 karakter -->
 Mardin, Diyarbakır ve Şanlıurfa’yı kapsayan harika bir gezi deneyimimiz oldu ve bu yolculuğun en güzel yanı, bize rehberlik eden inanılmaz bilgili ve nazik rehberimizdi. Bölgenin tarihini, kültürünü, efsanelerini ve gizli kalmış güzelliklerini öyle bir anlatımla sundu ki, her anı dolu dolu yaşadık. Gezdiğimiz her yerde onun rehberliği sayesinde başka bir zaman dilimine yolculuk ettik adeta. Hem bilgisi hem de samimiyetiyle bu deneyimi unutulmaz kıldı. Eğer bu bölgelere bir gezi planlıyorsanız, kesinlikle onunla iletişime geçmelisiniz. Böyle bir rehberle gezmek bir ayrıcalık!
 
-## Google · Sibel Ş. · 5/5 · 2025-04-14 · Kullanıldı: 2026-12-27
+## Google · Sibel Ş. · 5/5 · 2025-04-14 · Kullanıldı: 2026-12-28
 <!-- Google (Mardin & GAP Turu), 153 karakter -->
 İbrahim bey ile 3 günlük turumuzu,çok ca bilgi içeren,ilgili ve bir o kadarda eğlenceli geçirdik,çocuklarımızın abisi oldu🙏kendisine çok teşekkür ederiz.
 
-## Google · Duru K. · 5/5 · 2025-04-14 · Kullanıldı: 2026-12-29
+## Google · Duru K. · 5/5 · 2025-04-14 · Kullanıldı: 2027-01-04
 <!-- Google (Mardin & GAP Turu), 219 karakter -->
 İbrahim bey ve Muhammed bey ile çok güzel üç gün geçirdik. İlgi ve alakaları çok iyiydi. Sağolsunlar bize ayak uydurdular. Gezdiğimiz yerler hakkında çok fazla bilgi öğrendik. 14 kişilik grup olarak çok teşekkür ederiz…
 
