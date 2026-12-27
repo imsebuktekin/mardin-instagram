@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "publish_at": "2026-12-27T12:00:00+03:00",
-  "status": "hazir",
+  "status": "yayinlandi",
   "type": "carousel",
   "kategori": "icerik",
   "caption": "🏛️ Mardin'de gezilecek yerler arasında en sevdiğimiz anlar, bir abbaranın altından geçip yeni bir sokağa çıktığımız anlardır.\n\nAbbaralar, evlerin altından geçen, üstü taş kemerlerle örtülü geçitlerdir. Eski Mardin'in sokaklarını birbirine bağlar; gölgesinde yürürken bir kemerin ardından aniden ova görünür 🌄\n\nMardin gezisi programımızda dediğimiz gibi: “Bir abbarasından ötekine… Bir öyküden ötekine bağlanmak demek bu kentte.”\n\n👣 Rahat ayakkabı giyin; eski şehir merdivenli ve taş döşelidir.\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #mardingezilecekyerler #GoMardin",
@@ -57,5 +57,10 @@
     "03.jpg",
     "04.jpg",
     "05.jpg"
-  ]
+  ],
+  "published": {
+    "media_id": "17970009879212480",
+    "permalink": "https://www.instagram.com/p/DhcjlZMDeMQ/",
+    "at": "2026-12-27T12:00:37+03:00"
+  }
 }
