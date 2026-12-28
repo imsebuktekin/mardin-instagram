@@ -1,0 +1,59 @@
+{
+  "date": "2027-01-07",
+  "publish_at": "2027-01-07T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "icerik",
+  "caption": "🗓️ Mardin turu için kaç gün ayırmalı? Sömestr planı yapanlardan en çok bu soruyu alıyoruz. Yerel rehberden net cevap 👇\n\n1️⃣ gün: Vaktiniz çok kısıtlıysa. Deyrulzafaran, Dara, Beyazsu, Mor Gabriel ve Midyat bir güne sığar ama tempolu geçer.\n2️⃣ gün: Bizce en az bu kadar. Eski Mardin'i ve Kasımiye Medresesi'ni acele etmeden gezer, Midyat ve Dara'ya da vakit ayırırsınız.\n3️⃣ gün: En keyiflisi. Süryani ve Ezidi köylerini, Savur'u da programa ekleyebilirsiniz.\n\n💡 Kendinize serbest zaman bırakın: Çarşıda dolaşmak, bir terasta çay içmek de bu gezinin parçası.\n\nSiz kaç gün ayırabiliyorsunuz? Yazın, programı ona göre kuralım 😊\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n📷 Fotoğraflar: Feyzi Çölgeçen\n\n#mardinturu #mardinturları #mardingezilecekyerler",
+  "slides": [
+    {
+      "template": "rakam",
+      "tema": "kum",
+      "kicker": "Yerel rehbere en çok sorulan",
+      "rakam": "1·2·3",
+      "rakamSize": 330,
+      "title": "Mardin kaç günde gezilir?",
+      "text": "Vaktinize göre üç cevap →"
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-160.jpg",
+      "focus": "50% 75%",
+      "num": "1",
+      "kicker": "Bir gün",
+      "title": "Kısa ama dolu dolu",
+      "text": "Deyrulzafaran, Dara, Beyazsu, Mor Gabriel ve Midyat. **Tempolu geçer.**"
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-103.jpg",
+      "num": "2",
+      "kicker": "İki gün",
+      "title": "Bizce en az bu kadar",
+      "text": "Eski Mardin ve **Kasımiye Medresesi** acele etmeden; Midyat ve Dara da var.",
+      "canli": 1.05
+    },
+    {
+      "template": "durak",
+      "photo": "foto/tur/tur-179.jpg",
+      "num": "3",
+      "kicker": "Üç gün",
+      "title": "En keyiflisi",
+      "text": "Üstüne **Süryani ve Ezidi köyleri** ile **Savur**.",
+      "canli": 1
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-103.jpg",
+      "title": "Kaç gününüz\nvar?",
+      "text": "Programı vaktinize göre hazırlayalım.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

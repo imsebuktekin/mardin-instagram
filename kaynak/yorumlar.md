@@ -206,7 +206,7 @@ Mardin tur şirketleri arasında şüphesiz en ilgili ve güleryüzlü olanı İ
 
 Mardin tur şirketi ararsanız başka yere bakmanıza gerek yok 😊⭐
 
-## Google · Caner Y. · 5/5 · 2022-07-04
+## Google · Caner Y. · 5/5 · 2022-07-04 · Kullanıldı: 2027-01-06
 <!-- Google (Mardin & GAP Turu), 130 karakter -->
 Aile olarak yapmış olduğumuz 2 günlük Mardin Turu için Tur operatörü İbrahim Bey'e ve Kılavuzumuz Sıraç Bey'e çok teşekkür ederiz.
 
@@ -219,7 +219,7 @@ Rehberimiz Süleyman beye tesekürler bize Mardini dolu dolu yasatigi icin.
 <!-- Google (Nocturnal Travel), 308 karakter -->
 Cümlelerime nasıl başlayacağımı bilmiyorum ama iyi ki sizi tercih ettik diyorum.Bize eşlik eden IBRAHIM beyede ayrıca teşekkürlerimi sunuyorum iyi niyetiniz,guler yüzünüz ictenliginiz o kadar güven verdi ki  bize sanki yıllardır tanıdığımız insanlar eşlik ediyordu...Umarım tekrar karşılaşma şansımız olur...
 
-## Google · Şule E. · 5/5 · 2022-06-19
+## Google · Şule E. · 5/5 · 2022-06-19 · Kullanıldı: 2027-01-06
 <!-- Google (Nocturnal Travel), 194 karakter -->
 İlgi alaka samimiyet hepsi bir arada keyifli ve tarihi bir gün geçirdik şehrin tarihi ile ilgili çok bilgi edindik ibrahim bey sayesinde teşekkür ediyorum gönül rahatlığıyla tavsiye ediyorum 👍🏻🌸
 
@@ -227,7 +227,7 @@ Cümlelerime nasıl başlayacağımı bilmiyorum ama iyi ki sizi tercih ettik di
 <!-- Google (Nocturnal Travel), 359 karakter -->
 3 günlük Mardin ve Urfa turumuzda bize rehberlik eden İbrahim bey'e çok teşekkür ederiz. Turizm'in göbeği olan Antalyadan geldik ama böyle donanımlı ve profesyonel rehber görmedim. Hem kendisine hem de yardım sever Mardin insanına hayran kaldım. Mardin şehrinin büyüsüne bir gün herkesin kapılması ve  ölmeden önce görünecekler listesine eklemeniz dileğiyle .
 
-## Google · Tulin G. · 5/5 · 2022-05-28
+## Google · Tulin G. · 5/5 · 2022-05-28 · Kullanıldı: 2027-01-06
 <!-- Google (Nocturnal Travel), 97 karakter -->
 Üç günlük Mardin, urfa turumuzu unutulmaz kıldıkları için çok teşekkür ederiz. Herşey mükemmeldi.
 
@@ -321,7 +321,7 @@ Birlikte çalışmaktan keyif aldık, teşekkürler.
 <!-- Google (Mardin & GAP Turu), 60 karakter -->
 Geçen yıl bize çok iyi hizmet verdiniz. Bu yılda oradayız :)
 
-## Google · YILMAZ D. · 5/5 · 2018-01-02
+## Google · YILMAZ D. · 5/5 · 2018-01-02 · Kullanıldı: 2027-01-06
 <!-- Google (Mardin & GAP Turu), 79 karakter -->
 Geziyi gezi yapan rehberdir. Bu konuda cok iyisiniz. Hersey icin tesekkurler :)
 

@@ -1,0 +1,59 @@
+{
+  "date": "2027-01-06",
+  "publish_at": "2027-01-06T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "yorum",
+  "caption": "⭐ Mardin turu sonrası bazen tek cümle yeter: “Geziyi gezi yapan rehberdir.”\n\nMisafirimiz Yılmaz D. yıllar önce böyle yazmış. Biz de hâlâ aynı düşünceyle yola çıkıyoruz 🙏\n\n🤝 İlgi ve samimiyet\n📚 Şehrin tarihini yerinden dinlemek\n👨‍👩‍👧 Aile olarak rahatça gezmek\n\nKaydırın, kısa ama içten üç yorum daha okuyun 👉 Vakit ayırıp yazan herkese teşekkür ederiz ❤️\n\nSizce iyi bir rehberde en önemli özellik nedir? Yorumlara yazın 👇\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardingezisi #butikmardinturu",
+  "slides": [
+    {
+      "template": "yorumsade",
+      "tema": "kiremit",
+      "stars": 5,
+      "quote": "Geziyi gezi yapan rehberdir. Bu konuda cok iyisiniz. Hersey icin tesekkurler :)",
+      "author": "YILMAZ D.",
+      "meta": "Ocak 2018",
+      "source": "Google"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-198.jpg",
+      "stars": 5,
+      "quote": "İlgi alaka samimiyet hepsi bir arada keyifli ve tarihi bir gün geçirdik şehrin tarihi ile ilgili çok bilgi edindik ibrahim bey sayesinde teşekkür ediyorum gönül rahatlığıyla tavsiye ediyorum 👍🏻🌸",
+      "author": "Şule E.",
+      "meta": "Haziran 2022",
+      "source": "Google"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "krem",
+      "stars": 5,
+      "quote": "Aile olarak yapmış olduğumuz 2 günlük Mardin Turu için Tur operatörü İbrahim Bey'e ve Kılavuzumuz Sıraç Bey'e çok teşekkür ederiz.",
+      "author": "Caner Y.",
+      "meta": "Temmuz 2022",
+      "source": "Google"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-201.jpg",
+      "stars": 5,
+      "quote": "Üç günlük Mardin, urfa turumuzu unutulmaz kıldıkları için çok teşekkür ederiz. Herşey mükemmeldi.",
+      "author": "Tulin G.",
+      "meta": "Mayıs 2022",
+      "source": "Google"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-160.jpg",
+      "title": "Sıradaki yorum\nsizin olsun",
+      "text": "Yerel rehberle Mardin ve Midyat turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

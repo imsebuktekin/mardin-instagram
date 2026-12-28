@@ -47,7 +47,9 @@ Acente sahibi 19 Aralık 2026'da konu/fikir almak için önerdi; sayfayı etiket
 - "Gündüz güneş, gece binlerce ışık" (19 Aralık'ta yapıldı; tekrar etme)
 - Mardin'i biriyle paylaşmak: çiftler, arkadaşlar, aileler (misafir fotoğraflarıyla)
 - Nusaybin Zeynel Abidin Camii (⚠️ `kaynak/` altında bilgisi yok; UNESCO vb. bilgi yazmadan önce doğrulanmalı)
-- 21 ve 24 Aralık kontrolleri: yeni Reels yok (son paylaşım 15 Aralık).
+- 28 Aralık kontrolü, iki yeni Reels (son paylaşım 26 Aralık):
+  - Mor Gabriel Manastırı: taş işçiliği ayrıntıları ve kuş sesli avlu, "sessizlik" duygusu (huzur odaklı ilham gönderisi)
+  - "Eski sokaklar, yerel lezzetler": bir ziyaretçinin gözünden Mardin'de bir gün; çok izlendi (133 bin). Fikir: "Bir misafirin gözünden Mardin'de bir gün" (sokak + lezzet + gelenek)
 - Anlatım biçimi: kısa, merak uyandıran ilk satır ("👀", "Kaydedin"), sonra 2-3 cümle bilgi
 
 ## Kullanılanlar
@@ -78,3 +80,5 @@ Acente sahibi 19 Aralık 2026'da konu/fikir almak için önerdi; sayfayı etiket
 - 2027-01-02: Kaç kişi gelmeli, 3 yorum (yorum)
 - 2027-01-03: Midyat'a birkaç saat yetmez, @gomardin ilhamı (bilgi)
 - 2027-01-05: Mardin'den ne alınır, 2 gerçek + 2 yapay zekâ görseli (bilgi)
+- 2027-01-06: Tek cümlelik yorumlar, 4 yorum (yorum)
+- 2027-01-07: Mardin kaç günde gezilir (bilgi)
