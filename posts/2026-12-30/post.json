@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "publish_at": "2026-12-30T12:00:00+03:00",
-  "status": "hazir",
+  "status": "yayinlandi",
   "type": "carousel",
   "kategori": "yorum",
   "caption": "🙏 Bir yılı daha geride bırakırken Mardin turu ve Güneydoğu gezilerimize katılan tüm misafirlerimize teşekkür ediyoruz.\n\nAileler, arkadaş grupları, 15 kişilik ekipler… Her biri Mezopotamya'yı bizimle birlikte keşfetti. Bugün, yorumlarıyla bize güç veren misafirlerimizden üç notu paylaşıyoruz 👉\n\n✨ 2027'de de taş sokaklarda, manastırlarda ve sofralarda buluşmak dileğiyle.\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #güneydoğuturu #mardinturları",
@@ -55,5 +55,10 @@
     "03.jpg",
     "04.jpg",
     "05.jpg"
-  ]
+  ],
+  "published": {
+    "media_id": "18153415867565775",
+    "permalink": "https://www.instagram.com/p/DhkR9-iDgGX/",
+    "at": "2026-12-30T12:00:29+03:00"
+  }
 }
