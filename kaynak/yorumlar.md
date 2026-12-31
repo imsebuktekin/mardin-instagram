@@ -65,11 +65,11 @@ Nocturnal travel ile 23 ekim 2026 da Mardin , Midyat,Nusaybin turu yaptık .Baş
 <!-- Google (Mardin & GAP Turu), 332 karakter -->
 İbrahim bey ve ekibi mardin seyahatimizin mükemmel geçmesi için her konuda çok yardımcı oldular. Mardine geldiğinizde hiç bir şey düşünmeden sizin adınıza tüm organizasyonu yapabilecek deneyime sahipler otel ve sıra gecesi için önerileri çok isabetliydi çok memnun kaldık kesinlikle tavsiye ediyorum her şey için çok teşekkür ederiz
 
-## Google · Sinem T. · 5/5 · 2025-08-11
+## Google · Sinem T. · 5/5 · 2025-08-11 · Kullanıldı: 2027-01-10
 <!-- Google (Mardin & GAP Turu), 561 karakter -->
 İbrahim Bey ile bir arkadaşımın referansı ile tanıştık . İyi ki de tanışmışız .On kişilik grubumuzla  yaptığımız Mardin gezimize çok güzel renk kattı .Profesyonel bir hizmet aldık .kendisi bu konuda lisans eğitimi almış .Son derece donanımlı bir rehber .Bilgi birikimi ve kişilik özellikleriyle bizi hayran bıraktı .Tranferimizden ,akşam yemek yiyeceğimiz restaurantların ayarlanmasına  kadar her konuda desteğini ve emeğini sundu .Eğer çevre illerede gezimiz olursa yine kendisine ulaşacağız .Gönül rahatlığı ile Mardin turunuz için kendisine ulaşabilirsiniz .
 
-## Google · Selin G. · 5/5 · 2025-05-29
+## Google · Selin G. · 5/5 · 2025-05-29 · Kullanıldı: 2027-01-08
 <!-- Google (Mardin & GAP Turu), 655 karakter -->
 Nous avons eu la chance de découvrir Mardin lors d’un tour privé avec M.Suphi, et ce fut une expérience exceptionnelle du début à la fin. C’est quelqu’un de très chaleureux, à l’image de Mardin, et extrêmement bien informé.
 
@@ -128,7 +128,7 @@ Diyarbakır, Urfa, Mardin, Midyat .. unutulmaz bir Mezopotamya gezisi oldu. Hem 
 Katıldığım en güzel turdu.
 Rehberimiz İbrahim Sebuktekin bilgisi ve güzel insanlığıyla bize çok güzel dört gün yaşattı,kendisine çok çok teşekkürler🙏
 
-## Google · Ece I. · 5/5 · 2025-04-17
+## Google · Ece I. · 5/5 · 2025-04-17 · Kullanıldı: 2027-01-10
 <!-- Google (Mardin & GAP Turu), 581 karakter -->
 Mardin, Diyarbakır ve Şanlıurfa’yı kapsayan harika bir gezi deneyimimiz oldu ve bu yolculuğun en güzel yanı, bize rehberlik eden inanılmaz bilgili ve nazik rehberimizdi. Bölgenin tarihini, kültürünü, efsanelerini ve gizli kalmış güzelliklerini öyle bir anlatımla sundu ki, her anı dolu dolu yaşadık. Gezdiğimiz her yerde onun rehberliği sayesinde başka bir zaman dilimine yolculuk ettik adeta. Hem bilgisi hem de samimiyetiyle bu deneyimi unutulmaz kıldı. Eğer bu bölgelere bir gezi planlıyorsanız, kesinlikle onunla iletişime geçmelisiniz. Böyle bir rehberle gezmek bir ayrıcalık!
 
@@ -164,7 +164,7 @@ Muhsin bey rehberliğinde Mardin ve Midyat gezisi yaptık. Çok güzel vakit ge�
 <!-- Google (Nocturnal Travel), 380 karakter -->
 6 kişilik ve 2 günlük Mardin turumuzda bize rehberlik eden İbrahim Bey’e çok teşekkür ederiz. Kısa ve öz anlatımıyla, efendiliğiyle, önerdiği yeme & içme & eğlence yerleri ve alışveriş durakları ile bize çok güzel bir tatil imkanı sundu. Mardin ve Midyat’ta gezilebilecek heryeri vakitlice ve detaylıca gezdirdi. Seçilen araçlarda oldukça konforluydu. Tekrar tekrar teşekkürler 🙏🏼
 
-## Google · Karina S. · 5/5 · 2023-02-05
+## Google · Karina S. · 5/5 · 2023-02-05 · Kullanıldı: 2027-01-08
 <!-- Google (Mardin & GAP Turu), 748 karakter -->
 We took two seperate multi-day tours with our wonderful guide Muhsin. As a native speaker of English, Turkish and Kuramnji he was able to explain the region's rich history & culture in amazing detail. He also took the time to carefully customize a route that included all the different things we wanted to see. Along that route he took us to beautiful hidden palaces and ancient ruins that have yet to be discovered so exploring them felt like a true adventure. We were just two girls traveling and felt like we could really kick back, relax and be comfortable in any environment thanks to our guide. I can confidently recommend my friends and relatives a tour with Muhsin because I know they will be safe & happy and leave with beautiful memories.
 
@@ -293,7 +293,7 @@ En iyi Mardin turları için başka yere gerek yok ✌️
 <!-- Google (Mardin & GAP Turu), 136 karakter -->
 Çok iyi bir tur kesinlikle tavsiye ederiz gittiğinize ve bu turu seçtiğinize pişman olmayacaksınız ayrıca rehberimize teşekkür ederiz :)
 
-## Google · Amran O. · 5/5 · 2019-08-25
+## Google · Amran O. · 5/5 · 2019-08-25 · Kullanıldı: 2027-01-08
 <!-- Google (Mardin & GAP Turu), 120 karakter -->
 Wir waren sehr glücklich Tour war sehr gut und die Leute, die uns herumführten, waren sehr freundlich, danke für alles 😁
 

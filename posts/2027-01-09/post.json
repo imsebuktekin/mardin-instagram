@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-09",
+  "publish_at": "2027-01-09T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "icerik",
+  "caption": "🍽️ Mardin gezisi sofrasız olmaz! Taş evler kadar aklınızda kalacak lezzetler için küçük bir liste hazırladık 👇\n\n🥘 Kaburga dolması: Mardin sofrasının baş tacı.\n🫓 Sembusek: Kapalı lahmacun desek yanılmayız.\n🧆 İrok ve ikbebek: İçli köftenin kızarmışı da haşlanmışı da var.\n🥐 Kiliçe: Mardin çöreği, kahvaltının ve çayın yanına.\n🍮 Harire: Un ve pekmezden yapılan yöresel tatlı.\n☕ Mırra: Küçük fincanda, sert ve acı kahve.\n\n🥛 Yanında bakır kâsede, minik kepçeyle gelen ayranı da unutmayın.\n\n💡 Kalori hesabını dönüşe bırakın 😊 Nerede ne yiyeceğinizi rehberinize sorabilirsiniz.\n\nİlk hangisini denerdiniz? Yorumlara yazın 👇\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardingezisi #GoMardin",
+  "slides": [
+    {
+      "template": "cerceve",
+      "tema": "kum",
+      "photo": "foto/tur/tur-143.jpg",
+      "focus": "50% 55%",
+      "kicker": "Lezzet rehberi",
+      "etiket": "Turda öğle molası",
+      "title": "Mardin'de ne yenir?",
+      "text": "Yerel rehberden **6 lezzet** →"
+    },
+    {
+      "template": "liste",
+      "kicker": "Ana yemekler",
+      "title": "Sofranın yıldızları",
+      "items": [
+        {
+          "icon": "🥘",
+          "text": "**Kaburga dolması:** sofranın baş tacı"
+        },
+        {
+          "icon": "🫓",
+          "text": "**Sembusek:** kapalı lahmacun"
+        },
+        {
+          "icon": "🧆",
+          "text": "**İrok ve ikbebek:** kızarmış ve haşlama içli köfte"
+        }
+      ]
+    },
+    {
+      "template": "tam",
+      "photo": "foto/tur/tur-155.jpg",
+      "focus": "50% 100%",
+      "ust": true,
+      "kicker": "Akşam sofrası",
+      "title": "Paylaşınca daha lezzetli",
+      "text": "Uzun sofralar turun en neşeli anları."
+    },
+    {
+      "template": "liste",
+      "kicker": "Çay ve kahve yanı",
+      "title": "Tatlı bir son",
+      "items": [
+        {
+          "icon": "🥐",
+          "text": "**Kiliçe:** Mardin çöreği"
+        },
+        {
+          "icon": "🍮",
+          "text": "**Harire:** un ve pekmezden yöresel tatlı"
+        },
+        {
+          "icon": "☕",
+          "text": "**Mırra:** küçük fincanda acı kahve"
+        }
+      ]
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-195.jpg",
+      "title": "Sofrada\nyeriniz hazır",
+      "text": "Lezzet molalı Mardin ve Midyat turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

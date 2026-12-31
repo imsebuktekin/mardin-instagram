@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-08",
+  "publish_at": "2027-01-08T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "yorum",
+  "caption": "🌍 Mardin turu her dilde aynı duyguyu bırakıyor. Bugün üç misafirimizin yorumunu kendi dillerinde paylaşıyoruz.\n\n🇫🇷 Selin Hanım rehberimiz için “Mardin gibi sıcak” diyor; tek başlarına bulamayacakları yerleri gördüklerini anlatıyor.\n🇬🇧 Karina Hanım iki kadın olarak çıktıkları yolculukta kendilerini güvende ve rahat hissettiklerini yazmış.\n🇩🇪 Amran O. turu “çok iyi”, ekibimizi “çok cana yakın” buluyor.\n\nKaydırın, yorumların tamamını okuyun 👉 Merci, thank you, danke, teşekkürler ❤️\n\nYurt dışından gelecek yakınlarınız varsa bu gönderiyi onlara iletin 😊\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardingezisi #güneydoğuturu",
+  "slides": [
+    {
+      "template": "kolaj",
+      "tema": "kiremit",
+      "photos": [
+        {
+          "photo": "foto/tur/tur-142.jpg",
+          "focus": "50% 80%"
+        },
+        {
+          "photo": "foto/tur/tur-139.jpg"
+        },
+        {
+          "photo": "foto/tur/tur-038.jpg"
+        }
+      ],
+      "kicker": "Misafirlerimiz anlatıyor",
+      "title": "Üç dilde üç teşekkür",
+      "text": "Merci · Thank you · Danke →"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "krem",
+      "stars": 5,
+      "quote": "Nous avons eu la chance de découvrir Mardin lors d’un tour privé avec M.Suphi, et ce fut une expérience exceptionnelle du début à la fin. C’est quelqu’un de très chaleureux, à l’image de Mardin, et extrêmement bien informé.\n\nChaque étape du parcours était parfaitement organisée, avec des arrêts dans des lieux incontournables mais aussi dans des endroits plus secrets, que nous n’aurions jamais découverts seuls. Nous avons tout apprécié : l’accueil, l’ambiance, les anecdotes et la générosité.\n\nNous recommandons vivement cette expérience à tous ceux qui souhaitent découvrir Mardin d’une manière authentique et enrichissante. Merci encore à Suphi abi !",
+      "author": "Selin G.",
+      "meta": "Mayıs 2025",
+      "source": "Google"
+    },
+    {
+      "template": "yorumsade",
+      "tema": "gece",
+      "stars": 5,
+      "quote": "We took two seperate multi-day tours with our wonderful guide Muhsin. As a native speaker of English, Turkish and Kuramnji he was able to explain the region's rich history & culture in amazing detail. He also took the time to carefully customize a route that included all the different things we wanted to see. Along that route he took us to beautiful hidden palaces and ancient ruins that have yet to be discovered so exploring them felt like a true adventure. We were just two girls traveling and felt like we could really kick back, relax and be comfortable in any environment thanks to our guide. I can confidently recommend my friends and relatives a tour with Muhsin because I know they will be safe & happy and leave with beautiful memories.",
+      "author": "Karina S.",
+      "meta": "Şubat 2023",
+      "source": "Google"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-187.jpg",
+      "stars": 5,
+      "quote": "Wir waren sehr glücklich Tour war sehr gut und die Leute, die uns herumführten, waren sehr freundlich, danke für alles 😁",
+      "author": "Amran O.",
+      "meta": "Ağustos 2019",
+      "source": "Google"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-139.jpg",
+      "title": "Welcome\nto Mardin",
+      "text": "Hoş geldiniz! Mardin ve Midyat turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "date": "2027-01-10",
+  "publish_at": "2027-01-10T12:00:00+03:00",
+  "status": "hazir",
+  "type": "carousel",
+  "kategori": "yorum",
+  "caption": "⏳ Mardin turu bir misafirimize göre “başka bir zaman dilimine yolculuk”. Biz de her turda bunu hissettirmeye çalışıyoruz.\n\n📖 Tarih, kültür ve efsaneler bir arada\n🤝 Bilgili, nazik ve samimi rehberlik\n🍽️ Transferden akşam yemeğine kadar her konuda destek\n\nEce Hanım'ın ve on kişilik grubuyla gelen Sinem Hanım'ın yorumlarını kaydırarak okuyabilirsiniz 👉 İkisine de gönülden teşekkür ederiz 🙏\n\nSiz Mardin'i tek kelimeyle nasıl anlatırdınız? 👇\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #mardinturları #butikmardinturu",
+  "slides": [
+    {
+      "template": "soz",
+      "photo": "foto/tur/tur-095.jpg",
+      "kicker": "Misafirimizin sözleri",
+      "title": "“…başka bir zaman dilimine yolculuk ettik adeta.”",
+      "text": "Ece Hanım · Kaydırın →",
+      "dim": 0.45
+    },
+    {
+      "template": "yorumsade",
+      "tema": "kum",
+      "stars": 5,
+      "quote": "Mardin, Diyarbakır ve Şanlıurfa’yı kapsayan harika bir gezi deneyimimiz oldu ve bu yolculuğun en güzel yanı, bize rehberlik eden inanılmaz bilgili ve nazik rehberimizdi. Bölgenin tarihini, kültürünü, efsanelerini ve gizli kalmış güzelliklerini öyle bir anlatımla sundu ki, her anı dolu dolu yaşadık. Gezdiğimiz her yerde onun rehberliği sayesinde başka bir zaman dilimine yolculuk ettik adeta. Hem bilgisi hem de samimiyetiyle bu deneyimi unutulmaz kıldı. Eğer bu bölgelere bir gezi planlıyorsanız, kesinlikle onunla iletişime geçmelisiniz. Böyle bir rehberle gezmek bir ayrıcalık!",
+      "author": "Ece I.",
+      "meta": "Nisan 2025",
+      "source": "Google"
+    },
+    {
+      "template": "yorum",
+      "photo": "foto/tur/tur-162.jpg",
+      "stars": 5,
+      "quote": "İbrahim Bey ile bir arkadaşımın referansı ile tanıştık . İyi ki de tanışmışız .On kişilik grubumuzla  yaptığımız Mardin gezimize çok güzel renk kattı .Profesyonel bir hizmet aldık .kendisi bu konuda lisans eğitimi almış .Son derece donanımlı bir rehber .Bilgi birikimi ve kişilik özellikleriyle bizi hayran bıraktı .Tranferimizden ,akşam yemek yiyeceğimiz restaurantların ayarlanmasına  kadar her konuda desteğini ve emeğini sundu .Eğer çevre illerede gezimiz olursa yine kendisine ulaşacağız .Gönül rahatlığı ile Mardin turunuz için kendisine ulaşabilirsiniz .",
+      "author": "Sinem T.",
+      "meta": "Ağustos 2025",
+      "source": "Google"
+    },
+    {
+      "template": "cta",
+      "photo": "foto/tur/tur-096.jpg",
+      "title": "Zamanda yolculuğa\nhazır mısınız?",
+      "text": "Yerel rehberle Mardin ve Midyat turu.\nFiyat için **WhatsApp**'tan yazın"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ]
+}
