@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "publish_at": "2027-01-02T12:00:00+03:00",
-  "status": "hazir",
+  "status": "yayinlandi",
   "type": "carousel",
   "kategori": "yorum",
   "caption": "👥 Mardin turu için kaç kişi olmalısınız? Cevap: Kaç kişiyseniz o kadar!\n\nMisafirlerimizden kimi 6 kişiyle, kimi 10 kişilik bir grupla geldi; kimi de kalabalıkla gezmeyi sevmediği için özel rehberli tur istedi. Üçünün de yorumunu kaydırarak okuyabilirsiniz 👉\n\n🚐 Grubunuza uygun araç\n🗺️ Temponuza göre hazırlanan program\n🤝 Size eşlik eden yerel rehber\n\nGüvenip bizimle yola çıkan herkese teşekkür ederiz ❤️ Siz kaç kişi geliyorsunuz? Yazın, programı birlikte kuralım.\n\n💬 Fiyat ve rezervasyon için WhatsApp: 0532 479 70 47\n\n#mardinturu #butikmardinturu #midyatturu",
@@ -56,5 +56,10 @@
     "03.jpg",
     "04.jpg",
     "05.jpg"
-  ]
+  ],
+  "published": {
+    "media_id": "17956028184075267",
+    "permalink": "https://www.instagram.com/p/DhsiYKbHbU8/",
+    "at": "2027-01-02T16:57:49+03:00"
+  }
 }
